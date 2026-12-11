@@ -161,7 +161,14 @@ const PRESETS = {
   recuerdo: [{ preg: 'intencion_voto_r', recuerdo: true }, { preg: 'recuerdo_voto' }],
   puntos: [{ tipo: 'puntos', ancho: true }],
 };
+/* Periodo que se ve por defecto: la serie empieza en 2006, pero los paneles iniciales, los enlaces con nombre y los
+   paneles nuevos arrancan en 2019 (en «Configurar» se puede llevar el inicio hasta 2006) */
+const DESDE_DEFECTO = '2019-01';
+// Un panel sin inicio (guardado en el navegador o en un enlace #p= de cuando la serie empezaba en 2021, en que «desde el
+// principio» era enero de 2021) arranca en DESDE_DEFECTO. Desde la ampliación el editor guarda siempre el inicio, también
+// cuando es el primer barómetro (mar-2006), para que «toda la serie» no se confunda con un panel antiguo.
+const conPeriodo = p => (p && !p.desde ? { ...p, desde: DESDE_DEFECTO } : p);
 const esMovil = () => matchMedia('(max-width: 640px)').matches;
 const CLAVE = 'bet-paneles-v4';
-const NOTA_RECUERDO = 'Reponderado por recuerdo de voto: los pesos del CIS se ajustan para que quienes podían votar reproduzcan la participación de las últimas generales, y quienes recuerdan su voto, el resultado (2019 hasta agosto de 2023; 2023 desde septiembre). Es una estimación propia y no coincide con las tablas del CIS. El margen de error usa el efecto de diseño de los nuevos pesos, mayor que el del CIS.';
+const NOTA_RECUERDO = 'Reponderado por recuerdo de voto: los pesos del CIS se ajustan para que quienes podían votar reproduzcan la participación de las últimas generales, y quienes recuerdan su voto, el resultado. La referencia es la elección por la que pregunta cada barómetro: 2004, 2008, 2011, 2015, 2016, abril o noviembre de 2019 y, desde septiembre de 2023, 2023. Es una estimación propia y no coincide con las tablas del CIS. El margen de error usa el efecto de diseño de los nuevos pesos, mayor que el del CIS.';
 const DEFECTO_VEDA = [{ preg: 'prob_esp' }, { preg: 'eco_esp' }, { preg: 'ideologia' }, { preg: 'prob_per' }];

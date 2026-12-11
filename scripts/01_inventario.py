@@ -1,4 +1,4 @@
-"""Inventario de variables de los barómetros CIS (ene 2021 - oct 2026).
+"""Inventario de variables de los barómetros CIS (mar 2006 - oct 2026).
 
 Salidas (en OUT):
   estudios.csv            una fila por estudio: mes, código, n, nº variables, variable de peso, etiqueta, deff Kish
@@ -11,7 +11,9 @@ import pyreadstat
 S = sys.argv[1] if len(sys.argv) > 1 else "."
 OUT = os.path.join(S, "inventario")
 os.makedirs(OUT, exist_ok=True)
-inv = list(csv.DictReader(open(f"{S}/inventario/barometros_2021_2026.csv", encoding="utf-8")))
+# Listas de estudios: barometros_2006_2020.csv (cara a cara, tableta y teléfono) y barometros_2021_2026.csv.
+inv = sorted((r for p in sorted(glob.glob(f"{S}/inventario/barometros_*.csv"))
+              for r in csv.DictReader(open(p, encoding="utf-8"))), key=lambda r: r["mes"])
 
 est_rows, var_rows = [], []
 for r in inv:

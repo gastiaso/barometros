@@ -1,76 +1,86 @@
 etiqueta_norm,variantes,partido_armonizado_propuesto,partido_armonizado_revisado,codigos_usados,primer_mes,ultimo_mes,n_meses,conceptos
-bng,BNG,BNG,,24;1201,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-cha,CHA,,,30;203,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-ciudadanos,Ciudadanos,CS,,4;5,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;simpatia;voto_simpatia
-compromis,Compromís,COMPROMIS,,7;1001,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-cup,CUP,CUP,,19;904,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-eaj pnv,EAJ-PNV,PNV,,11;1601,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-eh bildu,EH Bildu | EH-Bildu,BILDU,,12;1602,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-en blanco,En blanco,BLANCO,,96;996;8996,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-en comu podem,En Comú Podem,EN_COMU_CAT,,6;903,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-erc,ERC,ERC,,8;901,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-escanos en blanco,Escaños en Blanco | Escaños en blanco,ESCANOS_BLANCO,,13;27,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-falange espanola de las jons,Falange Española de las JONS,,,12;26,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-geroa bai,Geroa Bai,,,34;1502,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-iu,IU,IU,,5;9,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-los verdes,Los Verdes,,,10;20,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-mas pais,Más País,MAS_PAIS,,7;50,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-mes psm entesa,MÉS (PSM-Entesa),,,25;401,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-ninguno,Ninguno,NINGUNO,,97;997;9997,2021-01,2026-10,64,cercania;simpatia;voto_simpatia
-no tenia derecho a voto,No tenía derecho a voto,SIN_DERECHO,,93;993;9996,2021-01,2026-10,64,recuerdo_voto
-no tenia edad,No tenía edad,SIN_DERECHO,,94;994;9995,2021-01,2026-10,64,recuerdo_voto
-no votaria,No votaría,NO_VOTARIA,,97;997;9997,2021-01,2026-10,64,intencion_alternativa;intencion_voto;intencion_voto_r;voto_simpatia
-no voto,No votó,NO_VOTO,,97;997;9997,2021-01,2026-10,64,recuerdo_voto
-nueva canarias,Nueva Canarias,,,16;502,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-nulo,Nulo,NULO,,77;977;9977,2021-01,2026-10,64,intencion_voto_r;recuerdo_voto;voto_simpatia
-otro partido,Otro partido,OTRO,,95;995;8995,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-pacma,PACMA,PACMA,,6;17,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-partido libertario,Partido Libertario,,,15;29,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-podemos,Podemos,PODEMOS,,3;8,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-pp,PP,PP,,1;2,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-prc,PRC,,,43;601,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-psoe,PSOE,PSOE,,1;2,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-upl,UPL,,,44;801,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-upn,UPN,UPN,,14;1501,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-voto nulo,Voto nulo,NULO,,77;977;9977,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;simpatia;voto_simpatia
-vox,VOX,VOX,,3;18,2021-01,2026-10,64,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-equo,EQUO,,,11;22,2021-01,2026-10,63,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-fac,FAC,,,15;301,2021-01,2026-09,63,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-par,PAR,,,23;201,2021-01,2026-10,63,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-pcpe,PCPE,,,19;39,2021-01,2026-10,63,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-teruel existe,Teruel Existe,TERUEL_EXISTE,,68;202,2021-01,2026-10,63,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-unidas podemos,Unidas Podemos,UP,,4;21,2021-01,2026-10,63,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-en comun unidas podemos,En Común-Unidas Podemos,EN_COMUN_GAL,,67;1202,2021-01,2026-10,62,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-partido feminista de espana,Partido Feminista de España,,,17;33,2021-01,2026-10,62,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-recortes cero,Recortes Cero,,,16;31,2021-01,2026-10,62,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-upyd,UPyD,,,18;38,2021-01,2026-10,62,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-democracia nacional,Democracia Nacional,,,23;61,2021-01,2026-09,61,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-extremadura unida,Extremadura Unida,,,69;1101,2021-01,2026-07,60,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-partido humanista,Partido Humanista,,,24;63,2021-01,2026-09,60,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-pdecat,PDeCAT | PdeCat,,,71;905,2021-01,2026-07,60,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-actua,ACTUA | Actúa,,,22;52,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-anova irmandade nacionalista,Anova-Irmandade Nacionalista,,,53;1209,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-barcelona pel canvi,Barcelona pel Canvi,,,55;908,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-bloc,Bloc,,,35;1002,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-cc pnc,CC-PNC,CC,,13;501,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-coalicion caballas,Coalición Caballas,,,46;1801,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-coalicion por melilla,Coalición por Melilla,,,48;1901,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-compromis podemos eupv,Compromís-Podemos-EUPV,COMPROMIS,,37;1004,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-converxencia galega,Converxencia Galega,,,65;1207,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-directe 68,Directe 68,,,32;906,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-en marea,En Marea,,,10;1203,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-espana 2000,España 2000,,,14;28,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-igre,IGRE,,,20;42,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-mdyc,MDyC,,,47;1802,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-terra galega,Terra Galega,,,66;1208,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-zaragoza en comun,Zaragoza en Común,EN_COMUN_GAL,,56;204,2021-01,2026-07,59,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-no votaria a ningun otro partido cita el mismo partido,(NO LEER) No votaría a ningún otro partido (cita el mismo partido),NO_VOTARIA,,93;993;9993,2021-06,2026-10,56,cercania;intencion_alternativa
+en blanco,En blanco,BLANCO,,7;8;9;12;14;15;96;996;8996,2006-03,2026-10,222,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+pp,PP,PP,,1;2,2006-03,2026-10,222,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+psoe,PSOE,PSOE,,1;2,2006-03,2026-10,222,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+no voto,No votó,NO_VOTO,,8;9;10;97;997;9997,2006-03,2026-10,221,recuerdo_voto
+erc,ERC,ERC,,5;6;7;8;901,2006-03,2026-10,171,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+voto nulo,(NO LEER) Voto nulo | Voto nulo,NULO,,6;7;77;977;9977,2011-11,2026-10,160,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+bng,BNG,BNG,,7;8;9;17;18;19;20;22;23;24;25;29;1201,2006-03,2026-10,151,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+upyd,UPyD,,,4;5;6;16;18;22;24;26;28;30;31;38,2008-03,2026-10,145,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+no tenia edad,No tenía edad,SIN_DERECHO,,94;95;994;9995,2013-12,2026-10,137,recuerdo_voto
+no votaria,No votaría,NO_VOTARIA,,97;997;9997,2006-04,2026-10,135,intencion_alternativa;intencion_voto;intencion_voto_r;voto_simpatia
+ninguno,Ninguno,NINGUNO,,97;997;9997,2006-04,2026-10,134,cercania;simpatia;voto_simpatia
+otros partidos,Otros partidos,OTRO,,5;6;8;11;12;14;15;17;25;95;995;8995,2006-03,2023-09,132,intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+iu,IU,IU,,3;5;9,2006-04,2026-10,129,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+upn,UPN,UPN,,11;14;15;1501,2010-04,2026-10,118,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+en comu podem,En Comú Podem,EN_COMU_CAT,,5;6;903,2016-01,2026-10,116,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+eaj pnv,EAJ-PNV,PNV,,10;11;1601,2016-07,2026-10,110,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+en marea,En Marea,,,9;10;1203,2016-01,2026-07,109,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+no tenia derecho a voto,No tenía derecho a voto,SIN_DERECHO,,93;993;9996,2016-07,2026-10,109,recuerdo_voto
+podemos,Podemos,PODEMOS,,3;8;15;51,2014-07,2026-10,108,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+cha,CHA,,,10;17;19;25;26;29;30;203,2006-03,2026-10,107,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+ciu,CiU,,,4;5,2006-03,2015-12,106,intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+geroa bai,Geroa Bai,,,13;19;23;24;31;33;34;1502,2012-01,2026-10,106,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+ciudadanos,Ciudadanos,CS,,4;5;16;52,2014-07,2026-10,105,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+eh bildu,EH Bildu | EH-Bildu,BILDU,,11;12;60;1602,2014-07,2026-10,105,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+los verdes,Los Verdes | Los verdes,,,10;17;19;20;21;22;23;25;26;34;58,2014-07,2026-10,101,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;simpatia;voto_simpatia
+pacma,PACMA | Pacma,PACMA,,6;15;17;18;19;20;21;24;25;54,2014-07,2026-10,101,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+vox,VOX | Vox,VOX,,3;17;18;20;21;23;24;31;53,2014-07,2026-10,101,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+cup,CUP,CUP,,17;18;19;20;21;22;24;25;28;29;30;65;904,2014-07,2026-10,100,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+compromis podemos eupv,Compromís-Podemos-EUPV,COMPROMIS,,6;37;1004,2016-07,2026-07,99,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+compromis,Compromís,COMPROMIS,,7;31;1001,2015-07,2026-10,98,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+equo,EQUO | Equo,,,11;20;22;23;24;25;26;27;28;29;31,2015-07,2026-10,98,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+cc pnc,CC-PNC,CC,,12;13;501,2016-07,2026-07,97,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+nueva canarias,Nueva Canarias,,,14;16;502,2016-04,2026-10,97,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+otro partido,Otro partido,OTRO,,95;995;8995,2016-07,2026-10,96,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+fac,FAC,,,12;15;16;66;301,2012-01,2026-09,93,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+prc,PRC,,,19;21;22;36;43;601,2015-04,2026-10,87,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+no tenia edad para votar,No tenía edad para votar,SIN_DERECHO,,6;7;8;11;95,2006-03,2014-01,84,recuerdo_voto
+escanos en blanco,Escaños en Blanco | Escaños en blanco,ESCANOS_BLANCO,,13;26;27;28;29;36,2016-01,2026-10,83,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+pcpe,PCPE,,,18;19;20;23;29;39;55,2014-07,2026-10,83,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+falange espanola de las jons,Falange Española de las JONS | Falange Española de las Jons,,,12;23;26;27;31,2016-10,2026-10,82,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+mes psm entesa,MÉS (PSM-Entesa),,,25;401,2019-05,2026-10,81,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;simpatia;voto_simpatia
+par,PAR,,,21;23;27;201,2017-07,2026-10,80,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+unidas podemos,Unidas Podemos,UP,,4;21,2019-05,2026-10,80,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+espana 2000,España 2000,,,14;27;28;29;30;35;67,2014-07,2026-07,79,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+partido libertario,Partido Libertario,,,15;29,2019-02,2026-10,79,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+recortes cero,Recortes Cero,,,16;25;31,2018-01,2026-10,79,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+upl,UPL,,,17;44;801,2017-07,2026-10,79,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+mas pais,Más País | Más país,MAS_PAIS,,7;50,2019-11,2026-10,77,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+nulo,Nulo,NULO,,77;977;9977,2019-09,2026-10,77,intencion_voto_r;recuerdo_voto;voto_simpatia
+partido feminista de espana,Partido Feminista DE España | Partido Feminista de España,,,17;27;33,2017-10,2026-10,77,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+democracia nacional,Democracia Nacional,,,23;27;61,2018-07,2026-09,76,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+otros,Otros,OTRO,,5;11;13;15;95,2009-01,2019-02,76,recuerdo_voto
+partido humanista,Partido Humanista,,,24;35;63,2016-01,2026-09,76,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+teruel existe,Teruel Existe,TERUEL_EXISTE,,68;202,2019-11,2026-10,76,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+anova irmandade nacionalista,Anova-Irmandade Nacionalista,,,53;1209,2019-06,2026-07,75,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+directe 68,Directe 68,,,30;32;906,2018-09,2026-07,75,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+en comun unidas podemos,En Común-Unidas Podemos,EN_COMUN_GAL,,67;1202,2019-11,2026-10,75,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+pdecat,PDeCAT | PdeCat,,,9;71;905,2017-01,2026-07,75,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+actua,ACTUA | Actúa,,,22;52,2019-05,2026-07,74,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+bloc,BLOC | Bloc,,,34;35;1002,2018-09,2026-07,74,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+coalicion caballas,Coalición Caballas,,,46;1801,2019-06,2026-07,73,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+coalicion por melilla,Coalición por Melilla,,,48;1901,2019-06,2026-07,73,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+converxencia galega,Converxencia Galega,,,65;1207,2019-06,2026-07,73,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+igre,IGRE,,,20;42,2019-06,2026-07,73,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+terra galega,Terra Galega,,,66;1208,2019-06,2026-07,73,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+zaragoza en comun,Zaragoza en Común,EN_COMUN_GAL,,56;204,2019-06,2026-07,73,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+extremadura unida,Extremadura Unida,,,69;1101,2019-11,2026-07,71,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+barcelona pel canvi,Barcelona pel Canvi,,,55;908,2019-11,2026-07,70,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+cdc,CDC,,,8;36;907,2016-11,2026-10,68,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+mdyc,MDyC,,,47;1802,2019-11,2026-07,67,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+compromiso por galicia,Compromiso por Galicia,COMPROMIS,,20;54;1205,2015-07,2026-07,66,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+cc,CC,CC,,8;9;10;13;503,2006-03,2023-10,65,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+no votaria a ningun otro partido cita el mismo partido,(NO LEER) No votaría a ningún otro partido (cita el mismo partido),NO_VOTARIA,,93;993;9993,2020-09,2026-10,57,cercania;intencion_alternativa
+pnv,PNV,PNV,,5;6;7;11,2006-03,2016-04,57,intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
 adelante andalucia,Adelante Andalucía,,,90;101,2021-12,2026-10,53,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-compromiso por galicia,Compromiso por Galicia,COMPROMIS,,54;1205,2021-01,2026-07,51,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+jxcat,JxCat,JUNTS,,9;902,2019-05,2024-05,53,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+iu icv en cataluna,IU (ICV en Cataluña),,,3,2006-03,2015-10,52,intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
 compostela aberta,Compostela Aberta,,,57;1206,2021-12,2026-07,50,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 espana vaciada,España Vaciada,,,86;808,2022-03,2026-10,50,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 por avila,Por Ávila,,,80;803,2022-03,2026-10,50,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 soria ya,Soria Ya,,,81;802,2022-03,2026-10,50,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+mas madrid,Más Madrid,,,50;1301,2019-06,2026-10,48,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 centrados segovia,Centrados (Segovia),,,84;806,2022-03,2026-07,47,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 coalicion por el bierzo,Coalición por El Bierzo | Coalición por el Bierzo,,,89;813,2022-03,2026-07,47,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 por andalucia,Por Andalucía,,,73;103,2022-05,2026-10,47,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
@@ -81,116 +91,195 @@ sumar,SUMAR | Sumar,SUMAR,,21;101,2022-06,2026-10,47,cercania;intencion_alternat
 via burgalesa,Vía Burgalesa,,,82;804,2022-03,2026-07,47,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 zamora decide,Zamora Decide,,,85;807,2022-03,2026-07,47,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 jaen merece mas,Jaén Merece Más,,,100;102,2022-06,2026-07,46,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+pi proposta per les illes,PI (Proposta per les Illes),,,40;402,2019-11,2026-07,46,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 juntos por granada,Juntos por Granada,,,75;105,2022-05,2026-07,45,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-mas madrid,Más Madrid,,,1301,2022-10,2026-10,45,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+na+,NA+ | Na+,UPN,,14;1501,2019-06,2023-07,45,intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;voto_simpatia
 por huelva,Por Huelva,,,76;106,2022-05,2026-07,45,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 levanta jaen,Levanta Jaén,,,74;104,2022-06,2026-07,44,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+pnc,PNC,,,26;72;504;911,2018-09,2026-07,44,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 pnc partido nacionalista canario,PNC (Partido Nacionalista Canario),,,504,2022-10,2026-10,44,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 por un mundo mas justo m+j,Por un Mundo más Justo (M+J),,,25,2022-10,2026-10,44,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 partido riojano,Partido Riojano,,,1701,2022-10,2026-10,43,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-pnc,PNC,,,72;504;911,2021-11,2026-07,43,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-cdc,CDC,,,907,2022-10,2026-10,42,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+cca nc,CCa-NC,,,13;501,2019-11,2023-07,42,intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+crida nacional per la republica,Crida Nacional per la República,,,33;909,2018-10,2026-07,42,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+mes compromis,Més Compromís,COMPROMIS,,7;1001,2019-11,2023-07,42,intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
 partido castellano tierra comunera recortes cero,Partido Castellano-Tierra Comunera-Recortes Cero,,,812,2022-10,2026-07,42,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-pi proposta per les illes,PI (Proposta per les Illes),,,402,2022-10,2026-07,42,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 andalucia por si,Andalucía Por Sí,,,107,2022-10,2026-07,41,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-crida nacional per la republica,Crida Nacional per la República,,,909,2022-10,2026-07,41,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 payj partido anticorrupcion y justicia,PAYJ (Partido Anticorrupción y Justicia),,,1204,2022-10,2026-07,41,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 poble lliure front republica,Poble Lliure (Front República),,,910,2022-10,2026-07,41,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 pp+ciudadanos,PP+Ciudadanos,CS,,1603;1650,2022-10,2026-07,41,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 soms valencians,Soms Valencians,,,1003,2022-10,2026-07,41,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 union regionalista,Unión Regionalista,,,811,2022-10,2026-07,41,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+c,C,,,4,2016-01,2019-11,39,recuerdo_voto
+junts,Junts,JUNTS,,9;902,2019-12,2026-10,39,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
 cca,CCa,CC,,503,2023-06,2026-10,37,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-junts,Junts,JUNTS,,902,2023-07,2026-10,36,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
-jxcat,JxCat,JUNTS,,9;902,2021-01,2024-05,36,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;simpatia;voto_simpatia
+som valencians,Som Valencians,,,25;26;27;30;64,2016-01,2022-09,37,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+convergencia,Convergència,,,5;32;36,2015-07,2022-09,35,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 drago canarias verdes,Drago Canarias Verdes,,,506,2023-07,2026-10,35,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 marea de vigo,Marea de Vigo,,,1201;1210,2023-04,2026-07,34,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 asg,ASG,,,505,2023-05,2026-07,33,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+poble lliure,Poble Lliure,,,62,2019-05,2022-09,33,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 caminando juntos,Caminando Juntos,,,26,2023-07,2026-07,32,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+cnxr,CNxR,,,60,2019-06,2022-09,32,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+payj,PAYJ,,,41,2019-06,2022-09,32,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+pi,PI,,,24;40,2017-07,2022-09,32,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+pr+,PR+,,,51,2019-06,2022-09,32,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+recortes cero grupo verde,Recortes Cero-Grupo Verde,,,45,2019-06,2022-09,32,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 frente obrero,Frente Obrero,,,27,2024-02,2026-10,30,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 mxme mes per menorca,MXME (Més per Menorca),,,403,2023-04,2026-07,30,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-otros partidos,Otros partidos,OTRO,,95;995;8995,2021-01,2023-09,30,intencion_alternativa;recuerdo_votantes_r;recuerdo_voto;voto_simpatia
 c s,C's,CS,,4;5,2021-01,2023-07,29,recuerdo_voto
-cca nc,CCa-NC,,,13;501,2021-01,2023-07,29,intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;voto_simpatia
-mes compromis,Més Compromís,COMPROMIS,,7;1001,2021-01,2023-07,29,intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;voto_simpatia
-na+,NA+ | Na+,UPN,,14;1501,2021-01,2023-07,29,intencion_voto_r;recuerdo_votantes_r;recuerdo_voto;voto_simpatia
+unidos podemos,Unidos Podemos,,,3;17;18;19;20;21;22;23;25;94,2016-07,2019-02,29,cercania;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
 democracia ourensana,Democracia Ourensana,,,1212,2024-01,2026-07,27,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 alianca catalana,Aliança Catalana,,,915,2024-06,2026-10,26,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+ppl,PPL,,,49,2019-11,2022-09,26,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 se acabo la fiesta,Se Acabó la Fiesta | Se Acabó la fiesta,SALF,,28;5006,2024-06,2026-10,26,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 comuns sumar,Comuns Sumar,,,912,2024-05,2026-10,25,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 alhora,Alhora,,,916,2024-06,2026-09,24,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 elkarrekin podemos,Elkarrekin Podemos | Elkarrekin-Podemos,ELKARREKIN,,1603;1604,2024-04,2026-10,24,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+adelante sevilla,Adelante Sevilla,,,90,2019-06,2021-11,23,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 espazo comun galeguista,Espazo Común Galeguista,,,1213,2024-02,2026-07,23,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+nabai,NaBai,,,10;11,2006-03,2011-07,23,intencion_voto;recuerdo_voto;simpatia;voto_simpatia
+santiago aberta,Santiago Aberta,,,57,2019-06,2021-11,23,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 ahora republicas,Ahora Repúblicas,,,5002,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 cat junts+,Cat-Junts+,,,913,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 compromiso por europa,Compromiso por Europa,COMPROMIS,,5005,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 cup dt,CUP-DT,CUP,,914,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+ea,EA,,,9,2006-03,2008-02,22,intencion_voto;recuerdo_voto;simpatia;voto_simpatia
 elkarrekin podemos iu,Elkarrekin Podemos-IU,ELKARREKIN,,1603,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+iu en cataluna icv,IU (en Cataluña ICV),,,3,2013-12,2015-12,22,recuerdo_voto
 junts i lliures per europa,Junts i Lliures per Europa,JUNTS,,5003,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 la espana olvidada existe,La España Olvidada Existe,,,5007,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+pnc partido nacionalista catalan,PNC (Partido Nacionalista Catalán),,,72;911,2020-11,2022-10,22,cercania;intencion_alternativa;intencion_voto;simpatia
 por una europa solidaria,Por una Europa Solidaria,,,5004,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 sumar euskadi,Sumar Euskadi,SUMAR,,1605,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 unidas podemos cambiar europa,Unidas Podemos Cambiar Europa,UP,,5001,2024-06,2026-07,22,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-pnc partido nacionalista catalan,PNC (Partido Nacionalista Catalán),,,72;911,2021-01,2022-10,20,cercania;intencion_alternativa;intencion_voto;simpatia
-pi,PI,,,40,2021-01,2022-09,19,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-cnxr,CNxR,,,60,2021-01,2022-09,18,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-convergencia,Convergència,,,36,2021-01,2022-09,18,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-payj,PAYJ,,,41,2021-01,2022-09,18,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-poble lliure,Poble Lliure,,,62,2021-01,2022-09,18,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-pp+c s,PP+C s,,,70,2021-01,2022-09,18,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-ppl,PPL,,,49,2021-01,2022-09,18,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-pr+,PR+,,,51,2021-01,2022-09,18,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-recortes cero grupo verde,Recortes Cero-Grupo Verde,,,45,2021-01,2022-09,18,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-som valencians,Som Valencians,,,64,2021-01,2022-09,18,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+compromis podemos,Compromís-Podemos,COMPROMIS,,7;93,2016-01,2019-02,21,intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
+pp+c s,PP+C s | PP+C's,,,70,2020-11,2022-09,19,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+amaiur,Amaiur,,,6,2012-01,2015-10,16,intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+compromis equo,Compromís Equo | Compromís-Equo,COMPROMIS,,11,2012-01,2015-10,16,intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 marea galeguista en marea compromisoxgalicia partido galeguista,Marea Galeguista (En Marea-CompromisoXGalicia-Partido Galeguista),COMPROMIS,,1211,2024-01,2026-07,16,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+na bai,Na Bai | Na-Bai,,,10;11;62,2006-05,2014-07,16,intencion_voto;recuerdo_voto;simpatia;voto_simpatia
+foro asturias,Foro Asturias,,,15,2016-07,2019-09,15,cercania;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+voto blanco,Voto blanco,,,96,2019-11,2021-01,14,intencion_alternativa;intencion_voto;intencion_voto_r
 valladolid toma la palabra,Valladolid Toma la Palabra | Valladolid Toma la palabra,,,814,2023-05,2026-07,12,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
-cc,CC,CC,,503,2022-10,2023-10,10,cercania;intencion_alternativa;intencion_voto;simpatia
-adelante sevilla,Adelante Sevilla,,,90,2021-01,2021-11,9,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
-santiago aberta,Santiago Aberta,,,57,2021-01,2021-11,9,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+no votaria a ningun otro partido cita el mismo pa,(NO LEER) No votaría a ningún otro partido (cita el mismo pa,NO_VOTARIA,,93,2020-10,2022-01,11,intencion_alternativa
+iu icv,IU-ICV | IU/ICV,,,3,2006-04,2008-07,10,intencion_voto;recuerdo_voto;simpatia;voto_simpatia
+ppl populares en libertad,PPL (Populares en Libertad),,,49,2019-06,2020-05,10,cercania;intencion_voto;intencion_voto_r;simpatia
 juex,JUEX,,,1103,2025-12,2026-07,8,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
 juntos levanta,JUNTOS-LEVANTA,,,1102,2025-12,2026-07,8,cercania;intencion_alternativa;intencion_voto;simpatia
-no votaria a ningun otro partido cita el mismo pa,(NO LEER) No votaría a ningún otro partido (cita el mismo pa,NO_VOTARIA,,93,2021-01,2022-01,8,intencion_alternativa
+prc partido regionalista de cantabria,PRC (Partido Regionalista de Cantabria),,,43,2019-05,2020-03,8,cercania;simpatia
 existe,EXISTE | Existe,,,202;207,2023-07,2026-07,7,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+mdyc mov por la dignidad y la ciudadania,MDyC (Mov. por la Dignidad y la Ciudadaní­a),,,47,2019-06,2020-03,7,cercania;intencion_voto;intencion_voto_r;simpatia
 movimiento sumar,Movimiento Sumar,SUMAR,,21,2023-06,2024-02,7,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 ahora decide espana vaciada,Ahora Decide-España Vaciada,,,817,2026-02,2026-07,6,cercania;intencion_alternativa;intencion_voto;simpatia
 asg agrupacion socialista gomera,ASG (Agrupación Socialista Gomera),,,505,2023-04,2023-12,6,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 coalicion de izquierdas,Coalición de izquierdas,,,29,2026-04,2026-10,6,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 compromiso por pais vasco,Compromiso por País Vasco,COMPROMIS,,1205,2024-06,2025-05,6,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+dil cdc,DiL-CDC,,,9,2016-01,2016-06,6,recuerdo_voto
 drago verdes canarias,Drago Verdes Canarias,,,506,2023-05,2023-12,6,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 en comun iu movimiento sumar verdes equo,En Común (IU-Movimiento Sumar-Verdes Equo),SUMAR,,815,2026-02,2026-07,6,cercania;intencion_alternativa;intencion_voto;simpatia
 iu movimiento sumar,IU-MOVIMIENTO SUMAR,SUMAR,,205,2026-02,2026-07,6,cercania;intencion_alternativa;intencion_voto;simpatia
+iu up,IU-UP,,,5,2016-01,2016-06,6,recuerdo_voto
 marea galeguista en marea compromisoxpais vasco partido galeguista,Marea Galeguista (En Marea-CompromisoXPaís Vasco-Partido Galeguista),COMPROMIS,,1211,2024-06,2025-05,6,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+mes per mallorca,MÉS per Mallorca | Més per Mallorca,,,18;25;27,2015-07,2019-02,6,cercania;intencion_voto;simpatia
 pcas tc rc,PCAS-TC-RC,,,87,2022-03,2022-09,6,cercania;intencion_alternativa;intencion_voto;simpatia
 podemos alianza verde,Podemos-Alianza Verde,,,816,2026-02,2026-07,6,cercania;intencion_alternativa;intencion_voto;simpatia
 podemos av,PODEMOS-AV,,,206,2026-02,2026-07,6,cercania;intencion_alternativa;intencion_voto;simpatia
 unidas podemos castilla y leon podemos iu av,Unidas Podemos Castilla y León (Podemos-IU-AV),UP,,818,2026-02,2026-07,6,cercania;intencion_alternativa;intencion_voto;simpatia
 urcl,URCL,,,92,2022-03,2022-09,6,cercania;intencion_alternativa;intencion_voto;simpatia
+fac foro asturias,FAC (Foro Asturias),,,15,2019-11,2020-03,5,cercania;intencion_voto;simpatia
+mdyc movimiento por la dignidad y la ciudadania,MDyC (Movimiento por la Dignidad y la Ciudadaní­a),,,47,2019-12,2020-05,5,cercania;intencion_voto;simpatia
 otros partidos autonomicos,Otros partidos autonómicos,OTRO,,8889,2023-07,2023-12,5,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 otros partidos de derecha,Otros partidos de derecha,OTRO,,8994,2023-07,2023-12,5,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 otros partidos de izquierda,Otros partidos de izquierda,OTRO,,8993,2023-07,2023-12,5,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 otros partidos locales,Otros partidos locales,OTRO,,8888,2023-07,2023-12,5,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+partido pirata,Partido Pirata,,,18;24;26;68,2014-07,2017-04,5,intencion_voto;simpatia
+pi proposta per les illes balears,PI (Proposta per les Illes Balears),,,40,2019-12,2020-05,5,cercania;intencion_voto;simpatia
 valents,Valents,,,912,2023-07,2023-12,5,intencion_voto_r;voto_simpatia
+bng bloque nacionalista galego,BNG (Bloque Nacionalista Galego),BNG,,24,2019-11,2020-03,4,cercania
+convergencia cdc,Convergència (CDC),,,8;9;36,2016-07,2019-01,4,cercania;intencion_voto;intencion_voto_r;recuerdo_voto;simpatia;voto_simpatia
 en comun up,En Común-UP,EN_COMUN_GAL,,1202,2023-04,2023-07,4,recuerdo_voto
 existe teruel existe,Existe (Teruel Existe),TERUEL_EXISTE,,202,2023-09,2023-12,4,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+falange,Falange,,,19;20;22;35,2015-04,2018-09,4,cercania;intencion_voto;simpatia
 up,UP,UP,,4,2023-04,2023-07,4,recuerdo_voto
+junts pel si,Junts Pel Sí | Junts pel Sí,JUNTS,,23;27;32,2016-01,2017-10,3,intencion_voto;simpatia
 marea galeguista,Marea Galeguista,,,1211,2024-03,2024-05,3,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+mas pais chunta aragonesista,Más País-Chunta Aragonesista,MAS_PAIS,,30,2019-11,2020-02,3,intencion_voto_r;voto_simpatia
+pa,PA,,,18;29;64,2014-07,2016-10,3,intencion_voto;simpatia
+plataforma manuel valls,Plataforma Manuel Valls,,,55,2019-06,2019-09,3,cercania;intencion_voto;intencion_voto_r;simpatia
 adelante,Adelante,,,101,2023-05,2023-07,2,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+alianza nacional,Alianza Nacional,,,28;75,2014-07,2016-04,2,intencion_voto;simpatia
 compromiso por galiza,Compromiso por Galiza,COMPROMIS,,1205,2025-04,2025-06,2,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+convergencia democracia i llibertat,Convergència (Democràcia i Llibertat),,,9,2016-01,2016-04,2,intencion_voto;intencion_voto_r;simpatia;voto_simpatia
+eb escanos en blanco,EB (Escaños en Blanco) | EB (Escaños en blanco),ESCANOS_BLANCO,,19;61,2014-07,2015-07,2,intencion_voto;simpatia
+impulso social,Impulso Social | Impulso social,,,25;63,2014-07,2015-04,2,intencion_voto;simpatia
+iu unidad popular,IU (Unidad Popular),,,5,2016-01,2016-04,2,intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 marea galeguista en marea compromisoxgaliza partido galeguista,Marea Galeguista (En Marea-CompromisoXGaliza-Partido Galeguista),COMPROMIS,,1211,2025-04,2025-06,2,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia
+mes,MES | MÉS,,,25;30,2018-09,2018-10,2,cercania;intencion_voto
+mes mes per mallorca,MÉS (Més Per Mallorca),,,19;26,2016-01,2016-04,2,intencion_voto;simpatia
+na+ upn,NA+ (UPN) | Na+ (UPN),,,14,2019-12,2020-01,2,recuerdo_voto;simpatia
+partido x,Partido X,,,25;33,2015-07,2017-10,2,intencion_voto;simpatia
+pcpe partido comunista de los pueblos de espana,PCPE (Partido Comunista de los Pueblos de España),,,30,2016-01,2016-04,2,intencion_voto;simpatia
 podemos iu av,Podemos-IU-AV,UP,,4,2025-12,2026-01,2,cercania;intencion_alternativa;intencion_voto;simpatia
+sain,SAIn | SAin,,,26;28,2017-07,2018-10,2,cercania;intencion_voto;simpatia
+unio,Unió,,,17;33,2015-10,2016-01,2,intencion_voto;simpatia;voto_simpatia
 verdes equo,Verdes Equo | Verdes-Equo,,,11,2023-06,2023-07,2,cercania;intencion_alternativa;intencion_voto;intencion_voto_r;simpatia;voto_simpatia
 1102,1102,,,1102,2025-12,2025-12,1,intencion_voto_r
 29,29,,,29,2026-09,2026-09,1,intencion_voto_r
 90,-90,,,-90,2025-10,2025-10,1,recuerdo_votantes_r
+abstencion,Abstención,NO_VOTARIA,,97,2019-12,2019-12,1,recuerdo_voto
 agrupacion de electores se acabo la fiesta,Agrupación de electores Se Acabó la Fiesta,SALF,,5006,2024-06,2024-06,1,cercania;intencion_alternativa;intencion_voto;simpatia
+alter,ALTER,,,71,2014-07,2014-07,1,intencion_voto;simpatia
+anc,ANC,,,22,2015-07,2015-07,1,intencion_voto;simpatia
+anova,ANOVA,,,57,2014-07,2014-07,1,intencion_voto;simpatia
 cca pnc,CCa-PNC,CC,,501,2023-06,2023-06,1,cercania;intencion_alternativa;intencion_voto;simpatia
+ccd ciudadanos de centro democratico,CCD (Ciudadanos de Centro Democrático),CS,,26,2016-01,2016-01,1,intencion_voto;simpatia
+coalicion patriotica espana,Coalición Patriótica España,,,32,2018-10,2018-10,1,intencion_voto
+der,DER,,,56,2014-07,2014-07,1,intencion_voto;simpatia
+dn democracia nacional,DN (Democracia Nacional),,,27,2016-07,2016-07,1,intencion_voto;simpatia
+ecologistas en accion,Ecologistas en Acción,,,26,2015-07,2015-07,1,intencion_voto;simpatia
+el partido x,El partido X,,,59,2014-07,2014-07,1,intencion_voto;simpatia
+eu,EU,,,29,2018-11,2018-11,1,intencion_voto
+falange de las jons,Falange de las JONS,,,26,2018-07,2018-07,1,intencion_voto;simpatia
+falange espanola,Falange Española,,,73,2014-07,2014-07,1,intencion_voto;simpatia
 frente amplio,Frente Amplio,,,30,2026-10,2026-10,1,cercania;intencion_alternativa;intencion_voto;simpatia;voto_simpatia
 frente obreo,Frente Obreo,,,27,2025-01,2025-01,1,intencion_alternativa
+fuerza nueva,Fuerza Nueva,,,72,2014-07,2014-07,1,intencion_voto;simpatia
+icv,ICV,,,32,2017-07,2017-07,1,intencion_voto;simpatia
+iniciativa feminista,Iniciativa Feminista,,,17,2016-01,2016-01,1,intencion_voto;simpatia
+junts per catalunya,Junts Per Catalunya,JUNTS,,29,2018-07,2018-07,1,intencion_voto;simpatia
+la espana en marcha,La España en Marcha,,,74,2014-07,2014-07,1,intencion_voto;simpatia
 levanta jaen merece mas,"Levanta, Jaén Merece Más",,,74,2022-05,2022-05,1,intencion_alternativa;intencion_voto;simpatia
 los verdes grupo verde,Los Verdes-Grupo Verde,,,10,2023-07,2023-07,1,intencion_voto_r;voto_simpatia
 marea galeguista en marea compromiso por galicia partido galeguista,Marea Galeguista (En Marea-Compromiso por Galicia-Partido Galeguista),COMPROMIS,,1211,2025-07,2025-07,1,cercania;intencion_voto
 mdyc movimiento por la dignidad y ciudadania,MDyC (Movimiento por la Dignidad y Ciudadanía),,,1802,2022-10,2022-10,1,intencion_alternativa
+msr movimiento social republicano,MSR (Movimiento Social Republicano),,,18,2016-07,2016-07,1,intencion_voto;simpatia
+no estaba legalizado el partido,No estaba legalizado el partido,,,10,2011-11,2011-11,1,recuerdo_voto
+no votara,No votará,,,97,2019-11,2019-11,1,intencion_voto_r
+nos up,Nós-UP,,,25,2016-07,2016-07,1,intencion_voto;simpatia
+p lib,P-LIB,,,28,2018-09,2018-09,1,cercania;intencion_voto
+pa partido andalucista,PA (Partido Andalucista),,,30,2015-07,2015-07,1,intencion_voto;simpatia
+partido andalucista,Partido Andalucista,,,23,2017-04,2017-04,1,intencion_voto;simpatia
+partido cannabico,Partido Cannábico,,,27,2017-01,2017-01,1,intencion_voto;simpatia
 partido castellano tierra comunera,Partido Castellano-Tierra Comunera,,,812,2023-07,2023-07,1,intencion_voto_r;voto_simpatia
+partido comunista de los pueblos de espana,Partido Comunista de los Pueblos de España,,,25,2017-04,2017-04,1,intencion_voto;simpatia
 pdecat e ciu,PDeCAT-E-CiU,,,905,2023-07,2023-07,1,intencion_voto_r;voto_simpatia
+pfe,PFE,,,32,2018-09,2018-09,1,cercania;intencion_voto
+pjpe,PJPE,,,33,2018-11,2018-11,1,intencion_voto
 plataforma por jaen,Plataforma por Jaén,,,74,2022-05,2022-05,1,cercania
+posi,POSI,,,34,2018-10,2018-10,1,intencion_voto
+pp+cs,PP+Cs,,,70,2020-03,2020-03,1,cercania;intencion_alternativa;intencion_voto;simpatia
+prc partidos regionalista de cantabria,PRC (Partidos Regionalista de Cantabria),,,43,2019-05,2019-05,1,intencion_voto
+psm,PSM,,,70,2014-07,2014-07,1,intencion_voto;simpatia
+psm entesa nacionalista,PSM-Entesa Nacionalista,,,21,2016-10,2016-10,1,intencion_voto;simpatia
+pxl partido por la libertad,PxL (Partido por la Libertad),,,32,2016-07,2016-07,1,intencion_voto;simpatia
+red,Red,,,69,2014-07,2014-07,1,intencion_voto;simpatia
+sain solidaridad y autogestion internacionalista,SAIn (Solidaridad y Autogestión Internacionalista),,,22,2016-07,2016-07,1,intencion_voto;simpatia
+som catalans,Som Catalans,,,34,2016-01,2016-01,1,intencion_voto;simpatia
+somos nos,Somos Nós,,,21,2016-01,2016-01,1,intencion_voto;simpatia
+tierra comunera,Tierra Comunera,,,18,2015-07,2015-07,1,intencion_voto;simpatia
 toma la palabra,Toma la palabra,,,814,2023-04,2023-04,1,cercania;intencion_alternativa;intencion_voto;simpatia
-voto blanco,Voto blanco,,,96,2021-01,2021-01,1,intencion_voto_r
+un pais en comun,Un País en Común,EN_COMUN_GAL,,28,2017-04,2017-04,1,intencion_voto;simpatia
+unio valenciana,Unió Valenciana,,,22,2018-04,2018-04,1,intencion_voto;simpatia;voto_simpatia
+upn na+,UPN (NA+),,,14,2019-12,2019-12,1,intencion_voto
+upn navarra suma,UPN (Navarra Suma),UPN,,14,2019-05,2019-05,1,recuerdo_voto

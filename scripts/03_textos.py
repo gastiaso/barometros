@@ -7,14 +7,16 @@ import glob, os, re, subprocess, sys
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
 
 def columnas(pdf, out):
-    info = subprocess.run(["pdfinfo", pdf], capture_output=True, text=True).stdout
+    # Salida en UTF-8 y sin romperse por bytes sueltos: algunos PDF de 2006-2019 traen los metadatos en latin-1
+    info = subprocess.run(["pdfinfo", pdf], capture_output=True, encoding="utf-8", errors="replace").stdout
     pages = int(re.search(r"Pages:\s+(\d+)", info).group(1))
     w, h = map(float, re.search(r"Page size:\s+([\d.]+) x ([\d.]+)", info).groups())
     txt = []
     for p in range(1, pages + 1):
         for x in (0, w / 2):
             r = subprocess.run(["pdftotext", "-f", str(p), "-l", str(p), "-r", "72", "-x", str(int(x)), "-y", "0",
-                                "-W", str(int(w / 2) + 1), "-H", str(int(h) + 1), pdf, "-"], capture_output=True, text=True)
+                                "-W", str(int(w / 2) + 1), "-H", str(int(h) + 1), pdf, "-"], capture_output=True,
+                               encoding="utf-8", errors="replace")
             txt.append(r.stdout)
     open(out, "w", encoding="utf-8").write("\n".join(txt))
 

@@ -7,6 +7,8 @@
 suppressPackageStartupMessages({ library(dplyr); library(tidyr) })
 for (f in list.files("R", full.names = TRUE)) source(f, encoding = "UTF-8")
 targets::tar_load(microdatos); d <- microdatos
+# el análisis se hizo con los barómetros de 2021-2026 (la variante se usó hasta oct-2026): no incluye la ampliación
+d <- d[d$mes >= "2021-01", ]
 res <- readr::read_csv("inventario/resultados_electorales.csv", col_types = "cccc")
 obj <- objetivos_recuerdo(res)
 # variante «solo votantes» (la anterior a oct-2026): un solo margen con abstención y partidos entre quienes recuerdan
@@ -15,7 +17,7 @@ d$peso_votantes <- d$peso
 diag <- list()
 for (e in unique(d$estudio)) {
   i <- which(d$estudio == e)
-  el <- if (d$mes[i[1]] >= "2023-09") "2023-07" else "2019-11"
+  el <- eleccion_referencia(e, d$mes[i[1]])
   rec <- as.character(d$recuerdo_voto[i])
   cel <- ifelse(rec %in% "NO_VOTO", "ABST", celda_recuerdo(rec, el))
   part <- obj[[el]]$participacion[["VOTO"]]

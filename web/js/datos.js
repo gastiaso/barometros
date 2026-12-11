@@ -97,7 +97,8 @@ const etiqueta = (concepto, id) => {
   const persona = /^(lider|ministro)_/;
   if (persona.test(concepto) || persona.test(id)) {
     const k = persona.test(id) ? id : concepto;
-    return (META.conceptos[k]?.etiqueta || k).replace(/^Valoración de /, '').replace(/ \(1-10\)$/, '');
+    // sin la escala: «(1-10)» o «(0-10 hasta ene-2019; 1-10 desde feb-2019)»
+    return (META.conceptos[k]?.etiqueta || k).replace(/^Valoración de /, '').replace(/ \([01]-10[^)]*\)$/, '');
   }
   return String(LAB[concepto]?.[id] ?? id).replace(/^\(NO LEER\)\s*/i, '');
 };
@@ -158,6 +159,7 @@ async function calcular(cfg) {
         const k0 = mapas[0][c0 - 1];
         if (isNP[k0] || (cfg.exNR && isNR[k0])) continue;
         const w = peso[r];
+        if (w !== w) continue;   // peso vacío (NaN): peso_estudios no existe antes de 2021; ese mes queda sin dato
         base[g] += w; base2[g] += w * w; n[g]++;
         if (P.tipo === 'cat') { num[g * K + k0] += w; for (const kb of enBloque[k0]) num[g * K + kb] += w; continue; }
         for (let j = 0; j < cs.length; j++) {           // hasta tres menciones, sin contar dos veces la misma
@@ -181,6 +183,8 @@ async function calcular(cfg) {
   }
   // medias (líderes, ideología)
   const cs = P.cols.map(c => COLS[c]);
+  // líderes y ministros se guardan desplazados en uno (0 = sin dato) porque hasta ene-2019 la escala empieza en 0
+  const desp = P.cols.map(c => META.columnas[c].desplazamiento || 0);
   for (const e of meses) {
     const K = cs.length;
     const sw = new Float64Array(G * K), sw2 = new Float64Array(G * K), swx = new Float64Array(G * K), swx2 = new Float64Array(G * K), n = new Uint32Array(G * K);
@@ -189,8 +193,10 @@ async function calcular(cfg) {
       let g = 0;
       if (gcol) { g = gcol[r] - 1; if (g < 0 || g === gNP) continue; }
       const w = peso[r];
+      if (w !== w) continue;
       for (let k = 0; k < K; k++) {
-        const v = cs[k][r]; if (v === 0) continue;
+        const c = cs[k][r]; if (c === 0) continue;
+        const v = c - desp[k];
         const i = g * K + k; sw[i] += w; sw2[i] += w * w; swx[i] += w * v; swx2[i] += w * v * v; n[i]++;
       }
     }
@@ -357,7 +363,7 @@ const mesesRuptura = r => (r.mes || '').includes('…') ? [r.mes.slice(0, 7)] : 
    de estudios, el mismo desde entonces. Con él, R10 deja de ser un corte: queda como ruptura B con su nota. */
 const pesoEstudios = cfg => !!cfg.pesoEstudios && !!META.columnas.peso_estudios;
 const RUPTURA_ESTUDIOS = 'R10';
-const NOTA_ESTUDIOS = 'Peso homogéneo con nivel de estudios: hasta octubre de 2023 el peso del CIS no ajustaba por nivel de estudios (R10); aquí se ajusta por raking al nivel de estudios dentro de cada grupo de sexo y edad, con la estructura educativa de noviembre y diciembre de 2023, y desde noviembre de 2023 es el peso del CIS. Es una estimación propia: no coincide con las tablas del CIS anteriores a noviembre de 2023. El margen de error usa el efecto de diseño de los nuevos pesos.';
+const NOTA_ESTUDIOS = 'Peso homogéneo con nivel de estudios: hasta octubre de 2023 el peso del CIS no ajustaba por nivel de estudios (R10); aquí se ajusta por raking al nivel de estudios dentro de cada grupo de sexo y edad, con la estructura educativa de noviembre y diciembre de 2023, y desde noviembre de 2023 es el peso del CIS. Antes de 2021 no hay peso homogéneo (la lista de estudios es otra y no hay márgenes comparables): esos meses quedan sin dato. Es una estimación propia: no coincide con las tablas del CIS anteriores a noviembre de 2023. El margen de error usa el efecto de diseño de los nuevos pesos.';
 function rupturas(cfg) {
   const ids = new Set(conceptosDe(cfg).flatMap(c => META.conceptos[c]?.rupturas || []));
   const homogeneo = pesoEstudios(cfg);
@@ -436,6 +442,6 @@ function resolver(lista) {
     if (cat1Etq) r.cat1 = porEtq(preg(p.preg).cols[0], cat1Etq);
     if (yEtq) r.y = { preg: yEtq[0], cat: porEtq(preg(yEtq[0]).cols[0], yEtq[1]) };
     if (indEtq) r.ind = { preg: indEtq[0], cat: porEtq(preg(indEtq[0]).cols[0], indEtq[1]) };
-    return r;
+    return conPeriodo(r);   // periodo por defecto (comun.js)
   });
 }

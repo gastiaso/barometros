@@ -13,6 +13,15 @@ function showTip(html, ev) {
 }
 const hideTip = () => { tip.hidden = true; };
 
+const HUECO_MAX = 6;   // barómetros sin la pregunta que la línea puede saltar (los líderes de 2006-2018 son trimestrales)
+
+/* Primer y último índice de mes con algún dato en las series visibles */
+function tramoConDatos(ser) {
+  let i0 = Infinity, i1 = -1;
+  ser.forEach(s => s.pts.forEach((p, i) => { if (p.v != null) { if (i < i0) i0 = i; if (i > i1) i1 = i; } }));
+  return i1 < 0 ? [0, 0] : [i0, i1];
+}
+
 function dibujar(host, res, cfg) {
   const ser = series(res, cfg);
   const visibles = ser.filter(s => s.pts.some(p => p.v != null));
@@ -30,7 +39,9 @@ function dibujar(host, res, cfg) {
     .attr('width', W).attr('height', H).attr('font-family', PAL.font).attr('font-size', 12).style('background', PAL.surface)
     .attr('role', 'img').attr('aria-label', tituloPanel(cfg, res));
   const meses = res.filas.map(f => f.e.mes);
-  const x = d3.scaleUtc().domain([fecha(meses[0]), fecha(meses[meses.length - 1])]).range([m.l, W - m.r]);
+  // el eje empieza en el primer mes con dato: muchas preguntas no existen en toda la serie (desde 2006)
+  const [i0, i1] = tramoConDatos(visibles);
+  const x = d3.scaleUtc().domain([fecha(meses[i0]), fecha(meses[i1])]).range([m.l, W - m.r]);
   const banda = cfg.banda ?? !cfg.cruce;
   const vals = visibles.flatMap(s => s.pts.flatMap(p => p.v == null ? [] : banda ? [p.lo, p.hi, p.v] : [p.v]));
   let lo = d3.min(vals), hi = d3.max(vals);
@@ -46,7 +57,7 @@ function dibujar(host, res, cfg) {
     .call(d3.axisBottom(x).tickValues(anos.filter((_, i) => i % paso === 0)).tickFormat(d3.utcFormat('%Y')).tickSizeOuter(0)).call(axis);
 
   // rupturas
-  const rup = rupturas(cfg).filter(r => r.m >= meses[0] && r.m <= meses[meses.length - 1]);
+  const rup = rupturas(cfg).filter(r => r.m >= meses[i0] && r.m <= meses[i1]);
   const marcas = cfg.sinRupturas ? [] : [...d3.group(rup, r => r.m)].map(([mes, rs]) => ({ mes, rs, x: x(fecha(mes)), esC: rs.some(r => r.tipo === 'C') }));
   marcas.forEach(mk => {
     const g = svg.append('g');
@@ -60,8 +71,8 @@ function dibujar(host, res, cfg) {
   });
   // convocatorias electorales (capa opcional): generales y europeas con línea punteada y rótulo en la base;
   // autonómicas y municipales, marca corta en el eje. Solo convocatorias: ningún otro acontecimiento.
-  const finMes = meses[meses.length - 1];
-  const evs = cfg.elecciones && META.eventos ? META.eventos.filter(e => e.fecha.slice(0, 7) >= meses[0] && e.fecha.slice(0, 7) <= finMes) : [];
+  const finMes = meses[i1];
+  const evs = cfg.elecciones && META.eventos ? META.eventos.filter(e => e.fecha.slice(0, 7) >= meses[i0] && e.fecha.slice(0, 7) <= finMes) : [];
   [...d3.group(evs, e => e.fecha)].forEach(([f, es]) => {
     const xe = Math.min(x.range()[1], x(new Date(f + 'T00:00:00Z'))), mayor = es.some(e => e.ambito === 'generales' || e.ambito === 'europeas');
     const g = svg.append('g');
@@ -90,7 +101,10 @@ function dibujar(host, res, cfg) {
   // bandas, líneas y puntos aislados. La línea une los meses en que se hizo la pregunta (los ministros se valoran
   // cada tres meses; algunas preguntas faltan un mes) y se corta donde la respuesta no existe o no llega a 50 casos.
   const def = p => p.v != null;
-  const preguntados = s => s.pts.filter(p => p.n > 0 || p.v != null);
+  // los meses en que no se pregunta se saltan (la línea los une), salvo huecos de más de HUECO_MAX barómetros: un
+  // líder valorado en 2017 y otra vez en 2022 no debe quedar unido por una recta de cinco años
+  const preguntados = s => s.pts.filter(p => p.n > 0 || p.v != null).flatMap((p, i, a) =>
+    i > 0 && ESTI[p.mes] - ESTI[a[i - 1].mes] > HUECO_MAX ? [{ mes: p.mes, v: null }, p] : [p]);
   if (banda) {
     const area = d3.area().defined(def).x(p => x(fecha(p.mes))).y0(p => y(p.lo)).y1(p => y(p.hi));
     ser.forEach(s => svg.append('path').attr('d', area(preguntados(s))).attr('fill', col[s.id]).attr('fill-opacity', PAL.band).attr('stroke', 'none'));

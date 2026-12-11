@@ -4,6 +4,11 @@ Registro de los cambios que afectan a los datos publicados (Parquet, columnas de
 
 ## Sin publicar
 
+- **«Ninguno», N.S. y N.C. en las preguntas de problemas solo cuentan en la primera mención**, como en las marginales del CIS.
+  - Desde mayo de 2019 el CIS anota «Ninguno» también en la segunda y la tercera mención de quien no da más problemas, y la web lo sumaba.
+  - «Ninguno» como problema personal baja en 2021-2026 del 18-40 % al 5-11 %; N.S. y N.C. bajan unas décimas. El resto de categorías no cambia.
+  - Un problema concreto citado después de una primera mención así se conserva: son unos 300 casos en 2006-2026.
+
 ## v2026-10 (6 de noviembre de 2026): primera versión etiquetada de los datos
 
 Primera release de los datos (`.github/workflows/version.yml`): Parquet, metadatos, inventario y sumas SHA-256 construidos desde este commit con el entorno fijado. Incluye los niveles 3 y 4 de la auditoría y el peso homogéneo con nivel de estudios, además de lo publicado desde el 24 de octubre. Los datos llegan hasta el barómetro de octubre de 2026 (estudio 3582).

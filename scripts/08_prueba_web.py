@@ -34,7 +34,9 @@ def b64e(s):   # la misma codificación que los enlaces #p= y embed.html?p= (web
 
 def servir():
     handler = functools.partial(Silencioso, directory=WEB)
-    srv = socketserver.TCPServer(("127.0.0.1", 0), handler)
+    # con hilos: el navegador pide muchas columnas a la vez y, con un solo hilo, en Windows se cortan descargas
+    srv = socketserver.ThreadingTCPServer(("127.0.0.1", 0), handler)
+    srv.daemon_threads = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     return srv, f"http://127.0.0.1:{srv.server_address[1]}/index.html"
 

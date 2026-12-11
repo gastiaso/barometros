@@ -11,24 +11,54 @@
 #    por recuerdo no la altere.
 # La referencia es noviembre de 2019 hasta agosto de 2023 y julio de 2023 desde septiembre de 2023 (R09): el barómetro
 # postelectoral de septiembre (3420) toma el recuerdo y la participación de su módulo postelectoral, que ya preguntan por el 23J.
+# Antes, la de cada estudio (REFERENCIA_RECUERDO, R31): 2004, 2008, 2011, 2015, 2016, abril y noviembre de 2019.
 # Hasta oct-2026 el margen de recuerdo era uno solo (participación y partidos) y excluía a quien no recordaba o no
 # contestaba; como casi todos ellos votaron, la abstención sobre el total quedaba por debajo de la real.
 
+# Antes de 2021 la referencia del recuerdo va por estudio, no por mes (R31): el primer barómetro que pregunta por cada
+# elección. 2917 (nov-2011) y 3121 (dic-2015) son anteriores al 20N y al 20D; 3267 (nov-2019), anterior al 10N; en 3269
+# (dic-2019, postelectoral) el recuerdo sale del módulo postelectoral (B22R), que ya pregunta por el 10N.
+REFERENCIA_RECUERDO <- c("2636" = "2004-03", "2758" = "2008-03", "2923" = "2011-11", "3124" = "2015-12",
+                         "3146" = "2016-06", "3247" = "2019-04", "3269" = "2019-11")
+eleccion_referencia <- function(estudio, mes) {
+  if (mes >= "2023-09") return("2023-07")
+  desde <- as.integer(names(REFERENCIA_RECUERDO))
+  unname(REFERENCIA_RECUERDO[max(which(desde <= as.integer(estudio)))])
+}
+
+# Celdas del reparto de los votantes: los partidos con al menos el 5 % de los votantes en la elección de referencia,
+# con sus coaliciones y confluencias (las cifras sumadas en inventario/resultados_electorales.csv); el resto, «OTROS».
 CELDAS_RECUERDO <- list(
   "2023-07" = c(PP = "PP", PSOE = "PSOE", VOX = "VOX", SUMAR = "SUMAR"),
   "2019-11" = c(PSOE = "PSOE", PP = "PP", VOX = "VOX", UNIDAS_PODEMOS = "UP", EN_COMU_PODEM = "UP",
-                EN_COMUN_UP = "UP", PODEMOS = "UP", CS = "CS")
+                EN_COMUN_UP = "UP", PODEMOS = "UP", CS = "CS"),
+  "2019-04" = c(PSOE = "PSOE", PP = "PP", CS = "CS", VOX = "VOX", UNIDAS_PODEMOS = "UP", EN_COMU_PODEM = "UP",
+                EN_COMUN_UP = "UP", PODEMOS = "UP"),
+  "2016-06" = c(PP = "PP", PSOE = "PSOE", CS = "CS", UNIDAS_PODEMOS = "UP", EN_COMU_PODEM = "UP",
+                COMPROMIS_PODEMOS_EUPV = "UP", EN_MAREA = "UP", PODEMOS = "UP"),
+  "2015-12" = c(PP = "PP", PSOE = "PSOE", CS = "CS", PODEMOS = "PODEMOS", EN_COMU_PODEM = "PODEMOS",
+                COMPROMIS_PODEMOS = "PODEMOS", EN_MAREA = "PODEMOS"),
+  "2011-11" = c(PP = "PP", PSOE = "PSOE", IU = "IU"),
+  "2008-03" = c(PSOE = "PSOE", PP = "PP"),
+  "2004-03" = c(PSOE = "PSOE", PP = "PP")
 )
 FUERA_DEL_AJUSTE <- c("NO_TENIA_EDAD", "SIN_DERECHO_VOTO", "NS", "NC", "NR", "NP")
 SIN_DERECHO <- c("NO_TENIA_EDAD", "SIN_DERECHO_VOTO", "NP")
 # pregunta de participación (participacion_g), por etiqueta
-PARTICIPACION_VOTO <- c("Votó", "Fue a votar y votó", "Votó por correo")
-PARTICIPACION_ABST <- c("No votó", "Prefirió no votar/Me abstuve", "No fue a votar porque no pudo",
+PARTICIPACION_VOTO <- c("Votó", "Fue a votar y votó", "Fué a votar y votó", "Votó por correo",
+                        "Fue a votar y votó/Votó por correo", "Votó en el colegio electoral")
+PARTICIPACION_ABST <- c("No votó", "Prefirió no votar/Me abstuve", "Prefirió no votar", "No fue a votar porque no pudo",
                         "Fue a votar pero no pudo hacerlo")
-PARTICIPACION_FUERA <- c("No tenía edad para votar", "No tenía derecho a voto", "NS", "NC", "NR", "NP")
+# «No estaba legalizado el partido al que quería votar» (2008, ANV): no dice si votó otra cosa, en blanco o nulo
+PARTICIPACION_FUERA <- c("No tenía edad para votar", "No tenía derecho a voto", "No estaba legalizado el partido al que quería votar",
+                         "NS", "NC", "NR", "NP")
 
+# Objetivos por elección. Una elección sin los cuatro datos de participación (falta el voto CERA de 2004 a 2015) queda
+# fuera: sus estudios no tienen peso_recuerdo.
+DATOS_PARTICIPACION <- c("censo_total", "censo_cera", "votantes_total", "votantes_cera")
 objetivos_recuerdo <- function(resultados) {
   r <- split(resultados, resultados$eleccion)
+  r <- r[vapply(r, \(x) all(DATOS_PARTICIPACION %in% x$dato), logical(1))]
   purrr::imap(r, \(x, el) {
     v <- stats::setNames(as.numeric(x$valor), x$dato)
     part <- (v[["votantes_total"]] - v[["votantes_cera"]]) / (v[["censo_total"]] - v[["censo_cera"]])
@@ -136,9 +166,15 @@ ponderar_recuerdo <- function(d, resultados) {
   obj <- objetivos_recuerdo(resultados)
   d$peso_recuerdo <- d$peso
   diag <- list()
+  sin_datos <- character()
   for (e in unique(d$estudio)) {
     i <- which(d$estudio == e)
-    el <- if (d$mes[i[1]] >= "2023-09") "2023-07" else "2019-11"
+    el <- eleccion_referencia(e, d$mes[i[1]])
+    if (is.null(obj[[el]])) {
+      d$peso_recuerdo[i] <- NA_real_
+      sin_datos <- union(sin_datos, el)
+      next
+    }
     margenes <- list(
       list(cel = celda_participacion(d$recuerdo_voto[i], d$participacion_g[i]), obj = obj[[el]]$participacion),
       list(cel = celda_recuerdo(d$recuerdo_voto[i], el), obj = obj[[el]]$voto)
@@ -149,6 +185,7 @@ ponderar_recuerdo <- function(d, resultados) {
     diag[[length(diag) + 1]] <- tibble::tibble(estudio = e, iteraciones = r$iter,
                                                 pct_recortado = 100 * mean(r$recortado), desvio_max = round(r$desvio_max, 6))
   }
+  if (length(sin_datos)) message("peso_recuerdo vacío: faltan datos de participación de ", paste(sort(sin_datos), collapse = ", "))
   # diagnóstico del raking por estudio, sin añadir columnas a los microdatos: lo recoge deff_recuerdo()
   attr(d, "raking_recuerdo") <- dplyr::bind_rows(diag)
   d

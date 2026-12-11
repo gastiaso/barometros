@@ -48,7 +48,9 @@ for r in cw:
     var = VAR_PREGUNTA[cid](r, c) if cid in VAR_PREGUNTA else var_of[(base, c)]
     if c not in libros:
         libros[c] = parse(os.path.join(DOCS, c, "codigo.txt"))
-        cues[c] = open(os.path.join(DOCS, c, "cues.txt"), encoding="utf-8", errors="ignore").read().splitlines()
+        # el ZIP de 3203 (enero de 2018) no trae cuestionario: sin texto, el enunciado queda «sin_extraccion»
+        ruta_cues = os.path.join(DOCS, c, "cues.txt")
+        cues[c] = open(ruta_cues, encoding="utf-8", errors="ignore").read().splitlines() if os.path.exists(ruta_cues) else []
     e = libros[c].get(var, {})
     q = pregunta(cues[c], var, e.get("pregunta"))
     rows.append({"concepto": cid, "mes": r["mes"], "estudio": c, "variable": var, "pregunta": e.get("pregunta", ""),

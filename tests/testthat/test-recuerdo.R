@@ -16,6 +16,24 @@ test_that("celda_recuerdo agrupa por elección de referencia y manda el resto a 
                c("UP", "UP", "UP", "CS", "OTROS"))
 })
 
+test_that("eleccion_referencia va por estudio antes de 2023 y por mes desde el 23J", {
+  expect_equal(eleccion_referencia("2636", "2006-03"), "2004-03")
+  expect_equal(eleccion_referencia("2754", "2008-02"), "2004-03")
+  expect_equal(eleccion_referencia("2917", "2011-11"), "2008-03")   # preelectoral: pregunta por 2008
+  expect_equal(eleccion_referencia("3267", "2019-11"), "2019-04")   # antes del 10N
+  expect_equal(eleccion_referencia("3269", "2019-12"), "2019-11")
+  expect_equal(eleccion_referencia("3413", "2023-07"), "2019-11")
+  expect_equal(eleccion_referencia("3420", "2023-09"), "2023-07")
+})
+
+test_that("objetivos_recuerdo deja fuera una elección sin los datos de participación", {
+  res <- tibble::tibble(eleccion = c(rep("2008-03", 4), rep("2023-07", 4)),
+                        dato = c("censo_total", "censo_cera", "votantes_total", "PSOE",
+                                 "censo_total", "censo_cera", "votantes_total", "votantes_cera"),
+                        valor = c("1000", "50", "750", "400", "1000", "100", "720", "20"), fuente = "")
+  expect_equal(names(objetivos_recuerdo(res)), "2023-07")
+})
+
 test_that("objetivos_recuerdo calcula la participación sin CERA y las cuotas sobre votantes", {
   res <- tibble::tibble(eleccion = "2023-07", dato = c("censo_total", "censo_cera", "votantes_total", "votantes_cera", "PP", "PSOE"),
                         valor = c("1000", "100", "720", "20", "300", "250"), fuente = "")

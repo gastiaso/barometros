@@ -10,7 +10,7 @@ const opcionesMes = sel => EST.map(e => `<option value="${e.mes}"${e.mes === sel
 
 function abrirEditor(cfg) {
   EDITANDO = cfg ? cfg.id : null;
-  BORRADOR = structuredClone(cfg ? limpio(cfg) : { preg: 'intencion_voto_r' });
+  BORRADOR = structuredClone(cfg ? limpio(cfg) : { preg: 'intencion_voto_r', desde: DESDE_DEFECTO });
   $('#ed-t').textContent = cfg ? 'Configurar panel' : 'Nuevo panel';
   $('#ed-err').textContent = '';
   pintarEditor();
@@ -93,7 +93,8 @@ async function pintarEditor() {
     b.cruce = $('#f-cruce') ? (val('f-cruce') || null) : null;
     const fc = val('f-filtro');
     b.filtro = fc ? { col: fc, val: (b.filtro && b.filtro.col === fc ? val('f-fval') : null) || nivelesDe(fc).find(id => !NR.has(id)) } : null;
-    if ($('#f-desde')) { b.desde = val('f-desde') === EST[0].mes ? null : val('f-desde'); b.hasta = val('f-hasta') === ultMes ? null : val('f-hasta'); }
+    // el inicio se guarda siempre (también mar-2006): un panel sin inicio es de antes de la ampliación (conPeriodo)
+    if ($('#f-desde')) { b.desde = val('f-desde'); b.hasta = val('f-hasta') === ultMes ? null : val('f-hasta'); }
     if ($('#f-mes')) b.mes = val('f-mes') === ultMes ? null : val('f-mes');
     if ($('#f-mesA')) { b.mesA = val('f-mesA'); b.mesB = val('f-mesB') === ultMes ? null : val('f-mesB'); }
     if ($('#f-acum')) b.acum = +val('f-acum');

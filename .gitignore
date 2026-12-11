@@ -14,3 +14,4 @@ estimacion/historico.parquet
 estimacion/historico_cache.rds
 web/img/tarjeta.png
 web/img/tarjeta.txt
+datos/raw_2006_2020/

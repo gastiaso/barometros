@@ -10,7 +10,7 @@ function cfgEmbed() {
   const q = new URLSearchParams(location.search);
   const i = Math.max(0, +(q.get('i') || 0));
   if (q.get('p')) {
-    try { const ps = JSON.parse(b64d(q.get('p'))); return Array.isArray(ps) ? ps[i] : ps; } catch (e) { return null; }
+    try { const ps = JSON.parse(b64d(q.get('p'))); return conPeriodo(Array.isArray(ps) ? ps[i] : ps); } catch (e) { return null; }
   }
   const nombre = q.get('preset');
   if (nombre && PRESETS[nombre]) return resolver(PRESETS[nombre])[i] || null;

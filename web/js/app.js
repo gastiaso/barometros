@@ -15,7 +15,7 @@ function cargarPaneles() {
   if (presetDeHash()) ps = resolver(PRESETS[presetDeHash()]);
   if (!ps) { try { ps = JSON.parse(localStorage.getItem(CLAVE) || 'null'); } catch (e) { ps = null; } }
   if (!Array.isArray(ps) || !ps.length) ps = defecto();
-  PANELES = ps.filter(p => VISTAS[p.tipo] || preg(p.preg)).map(p => ({ ...p, id: nuevoId() }));
+  PANELES = ps.filter(p => VISTAS[p.tipo] || preg(p.preg)).map(p => ({ ...conPeriodo(p), id: nuevoId() }));
 }
 function defecto() {
   return resolver(META.veda ? DEFECTO_VEDA : esMovil() ? DEFECTO_MOVIL : DEFECTO);

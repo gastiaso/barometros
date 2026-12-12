@@ -11,7 +11,7 @@ ideologia,serie+cruce,escala,Autoubicación ideológica (1-10),ESCIDEOL,autoubic
 intencion_voto,serie,abierta,Intención de voto en generales (directa),INTENCIONG,^intencion de voto en (unas )?(supuestas )?(las )?elecciones generales,0
 intencion_voto_r,serie,abierta,Intención de voto en generales [recodificada CIS],INTENCIONGR,,0
 intencion_alternativa,serie,abierta,Intención de voto alternativo,INTENCIONGALTER,,0
-voto_simpatia,serie,abierta,Voto + simpatía,VOTOSIMG,^voto simpatia,0
+voto_simpatia,serie,abierta,Voto + simpatía,VOTOSIMG;VOTOSIM,^voto simpatia,0
 simpatia,serie,abierta,Partido por el que siente más simpatía,SIMPATIA,mas simpatia,0
 cercania,serie,abierta,Partido más cercano a sus ideas,CERCANIA,mas cercano a sus ideas,0
 pref_presidente,serie,abierta,Preferencia personal como presidente del Gobierno,PREFPTE,preferencia personal como presidente,0
@@ -31,7 +31,7 @@ ocupacion_r,cruce,cerrada,Población activa e inactiva (CNO11 recodificada),CNO1
 clase_subjetiva,cruce,cerrada,Identificación subjetiva de clase,CLASESUB,,0
 clase_social,cruce,cerrada,Clase social subjetiva (detallada),CLASESOCIAL,,0
 religiosidad,cruce,cerrada,Religiosidad,RELIGION,,0
-practica_religiosa,cruce,cerrada,Frecuencia de asistencia a oficios religiosos,PRACTICARELIG6;PRACTICARELIG,,0
+practica_religiosa,cruce,cerrada,Frecuencia de asistencia a oficios religiosos,PRACTICARELIG6;PRACTICARELIG;FRECUENCIARELI,,0
 estado_civil,cruce,cerrada,Estado civil,ECIVIL,,0
 ingresos_hogar,cruce,cerrada,Ingresos netos del hogar,INGRESHOG,ingresos netos del hogar,0
 situacion_profesional,cruce,cerrada,Situación profesional,RELALAB,^situacion profesional de la persona entrevistada,0

@@ -1,10 +1,10 @@
 # Barómetro a barómetro
 
-**Las series de los barómetros mensuales del CIS desde 2021, calculadas desde los microdatos.**
+**Las series de los barómetros mensuales del CIS desde 2006, calculadas desde los microdatos.**
 
 ### → [gastiaso.github.io/barometros](https://gastiaso.github.io/barometros/)
 
-[![Captura de Barómetro a barómetro: intención directa de voto de enero de 2021 a octubre de 2026, con y sin reponderación por recuerdo](docs/captura.png)](https://gastiaso.github.io/barometros/)
+[![Captura de Barómetro a barómetro: intención directa de voto de abril de 2015 a octubre de 2026, con y sin reponderación por recuerdo](docs/captura.png)](https://gastiaso.github.io/barometros/)
 
 El Centro de Investigaciones Sociológicas (CIS) publica cada barómetro por separado. Entre un mes y otro cambian los enunciados, los códigos de respuesta, la lista de partidos y la ponderación, así que comparar series a mano es lento y fácil de hacer mal. *Barómetro a barómetro* armoniza **64 barómetros (enero de 2021 a octubre de 2026, 264.081 entrevistas)** en un solo fichero y deja construir las series en el navegador: intención de voto, valoración de líderes, problemas, situación económica, ideología… cruzadas por perfil y con cada cambio de método señalado en el gráfico.
 
@@ -32,8 +32,9 @@ El Centro de Investigaciones Sociológicas (CIS) publica cada barómetro por sep
 
 - **Parte de los microdatos**, no de los informes. Cualquier cruce se calcula con la ponderación de cada estudio.
 - **Hay un peso homogéneo para cruzar la ruptura de noviembre de 2023.** El CIS empezó a ponderar por nivel de estudios en noviembre de 2023 (R10), y eso corta todas las series. Como opción de cada panel, `peso_estudios` aplica el mismo ajuste a los barómetros anteriores (raking al nivel de estudios dentro de cada grupo de sexo y edad, con la estructura de finales de 2023) y deja R10 como ruptura menor. Es una estimación propia, con su nota y su efecto de diseño.
-- **Las rupturas de serie están documentadas y se ven.** Se han revisado cuestionarios, libros de códigos y fichas técnicas de los 64 estudios. Los cambios que rompen la comparabilidad (un enunciado nuevo, la ponderación por nivel educativo de noviembre de 2023, el nuevo bloque de intención de voto…) se marcan en el gráfico, y no se calculan variaciones a través de ellos.
+- **Las rupturas de serie están documentadas y se ven.** Se han revisado cuestionarios, libros de códigos y fichas técnicas de los 224 estudios. Los cambios que rompen la comparabilidad (un enunciado nuevo, la ponderación por nivel educativo de noviembre de 2023, el nuevo bloque de intención de voto…) se marcan en el gráfico, y no se calculan variaciones a través de ellos.
 - **Está contrastada con cifras publicadas por el CIS.** El pipeline reproduce 1.262 cifras publicadas por el CIS: la intención directa de voto recodificada de los 64 barómetros, tomada de las notas de estimación del CIS (1.077 cifras, todas las candidaturas más blanco, nulo, «no votaría», «no sabe» y «no contesta»), y 185 cifras de los avances de resultados de ocho barómetros (voto + simpatía, valoración de líderes y de una ministra, situación económica, ideología y variables de perfil). 1.236 cuadran al redondeo; 22 cifras de las notas de diez barómetros se desvían entre una y dos décimas del fichero publicado (probablemente porque la nota se calculó con una versión anterior del fichero) y 4 de los avances, una décima; esas 26 llevan su tolerancia y su motivo en `inventario/referencias_excepciones.csv` y `referencias_cis.csv`. No hay cifras de referencia para problemas, preferencia como presidente, simpatía, cercanía ni recuerdo. La web recalcula esas cifras en el navegador antes de publicarse. Si alguna deja de cuadrar, la web no se publica.
+- **También de 2006 a 2020.** El CIS ya no sirve las marginales de los barómetros antiguos. Las de 24 barómetros, uno por año más los de cambio de método, recuperadas de Internet Archive, cuadran caso a caso hasta 2012 (problemas, economía, ideología, intención y recuerdo de voto, perfil) y al decimal desde 2013, incluidas las valoraciones medias de líderes. Detalle en la documentación técnica.
 - **El margen de error es más realista que el de la ficha técnica.** Incorpora el efecto de diseño de la ponderación de cada estudio (Kish), que la ficha del CIS no recoge; no incorpora el de la estratificación ni el de los conglomerados del muestreo. Nunca muestra un dato con menos de 50 entrevistas.
 - **No usa servidor de cálculo.** El navegador descarga solo las columnas que necesita y hace las cuentas. Sin cookies ni analítica; GitHub Pages, que aloja la web, puede registrar qué ficheros se descargan.
 
@@ -77,7 +78,7 @@ d = pd.read_parquet("barometros_armonizados.parquet")
 
 ```mermaid
 flowchart LR
-  A["ZIP del CIS<br/>64 barómetros"] --> B["Python<br/>extracción e inventario"]
+  A["ZIP del CIS<br/>224 barómetros"] --> B["Python<br/>extracción e inventario"]
   B --> C["R + targets<br/>armonización"]
   C --> D{"Validación<br/>contra el CIS"}
   D -- cuadra --> E["Parquet<br/>+ metadatos"]
@@ -99,6 +100,7 @@ La publicación se ejecuta en GitHub Actions con cada cambio en `main` ([`public
 Para reproducirlo en local, desde la raíz del repositorio:
 
 ```sh
+python scripts/fuentes.py .
 python scripts/00_extraer.py .
 Rscript -e 'targets::tar_make()'
 Rscript scripts/07_web.R
@@ -125,7 +127,7 @@ Las conclusiones metodológicas son provisionales y se revisan a medida que se a
 
 ## Cómo citar
 
-> Astiaso Llamazares, G. (2026). *Barómetro a barómetro: series armonizadas de los barómetros del CIS, 2021-2026* [software y datos]. https://gastiaso.github.io/barometros/. CC BY 4.0. Origen de los datos: Centro de Investigaciones Sociológicas (CIS), barómetros mensuales (microdatos).
+> Astiaso Llamazares, G. (2026). *Barómetro a barómetro: series armonizadas de los barómetros del CIS, 2006-2026* [software y datos]. https://gastiaso.github.io/barometros/. CC BY 4.0. Origen de los datos: Centro de Investigaciones Sociológicas (CIS), barómetros mensuales (microdatos).
 
 Añade el último barómetro incluido (aparece arriba en la web) y la fecha de consulta. Para citar una versión concreta de los datos, las [versiones publicadas](https://github.com/gastiaso/barometros/releases) (`vAAAA-MM`, el último barómetro incorporado) llevan adjuntos el Parquet, los metadatos y el inventario tal como se construyeron desde ese commit, con sus sumas SHA-256.
 

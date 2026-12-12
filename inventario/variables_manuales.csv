@@ -2,3 +2,7 @@ concepto,estudio,variable,motivo
 recuerdo_voto,3420,RECUERDO1,"Postelectoral del 23J: RECUERDO sigue preguntando por las generales de 2019; el módulo postelectoral (RECUERDO1) pregunta por las de julio de 2023, las últimas celebradas, que es lo que mide el concepto. La referencia del recuerdo (R09) pasa así a sep-2023."
 recuerdo_votantes_r,3420,RECUVOTOG1R,"Recodificación del CIS del recuerdo del 23J entre los votantes (RECUVOTOGR se refiere a 2019)."
 participacion_g,3420,PARTICIPACIONG1,"Participación en las generales del 23J (PARTICIPACIONG se refiere a 2019); con «Votó en el colegio electoral» y «Votó por correo» por separado."
+intencion_voto,3269,C1,"Postelectoral del 10N: la etiqueta empareja B23D, la intención de voto de quienes no pudieron votar el 10N; la pregunta de intención en supuestas generales es C1."
+simpatia,3234,P34,"Diciembre de 2018: la etiqueta empareja P26B, la simpatía en las europeas de 2019; la de las generales es P34."
+recuerdo_voto,3269,B22R,"Postelectoral del 10N: RECUERDO sigue preguntando por las generales de abril de 2019; el módulo postelectoral (B22R, recodificada por el CIS) pregunta por las de noviembre de 2019, las últimas celebradas, como en 3420. Recoge la abstención como «Abstención» (código 97)."
+sitlab,2788,P34,"Febrero de 2009: la firma de categorías empareja P40, la situación laboral del cónyuge (la última variable que encaja, solo a quien tiene pareja); la del entrevistado es P34, la que publica el CIS en sus marginales."

@@ -27,6 +27,9 @@ est <- d |> mutate(fila = row_number() - 1L) |> group_by(estudio, mes) |>
   summarise(desde = min(fila), hasta = max(fila) + 1L, .groups = "drop")
 
 enteros_cortos <- c("ideologia", "edad", grep("^(lider|ministro)_", names(d), value = TRUE))
+# La valoración de líderes y ministros va de 0 a 10 hasta ene-2019 (R32): el 0 es un valor, así que se guarda
+# desplazada en uno (0 = sin dato, 1-11 = valores 0-10) y la web resta el desplazamiento al leerla.
+desplazadas <- grep("^(lider|ministro)_", names(d), value = TRUE)
 columnas <- list()
 for (k in setdiff(names(d), c("estudio", "mes", retirar))) {
   x <- d[[k]]
@@ -37,10 +40,13 @@ for (k in setdiff(names(d), c("estudio", "mes", retirar))) {
     raw <- writeBin(cod, raw(), size = bytes, endian = "little")
     columnas[[k]] <- list(tipo = "cat", bytes = bytes, niveles = niveles)
   } else if (k %in% enteros_cortos) {
-    v <- as.integer(round(x)); v[is.na(v)] <- 0L
-    stopifnot(all(v >= 0 & v <= 255))
+    desp <- if (k %in% desplazadas) 1L else 0L
+    v <- as.integer(round(x)) + desp
+    stopifnot(all(is.na(v) | (v >= 1 & v <= 255)))   # el 0 queda para «sin dato»
+    v[is.na(v)] <- 0L
     raw <- writeBin(v, raw(), size = 1, endian = "little")
     columnas[[k]] <- list(tipo = "num", bytes = 1L, cero_es_nulo = TRUE)
+    if (desp) columnas[[k]]$desplazamiento <- desp
   } else {
     raw <- writeBin(as.numeric(x), raw(), size = 4, endian = "little")
     columnas[[k]] <- list(tipo = "num", bytes = 4L, flotante = TRUE)

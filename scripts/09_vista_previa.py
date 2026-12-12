@@ -28,7 +28,9 @@ def mes_largo(m):
 
 async def main():
     meta = json.load(open(os.path.join(WEB, "datos", "metadatos.json"), encoding="utf-8"))
-    srv = socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Silencioso, directory=WEB))
+    # con hilos: el navegador pide muchas columnas a la vez y, con un solo hilo, en Windows se cortan descargas
+    srv = socketserver.ThreadingTCPServer(("127.0.0.1", 0), functools.partial(Silencioso, directory=WEB))
+    srv.daemon_threads = True
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     url = f"http://127.0.0.1:{srv.server_address[1]}/index.html#series"
     async with async_playwright() as p:
@@ -47,9 +49,12 @@ async def main():
         await nav.close()
     srv.shutdown()
     meses = [e["mes"] for e in meta["estudios"]]
+    # los paneles por defecto empiezan en DESDE_DEFECTO (web/js/comun.js), no en el primer barómetro
+    m = re.search(r"const DESDE_DEFECTO = '(\d{4}-\d{2})'", open(os.path.join(WEB, "js", "comun.js"), encoding="utf-8").read())
+    desde = max(meses[0], m.group(1)) if m else meses[0]
     alt = ("Series de los barómetros del CIS sin las series electorales (periodo de prohibición de publicación de sondeos)"
            if meta.get("veda") else
-           f"Series de intención directa de voto de los barómetros del CIS, de {mes_largo(meses[0])} a {mes_largo(meses[-1])}")
+           f"Series de intención directa de voto de los barómetros del CIS, de {mes_largo(desde)} a {mes_largo(meses[-1])}")
     ruta = os.path.join(WEB, "index.html")
     html = open(ruta, encoding="utf-8").read()
     html = re.sub(r'(<meta property="og:image:alt" content=")[^"]*(")', lambda m: m.group(1) + alt + m.group(2), html)

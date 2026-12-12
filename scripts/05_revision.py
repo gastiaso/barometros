@@ -40,6 +40,35 @@ en = {(e["concepto"], e["estudio"]): e for e in rd("enunciados.csv")}
 ver_txt = {(v["concepto"], v["version"]): v["enunciado"] for v in rd("enunciados_versiones.csv")}
 man = {(m["concepto"], m["estudio"]): m for m in rd("decisiones_manuales.csv")}
 
+# Categorías intermitentes: en 2006-2014 el .sav etiqueta unos meses una categoría y otros no (Ceuta y Melilla en la
+# provincia, «Otros no reglados» en estudios, «Otra nacionalidad», el «No procede» de nivel de estudios…). Una
+# categoría que aparece y que el concepto ya tenía antes con la misma etiqueta, o que desaparece y vuelve después,
+# no cambia la lista: no es una ruptura (B, no C).
+etiquetas_sav = {(v["estudio"], v["variable"]): json.loads(v["categorias_json"] or "{}") for v in rd("variables_por_estudio.csv")}
+cats_concepto = collections.defaultdict(list)           # concepto -> [(mes, {código: etiqueta normalizada})]
+for r in cw:
+    if r["variable"]:
+        cats_concepto[r["concepto"]].append((r["mes"], {k: norm(l) for k, l in etiquetas_sav.get((r["estudio"], r["variable"]), {}).items()}))
+
+
+def misma_etiqueta(a, b):
+    ta, tb = set(a.split()), set(b.split())
+    return a == b or a.startswith(b) or b.startswith(a) or (ta and tb and len(ta & tb) / min(len(ta), len(tb)) >= 0.75)
+
+
+def intermitentes(concepto, mes, ch):
+    """True si todas las categorías que entran o salen en este estudio están antes (las que entran) o después (las
+    que salen) en el mismo concepto, con la misma etiqueta."""
+    m = re.search(r"categorías (.*?)(?: \| |$)", ch)
+    if not m:
+        return False
+    for signo, cod, etq in re.findall(r"([+-])(-?\d+):(.*?)(?= [+-]-?\d+:|$)", m.group(1)):
+        otros = [c for ms, c in cats_concepto[concepto] if (ms < mes if signo == "+" else ms > mes)]
+        if not any(cod in c and misma_etiqueta(c[cod], norm(etq)) for c in otros):
+            return False
+    return True
+
+
 for r in cw:
     key = (r["concepto"], r["estudio"])
     ch = r["cambios"]
@@ -50,6 +79,10 @@ for r in cw:
     else:
         cat = r["tipo"] in ("cerrada", "escala") and ("categorías +" in ch or "categorías -" in ch or "SIGNIFICADO" in ch
                                                       or "valores observados" in ch)
+        if cat and "SIGNIFICADO" not in ch and "valores observados" not in ch and intermitentes(r["concepto"], r["mes"], ch):
+            cat = False
+            nivel = "B"
+            notas.append("Categoría intermitente: el .sav la etiqueta unos meses y otros no; la lista es la misma.")
         if cat:
             nivel = "C"; notas.append("Cambian las categorías de respuesta."); publicas.append("Cambian las categorías de respuesta.")
         if e and e["cambio_vs_anterior"] == "sí":
@@ -96,7 +129,7 @@ dump("crosswalk_revisado.csv", cw,
 # ============================================================ 2. partidos
 MANUAL_PARTIDOS = {
     "psoe": "PSOE", "pp": "PP", "vox": "VOX", "ciudadanos": "CS", "c s": "CS", "podemos": "PODEMOS",
-    "unidas podemos": "UNIDAS_PODEMOS", "up": "UNIDAS_PODEMOS", "podemos iu av": "PODEMOS_IU_AV",
+    "unidas podemos": "UNIDAS_PODEMOS", "unidos podemos": "UNIDAS_PODEMOS", "up": "UNIDAS_PODEMOS", "podemos iu av": "PODEMOS_IU_AV",
     "sumar": "SUMAR", "movimiento sumar": "SUMAR", "mas pais": "MAS_PAIS", "compromis": "COMPROMIS",
     "mes compromis": "MES_COMPROMIS", "erc": "ERC", "jxcat": "JUNTS", "junts": "JUNTS", "eh bildu": "EH_BILDU",
     "eaj pnv": "PNV", "bng": "BNG", "cup": "CUP", "cc pnc": "CC", "cca pnc": "CC", "cca": "CC",
@@ -108,6 +141,7 @@ MANUAL_PARTIDOS = {
     "en blanco": "BLANCO", "nulo": "NULO", "voto nulo": "NULO", "no votaria": "NO_VOTARIA", "no voto": "NO_VOTO",
     "no tenia edad": "NO_TENIA_EDAD", "no tenia derecho a voto": "SIN_DERECHO_VOTO", "ninguno": "NINGUNO",
     "otro partido": "OTRO", "otros partidos": "OTRO",
+    "abstencion": "NO_VOTO",          # 3269 (B22R, recuerdo del 10N en el módulo postelectoral): código 97
     "no votaria a ningun otro partido cita el mismo partido": "NINGUN_OTRO", "no votaria a ningun otro partido cita el mismo pa": "NINGUN_OTRO",
 }
 NOTAS_PARTIDOS = {
@@ -151,6 +185,38 @@ NOTAS_PARTIDOS.update({
     "TERUEL_EXISTE": "«Teruel Existe», «Existe (Teruel Existe)» y, en 3413 (INTENCIONGR y VOTOSIMG), «Existe»: código 202.",
 })
 
+# Variantes de rótulo de una misma marca antes de 2021 (estudios de 2006-2020). Las coaliciones y las marcas
+# distintas (CiU, CDC y Unió, Unidos y Unidas Podemos…) siguen separadas. Excepción: IU-ICV se une a IU.
+REGLAS_PARTIDOS = [
+    (r"^prc\b", "PRC"), (r"^mdyc\b", "MDYC"), (r"^pi proposta per les illes", "PI_PROPOSTA_PER_LES_ILLES"),
+    (r"^bng\b", "BNG"), (r"^(fac\b|foro asturias$)", "FAC"), (r"^ppl\b", "PPL"),
+    (r"^(pcpe\b|partido comunista de los pueblos de espana$)", "PCPE"),
+    (r"^convergencia cdc$", "CDC"), (r"^(dil cdc|convergencia democracia i llibertat)$", "DIL_CDC"),
+    (r"^(mes )?mes per mallorca$", "MES_PSM_ENTESA"), (r"^(pa|pa partido andalucista|partido andalucista)$", "PA"),
+    (r"^sain\b", "SAIN"), (r"^dn democracia nacional$", "DEMOCRACIA_NACIONAL"),
+    (r"^eb escanos en blanco$", "ESCANOS_EN_BLANCO"), (r"^(el )?partido x$", "PARTIDO_X"),
+    (r"^falange de las jons$", "FALANGE_ESPANOLA_DE_LAS_JONS"),
+    (r"^(upn na\+|na\+ upn|upn navarra suma)$", "NA_SUMA"), (r"^pp\+c ?s$", "PP_C_S"),
+    (r"^junts per catalunya$", "JUNTS"), (r"^(iu icv|iu icv en cataluna|iu en cataluna icv)$", "IU"),
+    (r"^(iu up|iu unidad popular)$", "IU_UP"), (r"^na ?bai$", "NABAI"),
+    (r"^no tenia edad para votar$", "NO_TENIA_EDAD"), (r"^otros$", "OTRO"), (r"^no votara$", "NO_VOTARIA"),
+    (r"^anova$", "ANOVA_IRMANDADE_NACIONALISTA"), (r"^pfe$", "PARTIDO_FEMINISTA_DE_ESPANA"),
+    (r"^p lib$", "PARTIDO_LIBERTARIO"), (r"^tierra comunera$", "PCAS_TC"),
+    (r"^c$", "CS"),                     # recuerdo de 2016-2019, código 4: «C's» truncado
+]
+NOTAS_PARTIDOS.update({
+    "IU": "Incluye, en 2006-2015, «IU-ICV», «IU/ICV», «IU (ICV en Cataluña)» e «IU (en Cataluña ICV)»: la misma opción, IU con ICV en Cataluña (excepción decidida a la regla de no fusionar marcas).",
+    "UNIDAS_PODEMOS": "Incluye «Unidos Podemos» (2016-2019): la misma coalición (Podemos, IU y Equo), que cambió de nombre en las generales de abril de 2019 (unión decidida a la regla de no fusionar marcas).",
+    "IU_UP": "Unidad Popular, la candidatura de IU en las generales de 2015: «IU-UP» e «IU (Unidad Popular)».",
+    "FAC": "«FAC», «FAC (Foro Asturias)» y «Foro Asturias»: el mismo partido con otro rótulo.",
+    "MES_PSM_ENTESA": "«MÉS per Mallorca» (2015-2019) y «MÉS (PSM-Entesa)» (desde 2019): el mismo partido con otro rótulo.",
+    "DIL_CDC": "Democràcia i Llibertat, la candidatura de CDC en las generales de 2015: «DiL-CDC» y «Convergència (Democràcia i Llibertat)».",
+    "PP_C_S": "Coalición del PP y Ciudadanos en las autonómicas vascas de 2020: «PP+C's» y «PP+Cs».",
+    "NABAI": "Nafarroa Bai: «NaBai», «Na Bai» y «Na-Bai».",
+    "PA": "Partido Andalucista: «PA», «PA (Partido Andalucista)» y «Partido Andalucista».",
+})
+NOTAS_PARTIDOS["NA_SUMA"] += " Incluye «UPN (NA+)», «NA+ (UPN)» y «UPN (Navarra Suma)» (2019-2020)."
+
 
 def no_respuesta(etiqueta, codigo):
     """Tipo de no respuesta. Se distinguen porque cambian la base: NP (no procede, filtro) se excluye del total;
@@ -159,7 +225,7 @@ def no_respuesta(etiqueta, codigo):
     (1.205 casos, los entrevistados que no reciben la pregunta)."""
     if codigo in ("0", "-99"):
         return "NP"
-    e = unicodedata.normalize("NFKD", etiqueta).encode("ascii", "ignore").decode().lower()
+    e = unicodedata.normalize("NFKD", etiqueta).encode("ascii", "ignore").decode().lower().replace("_", " ")
     if re.match(r"^\s*(n\.?\s*p\b|no procede)", e):
         return "NP"
     if re.match(r"^\s*(n\.?\s*r\b|no recuerda)", e):
@@ -177,6 +243,8 @@ for p in pe:
     pid = MANUAL_PARTIDOS.get(ln)
     if not pid and re.match(r"^marea galeguista", ln):
         pid = "MAREA_GALEGUISTA"
+    if not pid:
+        pid = next((i for rx, i in REGLAS_PARTIDOS if re.match(rx, ln)), None)
     if not pid:
         pid = re.sub(r"[^A-Z0-9]+", "_", ln.upper()).strip("_")[:40]
     p["partido_armonizado_revisado"] = pid
@@ -201,6 +269,8 @@ dump("mapa_partidos.csv", mp)
 # ============================================================ 3. problemas y candidatos (por etiqueta)
 def related(a, b):
     """Misma categoría con otra redacción: truncado (prefijo), mismas palabras en otro orden o casi idéntica."""
+    if not a or not b:                 # etiqueta vacía (código 33 en 3205, 3240 y 3269): solo se une por código
+        return False
     if a == b or a.startswith(b) or b.startswith(a) or set(a.split()) == set(b.split()):
         return True
     return difflib.SequenceMatcher(None, a, b).ratio() >= 0.94
@@ -208,6 +278,61 @@ def related(a, b):
 
 # Códigos de problema cuyo significado cambia (dic-2025): no se unen por código.
 SPLIT_CODIGOS = {"problemas": {"90", "91", "93", "95"}}
+# Antes de 2021 hay códigos que cambian de significado: ahí se unen solo dentro de su tramo (y por etiqueta).
+#  - 13: en ene-2020 (3271) el CIS divide «Los/as políticos/as en general, los partidos y la política» en tres:
+#    13 «El mal comportamiento de los/as políticos/as», 50 «Lo que hacen los partidos políticos» y
+#    51 «Los problemas políticos en general». El 13 anterior es otra categoría.
+#  - 32 y 33: categorías pasajeras (ley antitabaco, 2010-2011; límite de velocidad, 2011) antes de
+#    «La reforma laboral» y «Los recortes» (desde 3 935, feb-2012).
+#  - 52: «El auge de la extrema derecha» (feb-mar 2020) antes de «Los extremismos».
+#  - 50 y siguientes en las listas de los cuestionarios COVID (abr-may, jun-jul y sep de 2020): cada tramo
+#    tiene su lista, que se rehízo en oct-2020 (3296). En 3279, 3281 y 3292 la lista de España y la personal
+#    difieren con el mismo código (69, 71, 53, 94), así que aquí la clave lleva también el bloque.
+TRAMOS_CODIGO = [("13", 0, 3270, "hasta_2019"), ("32", 0, 2934, "antitabaco"), ("33", 0, 2934, "velocidad"),
+                 ("52", 3273, 3277, "extrema_derecha")]
+LISTAS_COVID = [(3279, 3281, "covid_abr"), (3283, 3288, "covid_jun"), (3292, 3292, "covid_sep")]
+
+
+def clave_codigo(estudio, codigo, bloque):
+    e = int(estudio)
+    for c, a, b, t in TRAMOS_CODIGO:
+        if codigo == c and a <= e <= b:
+            return (t, codigo)
+    if codigo.isdigit() and int(codigo) >= 50:
+        for a, b, t in LISTAS_COVID:
+            if a <= e <= b:
+                return (t, bloque, codigo)
+    return codigo
+
+
+# Etiquetas del .sav que no coinciden con el cuestionario: en 3283 y 3288 el código 13 conserva la etiqueta
+# anterior a 2020, pero el cuestionario dice «El mal comportamiento de los/as políticos/as» (y ya existen 50 y 51).
+ETIQUETA_CUESTIONARIO = {("3283", "13"): "el mal comportamiento de los as politicos as",
+                         ("3288", "13"): "el mal comportamiento de los as politicos as"}
+for _r in listas:
+    if _r["lista"] == "problemas" and (_r["estudio"], _r["codigo"]) in ETIQUETA_CUESTIONARIO:
+        _r["etiqueta_norm"] = ETIQUETA_CUESTIONARIO[(_r["estudio"], _r["codigo"])]
+# Misma categoría con otra redacción: en problemas, en las listas COVID de 2020 (3279 y 3292); en candidatos, nombres
+# con y sin nombre de pila y «Ninguno de ellos» (2018-2019), que es «Ninguno/a de ellos/as».
+UNIR_ETIQUETAS = {"problemas": [
+    ("los ciudadanos as el comportamiento egoismo poco civicos", "los as ciudadanos as comportamiento egoismo cada uno a a"),
+    ("los peligros para la salud covid 19 la falta de recursos suficientes para hacer frente a la pandemia el coronavirus",
+     "los peligros para la salud covid 19 el coronavirus"),
+], "candidatos": [
+    ("puigdemont", "carles puigdemont"), ("ana oramas", "ana maria oramas"),
+    ("ninguno de ellos", "ninguno a de ellos as"),
+]}
+# Notas para las categorías que solo existen antes de 2021 o que cambian de alcance antes de 2021.
+NOTAS_ETIQUETAS = {
+    "la clase politica los partidos politicos": "Hasta dic-2019. En ene-2020 el CIS la divide en «El mal comportamiento de los/as políticos/as», «Lo que hacen los partidos políticos» y «Los problemas políticos en general»: para compararla con lo posterior, hay que sumar las tres.",
+    "el estatuto de cataluna": "Hasta 2013 la categoría 30 se rotula a menudo «El Estatuto de Cataluña»; desde 2012, «Estatutos de autonomía».",
+    "la subida del iva": "La categoría 35 es «La subida del IVA» hasta jul-2020 y «La subida de impuestos» desde sep-2020.",
+    "falta de gobierno": "La categoría 46 es «Falta de Gobierno» en 2016 y «La falta de acuerdos. Situación política. Inestabilidad política» desde oct-2016; se amplía en sep-2020.",
+    "el auge de la extrema derecha": "Solo feb-mar 2020 (código 52); desde sep-2020 el código 52 es «Los extremismos», más amplio.",
+}
+# Los identificadores (PROB_001…) se ordenan por el código que usaban en 2021-2026 (desde 3307), para que no cambien
+# al ampliar la serie hacia atrás; las categorías que solo existen antes van detrás.
+PRIMER_ESTUDIO_SERIE_2021 = 3307
 NOTAS_PROBLEMAS = {
     "33": "El código 33 amplía su alcance en mar-2022: de «Los recortes» a «La falta de servicios públicos. Los recortes» (dic-2025: «La falta de recursos para los servicios públicos…»).",
     "73": "Categoría «Catástrofes naturales»: el ejemplo cambia de «el volcán de La Palma» a «crisis de la DANA» en nov-2024.",
@@ -218,13 +343,17 @@ def agrupa(lista, conceptos):
     """Une etiquetas en categorías armonizadas: por similitud de etiqueta y, en problemas, por código estable
     (salvo los códigos de SPLIT_CODIGOS). Unión-búsqueda sobre etiquetas normalizadas."""
     labs, last = collections.OrderedDict(), {}
-    by_code = collections.defaultdict(set)
+    by_code = collections.defaultdict(set)          # código -> etiquetas que se unen por código
+    codes_of = collections.defaultdict(set)         # etiqueta -> códigos (para ordenar), en 2021-2026 o en todo
+    codes_old = collections.defaultdict(set)
     for r in listas:
         if r["lista"] == lista and r["concepto"] in conceptos and r["es_no_respuesta"] != "True":
             labs.setdefault(r["etiqueta_norm"], r["etiqueta"])
             if r["mes"] >= last.get(r["etiqueta_norm"], ("", ""))[0]:
                 last[r["etiqueta_norm"]] = (r["mes"], r["etiqueta"])
-            by_code[r["codigo"]].add(r["etiqueta_norm"])
+            e, c = int(r["estudio"]), r["codigo"]
+            (codes_of if e >= PRIMER_ESTUDIO_SERIE_2021 else codes_old)[r["etiqueta_norm"]].add(c)
+            by_code[clave_codigo(r["estudio"], c, r["concepto"][:8]) if lista == "problemas" else c].add(r["etiqueta_norm"])
     parent = {k: k for k in labs}
     def find(x):
         while parent[x] != x:
@@ -237,6 +366,9 @@ def agrupa(lista, conceptos):
         for b in keys[i + 1:]:
             if related(a, b):
                 union(a, b)
+    for a, b in UNIR_ETIQUETAS.get(lista, []):
+        assert a in parent and b in parent, (a, b)
+        union(a, b)
     if lista == "problemas":
         for code, ls in by_code.items():
             if code in SPLIT_CODIGOS["problemas"]:
@@ -247,13 +379,15 @@ def agrupa(lista, conceptos):
     groups = collections.defaultdict(list)
     for k in keys:
         groups[find(k)].append(k)
-    ids, codes_of = {}, collections.defaultdict(set)
-    for code, ls in by_code.items():
-        for l in ls:
-            codes_of[l].add(code)
-    for i, (root, members) in enumerate(sorted(groups.items(), key=lambda g: min(int(c) if c.lstrip("-").isdigit() else 9999 for m in g[1] for c in codes_of[m]))):
+    ids = {}
+    num = lambda c: int(c) if c.lstrip("-").isdigit() else 9999
+    def orden(g):
+        actuales = [num(c) for m in g[1] for c in codes_of[m]]
+        return (0, min(actuales)) if actuales else (1, min(num(c) for m in g[1] for c in codes_old[m]), g[0])
+    for i, (root, members) in enumerate(sorted(groups.items(), key=orden)):
         base = max((last[m] for m in members))[1]          # etiqueta más reciente
-        nota = " ".join(sorted({NOTAS_PROBLEMAS.get(c, "") for m in members for c in codes_of[m]} - {""})) if lista == "problemas" else ""
+        nota = " ".join(sorted(({NOTAS_PROBLEMAS.get(c, "") for m in members for c in codes_of[m]}
+                                | {NOTAS_ETIQUETAS.get(m, "") for m in members}) - {""})) if lista == "problemas" else ""
         for m in members:
             ids[m] = (f"{lista[:4].upper()}_{i + 1:03d}", base, len(members) > 1, nota)
     return ids

@@ -40,12 +40,12 @@ def pregunta(lines, var, preg=None):
     if start is None and preg:
         n = _num(preg)
         if n:
-            for j, l in enumerate(lines):
-                m = _is_start(l)
-                if m and (m.group(1) + (m.group(2) or m.group(3))).lower() == n:
-                    start = j
-                    metodo = "numero"
-                    break
+            # mejor la línea que trae texto: en 2018-2019 un «P.26» suelto precede al filtro de la pregunta (3223)
+            js = [(j, m) for j, m in ((j, _is_start(l)) for j, l in enumerate(lines))
+                  if m and (m.group(1) + (m.group(2) or m.group(3))).lower() == n]
+            if js:
+                start = next((j for j, m in js if (m.group(4) or "").strip()), js[0][0])
+                metodo = "numero"
     if start is None:
         return {"texto": "", "opciones": {}, "metodo": ""}
     texto, opciones = [], {}

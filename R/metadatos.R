@@ -93,15 +93,21 @@ construir_metadatos <- function(d, canon, insumos, lecturas) {
   )
   cols <- setdiff(names(d), c("estudio", "mes", "peso", "peso_ccaa"))
   lideres <- grep("^(lider|ministro)_", cols, value = TRUE)
+  # nombre: el del estudio más reciente; escala: 0-10 hasta ene-2019 y 1-10 después (vacía = 1-10)
   nom_lider <- dplyr::bind_rows(
-    insumos$lideres |> dplyr::distinct(lider_norm, lider) |> dplyr::transmute(id = paste0("lider_", gsub(" ", "_", lider_norm)), lider),
-    insumos$ministros |> dplyr::distinct(id, lider = ministro))
+    insumos$lideres |> dplyr::transmute(id = paste0("lider_", gsub(" ", "_", lider_norm)), lider, mes, escala),
+    insumos$ministros |> dplyr::transmute(id, lider = ministro, mes, escala)) |>
+    dplyr::mutate(escala = dplyr::coalesce(escala, "1-10")) |>
+    dplyr::arrange(dplyr::desc(mes)) |>
+    dplyr::summarise(lider = dplyr::first(lider),
+                     escala = if (all(escala == "0-10")) "0-10" else if (all(escala == "1-10")) "1-10"
+                              else "0-10 hasta ene-2019; 1-10 desde feb-2019", .by = id)
   conceptos <- purrr::map(stats::setNames(cols, cols), \(k) {
     base <- if (k %in% names(derivados)) derivados[[k]]$base else k
     fila <- dplyr::filter(conc, concepto == base)
     list(
       etiqueta = if (k %in% names(derivados)) derivados[[k]]$etiqueta
-                 else if (k %in% lideres) paste("Valoración de", nom_lider$lider[match(k, nom_lider$id)], "(1-10)")
+                 else if (k %in% lideres) paste0("Valoración de ", nom_lider$lider[match(k, nom_lider$id)], " (", nom_lider$escala[match(k, nom_lider$id)], ")")
                  else fila$descripcion[1],
       bloque = if (k %in% lideres) "serie" else if (k %in% c("edad_g", "ideologia_g", "ocupacion_g")) "cruce" else fila$bloque[1],
       tipo = if (is.numeric(d[[k]])) "numerica" else "categorica",
@@ -111,7 +117,8 @@ construir_metadatos <- function(d, canon, insumos, lecturas) {
         toks <- strsplit(ca, "[,;() ]+")[[1]]
         any(toks == base | toks == "todas" |
               (endsWith(toks, "*") & startsWith(base, sub("\\*$", "", toks))) |
-              (toks == "valoracion_lideres" & startsWith(k, "lider_")))
+              (toks == "valoracion_lideres" & startsWith(k, "lider_")) |
+              (toks == "valoracion_ministros" & startsWith(k, "ministro_")))
       })]
     )
   })

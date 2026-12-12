@@ -26,19 +26,27 @@ cargar_insumos <- function(f_crosswalk, f_estudios, f_partidos, f_problemas, f_c
     codigos_sin_etiqueta = sin_etq,
     problemas = leer(f_problemas),
     candidatos = leer(f_candidatos),
-    # valoración de líderes: batería VALORALIDERES_k; en 3307 (ene-2021) es P25_k, con el nombre como etiqueta
+    # valoración de líderes: batería VALORALIDERES_k; en 3307 (ene-2021) es P25_k, con el nombre como etiqueta.
+    # Antes de 2021, las baterías que detecta 02_crosswalk.py (bloque VALORALIDERES; P{nn}{kk} y, de nov-2019 a dic-2020,
+    # las de BATERIAS_A_MANO), con su escala:
+    # 0-10 hasta ene-2019 y 1-10 desde feb-2019 (columna escala; vacía = 1-10)
     lideres = dplyr::bind_rows(
       leer(f_lideres) |> dplyr::filter(bloque == "VALORALIDERES"),
       leer(f_variables) |> dplyr::filter(estudio == "3307", grepl("^P25_[0-9]+$", variable)) |>
         dplyr::transmute(mes, estudio, lider = etiqueta, lider_norm = norm_etiqueta(etiqueta), bloque = "VALORALIDERES",
                          variable)),
     # valoración de ministros (trimestral): batería VALMINIS_k, con el nombre del ministro como etiqueta de la variable;
-    # en 3307 (ene-2021) es P20_k y en 3318 (abr-2021), P28_k
-    ministros = leer(f_variables) |>
-      dplyr::filter(grepl("^VALMINIS_[0-9]+$", variable) | (estudio == "3307" & grepl("^P20_[0-9]+$", variable)) |
-                      (estudio == "3318" & grepl("^P28_[0-9]+$", variable))) |>
-      dplyr::transmute(estudio, mes, variable, ministro = etiqueta,
-                       id = paste0("ministro_", gsub(" ", "_", norm_etiqueta(etiqueta)))),
+    # en 3307 (ene-2021) es P20_k y en 3318 (abr-2021), P28_k. Antes de 2021, la batería de ministros de lideres.csv
+    # (bloque VALMINIS), en escala 0-10 hasta ene-2019
+    ministros = dplyr::bind_rows(
+      leer(f_variables) |>
+        dplyr::filter(grepl("^VALMINIS_[0-9]+$", variable) | (estudio == "3307" & grepl("^P20_[0-9]+$", variable)) |
+                        (estudio == "3318" & grepl("^P28_[0-9]+$", variable))) |>
+        dplyr::transmute(estudio, mes, variable, ministro = etiqueta,
+                         id = paste0("ministro_", gsub(" ", "_", norm_etiqueta(etiqueta)))),
+      leer(f_lideres) |> dplyr::filter(bloque == "VALMINIS") |>
+        dplyr::transmute(estudio, mes, variable, ministro = lider, id = paste0("ministro_", gsub(" ", "_", lider_norm)),
+                         escala)),
     rupturas = leer(f_rupturas),
     conceptos = leer(f_conceptos),
     decisiones = leer(f_decisiones)
@@ -192,9 +200,19 @@ grupo_ideologia <- function(v) {
                    v %in% 5:6 ~ "Centro (5-6)", v %in% 7:8 ~ "Centro derecha (7-8)", v %in% 9:10 ~ "Derecha (9-10)")
 }
 
-# Aplica un mapa (estudio, código) -> id; los códigos de no respuesta no mapeados toman su tipo (NS/NC/NR/NP)
+# Códigos que no están en la lista del propio cuestionario ni en el .sav (errores de grabación): pasan a N.C.
+CODIGOS_FUERA_DE_LISTA <- list(
+  list(estudio = "2859", concepto = "prob_per_3", codigo = 33,
+       motivo = "Ene-2011: un caso con el código 33 en la tercera mención; la lista de 2859 acaba en el 32 («Ley antitabaco»).")
+)
+
+# Aplica un mapa (estudio, código) -> id; los códigos de no respuesta no mapeados toman su tipo (NS/NC/NR/NP).
+# El 0 sin etiqueta es «no procede»: de 2006 a 2012, la segunda y la tercera mención de problemas lo usan para quien
+# no da más respuestas (P502, P702… sin etiqueta para el 0).
 mapear <- function(x, mapa_codigos, mapa_ids) {
   id <- mapa_ids[match(cod_chr(x$codigo), mapa_codigos)]
+  sin <- is.na(id) & !is.na(x$codigo)
+  id[sin & is.na(x$etiqueta) & x$codigo %in% c(0, -99)] <- "NP"
   sin <- is.na(id) & !is.na(x$codigo)
   id[sin & x$nr] <- tipo_no_respuesta(x$etiqueta[sin & x$nr], x$codigo[sin & x$nr])
   id[is.na(id) & !is.na(x$codigo)] <- "SIN_MAPA"
@@ -205,7 +223,14 @@ armonizar_estudio <- function(lectura, canon, insumos) {
   e <- lectura$estudio
   v <- lectura$valores
   out <- tibble::tibble(estudio = as.integer(e), mes = lectura$mes, .rows = lectura$n)
-  out$peso <- v$peso$codigo
+  # Peso del CIS. Antes de 2021 casi todos los barómetros tienen afijación proporcional y no traen PESO: su ficha
+  # técnica dice «Ponderación: No procede» (estudios.csv, ponderacion_ficha) y el peso es 1. Sin PESO y sin esa nota,
+  # se para: faltaría una ponderación.
+  out$peso <- if (!is.null(v$peso)) v$peso$codigo else {
+    pf <- insumos$estudios$ponderacion_ficha[match(e, insumos$estudios$estudio)]
+    if (is.na(pf) || !startsWith(pf, "No procede")) stop(e, ": el .sav no trae PESO y la ficha no dice «Ponderación: No procede»")
+    rep(1, lectura$n)
+  }
   out$peso_ccaa <- if (!is.null(v$peso_ccaa)) v$peso_ccaa$codigo else NA_real_
   for (k in CONCEPTOS_PARTIDO) {
     m <- dplyr::filter(insumos$partidos, estudio == e, concepto == k)
@@ -214,6 +239,15 @@ armonizar_estudio <- function(lectura, canon, insumos) {
   for (k in CONCEPTOS_PROBLEMA) {
     m <- dplyr::filter(insumos$problemas, estudio == e, bloque == substr(k, 1, 8))
     out[[k]] <- if (is.null(v[[k]])) NA_character_ else mapear(v[[k]], m$codigo, m$id_armonizado)
+  }
+  for (x in Filter(\(x) x$estudio == e, CODIGOS_FUERA_DE_LISTA)) {
+    out[[x$concepto]][v[[x$concepto]]$codigo %in% x$codigo] <- "NC"
+  }
+  # NS, NC y «Ninguno» solo cuentan en la primera mención, como en las marginales del CIS. En la segunda y la tercera
+  # marcan que no hay más respuestas (desde el precódigo de may-2019, R33, el CIS anota ahí «Ninguno»): pasan a NP.
+  # Un problema concreto después de una primera mención así se conserva (unos 300 casos en 2006-2026).
+  for (k in grep("_[23]$", CONCEPTOS_PROBLEMA, value = TRUE)) {
+    out[[k]][out[[k]] %in% c("NS", "NC", "NR", PROBLEMA_NINGUNO)] <- "NP"
   }
   m <- dplyr::filter(insumos$candidatos, estudio == e)
   out$pref_presidente <- if (is.null(v$pref_presidente)) NA_character_ else mapear(v$pref_presidente, m$codigo, m$id_armonizado)
@@ -224,9 +258,13 @@ armonizar_estudio <- function(lectura, canon, insumos) {
   }
   # escalas y variables continuas
   id <- v$ideologia
-  out$ideologia <- ifelse(!id$nr & id$codigo %in% 1:10, id$codigo, NA_real_)
-  out$ideologia_cat <- ifelse(id$nr, tipo_no_respuesta(id$etiqueta, id$codigo), cod_chr(id$codigo))
-  out$ideologia_g <- dplyr::coalesce(grupo_ideologia(out$ideologia), ifelse(id$nr, tipo_no_respuesta(id$etiqueta, id$codigo), NA))
+  if (is.null(id)) {   # 2997 (sep-2013) no pregunta la ideología (R40)
+    out$ideologia <- NA_real_; out$ideologia_cat <- NA_character_; out$ideologia_g <- NA_character_
+  } else {
+    out$ideologia <- ifelse(!id$nr & id$codigo %in% 1:10, id$codigo, NA_real_)
+    out$ideologia_cat <- ifelse(id$nr, tipo_no_respuesta(id$etiqueta, id$codigo), cod_chr(id$codigo))
+    out$ideologia_g <- dplyr::coalesce(grupo_ideologia(out$ideologia), ifelse(id$nr, tipo_no_respuesta(id$etiqueta, id$codigo), NA))
+  }
   out$ocupacion_g <- grupo_ocupacion(out$ocupacion_r)
   # probabilidad de ir a votar (0-10, desde sep-2022); NS y NC quedan como NA
   pv <- v$prob_votar
@@ -234,10 +272,15 @@ armonizar_estudio <- function(lectura, canon, insumos) {
   ed <- v$edad
   out$edad <- ifelse(ed$nr, NA_real_, ed$codigo)
   out$edad_g <- grupo_edad(out$edad)
-  # valoración de líderes y ministros: 1-10; el resto (no conoce, NS, NC, no procede) queda fuera de la media
+  # valoración de líderes y ministros: 1-10 (0-10 hasta ene-2019); el resto (no conoce, NS, NC, no procede) queda
+  # fuera de la media. Las dos escalas no se comparan: ruptura de tipo C en feb-2019.
+  esc <- dplyr::bind_rows(
+    dplyr::filter(insumos$lideres, estudio == e) |> dplyr::transmute(id = paste0("lider_", gsub(" ", "_", lider_norm)), escala),
+    dplyr::filter(insumos$ministros, estudio == e) |> dplyr::select(id, escala))
   for (k in grep("^(lider|ministro)_", names(v), value = TRUE)) {
     x <- v[[k]]
-    out[[k]] <- ifelse(!x$nr & x$codigo %in% 1:10, x$codigo, NA_real_)
+    validos <- if (identical(esc$escala[match(k, esc$id)], "0-10")) 0:10 else 1:10
+    out[[k]] <- ifelse(!x$nr & x$codigo %in% validos, x$codigo, NA_real_)
   }
   out
 }

@@ -10,6 +10,9 @@
 # estructura educativa de la población en 2021-2023 (la de los márgenes) y de un efecto de diseño mayor.
 
 PRIMER_ESTUDIO_CON_ESTUDIOS <- "2023-11"   # desde aquí, PESO ya lleva el ajuste por estudios
+# Los márgenes (nov-dic 2023) solo valen como aproximación para 2021-2023. Antes de 2021 la estructura educativa es
+# otra (y la variable de estudios cambia): hasta tener márgenes por año, peso_estudios queda vacío (NA).
+PRIMER_MES_MARGENES_ESTUDIOS <- "2021-01"
 # Cota del factor de ajuste, más ancha que la del recuerdo: las muestras de 2021-2023 tienen muy pocos jóvenes con
 # estudios bajos (en algún barómetro, 6 hombres de 25 a 34 con primera etapa de secundaria donde el margen pide el 29 %)
 # y el propio peso del CIS con estudios llega a factores de 8 a 17 respecto a un peso solo con sexo y edad. Con 10, el
@@ -27,9 +30,10 @@ leer_margenes_estudios <- function(ruta) {
 
 ponderar_estudios <- function(d, margenes) {
   d$peso_estudios <- d$peso
+  d$peso_estudios[d$mes < PRIMER_MES_MARGENES_ESTUDIOS] <- NA_real_
   diag <- list()
   celdas <- split(margenes, paste(margenes$sexo, margenes$edad_g))
-  for (e in unique(d$estudio[d$mes < PRIMER_ESTUDIO_CON_ESTUDIOS])) {
+  for (e in unique(d$estudio[d$mes < PRIMER_ESTUDIO_CON_ESTUDIOS & d$mes >= PRIMER_MES_MARGENES_ESTUDIOS])) {
     i <- which(d$estudio == e)
     est <- as.character(d$estudios[i]); est[est %in% names(NO_RESPUESTA)] <- NA
     celda <- ifelse(is.na(d$sexo[i]) | is.na(d$edad_g[i]), NA, paste(d$sexo[i], d$edad_g[i]))

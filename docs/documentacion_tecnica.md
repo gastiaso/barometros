@@ -5,10 +5,14 @@ Detalle del inventario, la revisión y la armonización de los barómetros del C
 ## Estructura
 
 ```
-datos/raw/MDxxxx.zip            ZIP originales del CIS (64), tal como se descargan
+datos/raw/MDxxxx.zip            ZIP originales del CIS de 2021 en adelante (64), tal como se descargan
+datos/raw_2006_2020/            los 160 ZIP de 2006-2020: no se versionan, se bajan de la release fuentes-2006-2020
+datos/fuentes_2006_2020.sha256  huella de cada uno de esos 160 ZIP
+scripts/fuentes.py              baja y comprueba los ZIP de 2006-2020
 datos/extract/, datos/docs/     generados por los scripts (no versionar)
 inventario/                     salidas (ver abajo)
-scripts/00_extraer.py           ZIP -> .sav y PDF (libro de códigos, cuestionario, ficha técnica)
+scripts/00_extraer.py           ZIP -> .sav y PDF (libro de códigos, cuestionario, ficha técnica); antes de 2020, .sav
+                                construido desde ASCII + sintaxis SPSS (scripts/lib/sintaxis_spss.py)
 scripts/01_inventario.py        metadatos por estudio y por variable
 scripts/02_crosswalk.py         emparejamiento concepto x estudio y detección automática de cambios
 scripts/03_textos.py            PDF -> texto (cuestionario leído por columnas)
@@ -39,9 +43,10 @@ web/fonts/                      fuente de rótulos autoalojada (Roboto Condensed
 
 **Reparto de lenguajes.** Python (`scripts/`) lee la documentación del CIS y produce el inventario y las tablas de revisión. R (`_targets.R`, `R/`) aplica esas tablas a los microdatos. Las decisiones de armonización viven en CSV editables (`inventario/`), no en el código.
 
-Para reproducir hace falta Python 3 con los paquetes de `requirements.txt` (`pip install -r requirements.txt`; `pandas` solo lo usa `06_revision_xlsx.py`) y poppler (`pdftotext`, `pdfinfo`). Los comandos se lanzan desde la raíz del proyecto:
+Para reproducir hace falta Python 3 con los paquetes de `requirements.txt` (`pip install -r requirements.txt`; `pandas` lo usan `00_extraer.py`, a través del conversor, y `06_revision_xlsx.py`) y poppler (`pdftotext`, `pdfinfo`). Los comandos se lanzan desde la raíz del proyecto:
 
 ```
+python scripts/fuentes.py .
 python scripts/00_extraer.py .
 python scripts/01_inventario.py .
 python scripts/02_crosswalk.py .
@@ -77,7 +82,8 @@ El paso de R necesita los paquetes `targets`, `haven`, `arrow`, `dplyr`, `tidyr`
 |---|---|
 | `crosswalk_revisado.csv` | Concepto × estudio (2.560 filas): variable, versión del enunciado, **nivel_final** (A/B/C/AUSENTE), `revisado` (manual / auto), nota con la regla o el motivo y `nota_publica`, la que se muestra en la web |
 | `decisiones_manuales.csv` | Las decisiones razonadas que se imponen a la regla automática (entrada editable de `05_revision.py`): nivel y nota de un concepto en un estudio |
-| `variables_manuales.csv` | Variable impuesta a mano a un concepto en un estudio (entrada de `02_crosswalk.py`): hoy, el módulo postelectoral de 3420 para recuerdo y participación (R09) |
+| `variables_manuales.csv` | Variable impuesta a mano a un concepto en un estudio (entrada de `02_crosswalk.py`): el módulo postelectoral de 3420 para recuerdo y participación (R09); en la ampliación, la intención de 3269 (postelectoral del 10N) y la simpatía de 3234 (la etiqueta empareja la de las europeas) |
+| `fechas_campo_2006_2020.csv` | Fechas de campo de las fichas técnicas de 2006-2020 (entrada de `02_crosswalk.py`), para los estudios cuyos datos no traen la fecha de cada entrevista. La de 3024, ficha escaneada, se leyó a mano |
 | `rupturas_candidatas.csv` | Registro de rupturas R01–R30, con evidencia, estado (confirmada / resuelta / descartada / nueva) y `etiqueta_corta` (la que rotula la guía) |
 | `eventos_electorales.csv` | Convocatorias electorales (generales, europeas, autonómicas, municipales) que la web puede marcar en el eje de las series; solo convocatorias |
 | `enunciados.csv`, `enunciados_versiones.csv` | Enunciado de cada pregunta en cada cuestionario y sus versiones con periodo |
@@ -111,11 +117,50 @@ El paso de R necesita los paquetes `targets`, `haven`, `arrow`, `dplyr`, `tidyr`
 | Fichero | Contenido |
 |---|---|
 | `barometros_2021_2026.csv` | Los 64 estudios: mes, código y título |
+| `barometros_2006_2020.csv` | Los 160 estudios de marzo de 2006 a diciembre de 2020 (en ampliación): mes, código y título. Los anteriores a 2020 se leen de los datos en ASCII y la sintaxis SPSS del ZIP (`scripts/lib/sintaxis_spss.py`) |
 | `estudios.csv` | Por estudio: n, variables, peso, efecto de diseño de Kish y fechas de campo |
 | `variables_por_estudio.csv` | 13.691 filas estudio × variable, con etiquetas de valor |
 | `conceptos.csv` | Los 40 conceptos y su regla de emparejamiento |
-| `crosswalk_borrador.csv` | Emparejamiento y cambios detectados solo con los .sav (entrada de la revisión) |
+| `crosswalk_borrador.csv` | Emparejamiento y cambios detectados solo con los .sav (entrada de la revisión). Columna `metodo`: `nombre`, `etiqueta`, `manual` y, antes de 2020, `etiqueta antigua`, `firma` y `nombre (+R)` (ver «Emparejamiento antes de 2020») |
 | `matriz_cobertura.csv`, `lideres.csv`, `codigos_listas.csv`, `codigos_cambio_significado.csv`, `partidos_etiquetas.csv` | Tablas auxiliares del inventario |
+
+## Emparejamiento antes de 2020
+
+Hasta diciembre de 2019 (estudios anteriores a 3271) las variables se llaman por su número de pregunta (P501, P22…) y las etiquetas tienen otra redacción. `02_crosswalk.py` prueba, por este orden:
+
+1. **Nombre** actual (`ESTUDIOS`, `RECUERDO`, `VOTOSIM`, `P0`…) y **etiqueta** actual.
+2. **Etiqueta antigua** (`ETIQUETAS_ANTIGUAS`): «Problemas principales que existen actualmente en España» (las tres menciones, por orden), «Sexo del entrevistado», «Situación laboral de la persona entrevistada», etc. Se excluyen las variables de respuesta múltiple recodificada (P701R, «(MR)»).
+3. **Firma de las categorías** (`firmas()`), para los 29 estudios de 2006-2013 sin etiquetas de variable. Solo mira las preguntas del cuestionario (`P…`). Por ejemplo:
+   - la situación económica de España es la primera escala «muy buena… muy mala»;
+   - los problemas, los dos primeros grupos Pn01-Pn03 con la lista de problemas;
+   - el sexo, la primera variable «hombre / mujer», y la edad, la primera de las tres siguientes sin categorías;
+   - los datos sociodemográficos, la **última** variable que encaja: antes puede ir la misma pregunta sobre el cónyuge u otro módulo.
+4. **Nombre + R** para la intención recodificada (P33 → P33R).
+
+Cada ejecución compara la firma con la etiqueta en los estudios que tienen las dos. En diciembre de 2026, coinciden en 2.010 casos y discrepan en uno: la intención de voto de 3234, donde la firma coge la de las europeas, y manda la etiqueta. La pregunta de problemas es ordinal («el principal… ¿y el segundo? ¿y el tercero?») en todo el tramo, como confirman los libros de códigos. Las etiquetas «(3)» y «(3) (ordinal)» de 2009-2012 son solo una diferencia de rotulado.
+
+**Rotulado que alterna (2006-2014).** Muchos `.sav` de esos años rotulan la misma categoría de dos maneras, mes a mes, o etiquetan una categoría unos meses sí y otros no. Para que no abran tramos (nivel C) que no existen:
+- `related()` acepta como iguales «F.P.» y «FP», «Formación Profesional» y «FP», «Licenciado» y «Licenciatura» y, en las categorías cerradas, las que solo difieren en marcas de género y partículas («trabajador/a autónomo/a» frente a «trabajador autónomo (sin asalariados)»). Equivalencias de un solo concepto (`SINONIMOS_CONCEPTO`): la provincia uniprovincial con su capital («Logroño» y «Rioja (La)», «Oviedo» y «Asturias», «Santander» y «Cantabria»), los nombres en la lengua cooficial (Gipuzkoa, Bizkaia, Illes Balears, Castelló) y «Sus labores» y «Trabajo doméstico no remunerado».
+- `05_revision.py` (`intermitentes()`): una categoría que entra y que el concepto ya tenía antes con la misma etiqueta, o que sale y vuelve después, no cambia la lista: B, no C (Ceuta y Melilla en la provincia, «Otros no reglados», «Otra nacionalidad»…).
+- Antes de 2021 quedaban 160 C; ahora 13, todas cambios reales de la lista (R42 en estudios, la religión, los ingresos, la participación en cada elección…). En 2021-2026 no cambia ningún nivel.
+
+**Códigos sin etiqueta (2006-2013).**
+- De 2006 a 2012, la segunda y la tercera mención de problemas usan el 0 sin etiqueta para quien no da más respuestas: `mapear()` (`R/armonizar.R`) lo toma como «no procede», no como código sin mapa.
+- Algunos `.sav` rotulan la no respuesta «No_sabe» o «No_contesta»; `05_revision.py` las lee como NS y NC.
+- La variable RECUERDO [recodificada] de 2788, 2798, 2815 y 3005 usa códigos que su propia sintaxis no etiqueta. Por ejemplo, 5-9 para «Otros», «No tenía edad», «En blanco», «No votó» y «No recuerda»; la sintaxis dice 11 y 95-98.
+- Esos códigos, el «En blanco» de la intención de 2761 y 2769 y el N.S. de la simpatía de 2728 están en `codigos_sin_etiqueta.csv`. Cada uno se lee de la marginal publicada por el CIS, con la que coincide caso a caso.
+- En 2788 la firma emparejaba la situación laboral del cónyuge, y `variables_manuales.csv` impone la del entrevistado.
+- Quedan sin etiqueta el código 9 de nacionalidad en 2812 (9 casos) y el 7 de estudios en 2981 y 2987 (1 caso cada uno).
+
+**Validación contra las marginales del CIS (2006-2020).** El CIS ya no sirve las marginales de los barómetros antiguos. Se bajaron de Internet Archive las de 24 barómetros: un mes de cada año, marzo de 2006, la tableta, el teléfono y los estudios con códigos dudosos. Son páginas SAS con recuentos hasta 2012 y PDF con porcentajes desde 2013. Los scripts están fuera del repositorio, en las notas de la ampliación (`bajar_marginales.sh`, `leer_marginales.py`, `cotejar_marginales.py`).
+- **2006-2012:** problemas de España y personales, economía, ideología, intención y recuerdo de voto, sexo, estudios, religión y situación laboral coinciden caso a caso.
+- **2013-2020:** los porcentajes coinciden con un decimal. Las valoraciones medias de líderes coinciden también, con la escala de 0 a 10 (Zapatero 4,92 en oct-2007) y con la de 1 a 10 (Sánchez 4,96 en abr-2020).
+- La única diferencia sistemática es de uno o dos casos en el N.S. de problemas.
+- **«Ninguno», N.S. y N.C. en problemas solo cuentan en la primera mención** (`armonizar_estudio()`: en la segunda y la tercera pasan a NP), como en las marginales del CIS.
+  - En jun-2020, «Ninguno» suma el 10,7 % como problema personal.
+  - Desde el precódigo (R33), el CIS anota «Ninguno» también en la segunda y la tercera mención de quien no da más problemas. Contado en cualquiera de las tres, subía al 18-40 % (también en 2021-2026).
+  - Un problema concreto después de una primera mención así se conserva. En 2006-2026 son unos 300 casos de 1,37 millones de respuestas: 272 con N.C. en la primera, casi todos de 2006-2012, 16 con N.S. y 12 con «Ninguno».
+- **Repeticiones.** El CIS suma los porcentajes de cada mención, así que quien repite el mismo código en dos menciones cuenta dos veces. Nosotros contamos personas. En nov-2019, «los políticos» y «Otras respuestas» se repiten en el 0,3 % de las entrevistas, y esa es la diferencia con su TOTAL.
 
 ## Niveles
 
@@ -137,6 +182,12 @@ Cómo se ha revisado:
 
 | Ruptura | Mes | Qué cambia | Afecta a |
 |---|---|---|---|
+| R31 | 2008-03, 2011-12, 2016-01, 2016-07, 2019-05 y 2019-12 | Recuerdo y participación pasan a referirse a las últimas generales (2004 → 2008 → 2011 → 2015 → 2016 → abril de 2019 → noviembre de 2019; en 3269, postelectoral, desde su módulo postelectoral: B22R) | recuerdo, participacion_g |
+| R42 | 2013-02 | Nivel de estudios: nueva lista (grado, máster, doctorado); ESTUDIOS separa la secundaria en dos etapas | nivel_estudios, estudios |
+| R39 | 2013-07 | Ingresos del hogar: nuevos tramos | ingresos_hogar |
+| R32 | 2019-02 | Valoración de líderes y ministros: de 0-10 a 1-10 | valoración de líderes y de ministros |
+| R38 | 2019-05 | Religiosidad: se separan «Indiferente, no creyente» y «Ateo/a»; práctica: «Varias veces a la semana» (hasta nov-2020) | religiosidad, practica_religiosa |
+| R35 | 2020-04 | Entrevista telefónica (CATI) en lugar de en el domicilio | todas las series |
 | R23 | 2021-07 | Práctica religiosa: escala de 5 a 6 categorías | practica_religiosa |
 | R25 | 2022-03 | Preferencia como presidente: de lista leída a respuesta espontánea | pref_presidente |
 | R26 | 2022-03 | Ocupación: de categorías leídas a respuesta codificada | ocupacion_r, ocupacion_g |
@@ -150,6 +201,32 @@ Cómo se ha revisado:
 R19 y R22 coinciden con una reordenación del cuestionario en octubre de 2023, seguida un mes después por el cambio de ponderación (R10). **Para las series electorales, octubre-noviembre de 2023 es el corte principal de la ventana.** Decisión sobre R19: la serie se muestra continua, con una marca visual en octubre de 2023, y no se calculan variaciones entre meses situados a ambos lados del corte.
 
 **Peso homogéneo con nivel de estudios (`peso_estudios`, R/pesos.R).** Opcional en la web; resuelve R10. Para cada barómetro anterior a nov-2023, raking del peso del CIS al nivel de estudios dentro de cada celda de sexo × grupo de edad (la distribución de sexo × edad del peso se conserva; quien no da estudios, sexo o edad solo recibe el ajuste de su celda), con los márgenes de `inventario/margenes_estudios.csv`: por defecto, la distribución ponderada de 3427 y 3431 (nov-dic 2023; definición «cursados», la misma que 2021-2023), generada por `scripts/13_margenes_estudios.R` y sustituible por la del INE. Desde nov-2023, `peso_estudios = peso`. Cota del factor en [0,2, 10] (el peso del CIS con estudios llega a factores de 8-17 frente a uno solo con sexo, edad y comunidad); desvío máximo de los márgenes por estudio en `deff_estudios.csv` (hasta 0,04 en mayo de 2023, por celdas casi vacías). Efecto de diseño 2021-2023: de 1,0-1,1 a 1,26-1,69. Efecto en la intención directa 2021-2023: PSOE +0,6, PP −0,6, VOX +0,7 de media (el ajuste del CIS desde nov-2023, medido contra un peso solo con sexo × edad y comunidad: PSOE +0,7, PP −1,2, VOX +1,1, Sumar −1,2); con él, el salto PP de oct a nov de 2023 pasa de +0,4 a +2,1 puntos. Con el peso homogéneo la web trata R10 como B y no corta las variaciones. La validación contra el CIS y la estimación («Construye tu estimación») siguen con `peso`/`peso_recuerdo`.
+
+**Peso antes de 2021.** 153 de los 160 barómetros de 2006-2020 tienen afijación proporcional y no traen `PESO`: su ficha técnica dice «Ponderación: No procede» (`estudios.csv`, columna `ponderacion_ficha`; la de 3024 está escaneada y se leyó a mano), y el peso es 1. `R/armonizar.R` se para si un estudio no trae `PESO` y su ficha no lo dice. Traen `PESO` 2917 (nov-2011) y 3267, 3269, 3277, 3283, 3300 y 3303 (nov-2019 a dic-2020). `peso_estudios` queda vacío (NA) antes de 2021: los márgenes de estudios son de 2023.
+
+**Recuerdo antes de 2021.** La referencia va por estudio (`REFERENCIA_RECUERDO`, R31):
+
+| Elección | Estudios |
+|---|---|
+| 2004 | 2636-2754 |
+| 2008 | 2758-2917 |
+| 2011 | 2923-3121 |
+| 2015 | 3124-3142 |
+| 2016 | 3146-3240 |
+| abril de 2019 | 3247-3267 |
+| noviembre de 2019 | desde 3269, con el módulo postelectoral |
+
+- Los resultados salen de las resoluciones de la JEC en el BOE (cuadros I y II).
+- El voto CERA (censo y votantes) sale de la consulta de resultados de Infoelectoral con «Sólo residentes en el extranjero» para 2004-2016, y de los resultados del voto CERA de la JEC para abril de 2019. Los votantes cuadran con la suma de válidos y nulos.
+- Las celdas son los partidos con al menos el 5 % de los votantes, con sus coaliciones y confluencias:
+  - 2004 y 2008: PSOE y PP;
+  - 2011: PP, PSOE e IU;
+  - 2015: PP, PSOE, Podemos (con En Comú, Compromís y En Marea) y Cs;
+  - 2016: PP, PSOE, Unidos Podemos (con las confluencias) y Cs;
+  - abril de 2019: PSOE, PP, Cs, Unidas Podemos y VOX.
+- **Participación de los residentes:** 77,3 % en 2004, 75,3 % en 2008, 71,7 % en 2011, 73,2 % en 2015, 69,8 % en 2016 y 75,7 % en abril de 2019. Sin voto rogado, en 2004 y 2008 votó desde el exterior el 27-32 % del censo CERA; desde 2011, el 5-6 %.
+- `objetivos_recuerdo()` deja fuera, con aviso, una elección a la que le falte alguno de los cuatro datos de participación.
+- Probado en 22 barómetros de 2006-2020: el raking converge en 9-15 iteraciones, sin recortes, y reproduce el reparto oficial. El efecto de diseño es bajo hasta 2016 (1,03-1,21) y sube en 2019-2020 (1,18-1,37).
 
 ## Hallazgos que condicionan el diseño
 
@@ -186,10 +263,16 @@ R19 y R22 coinciden con una reordenación del cuestionario en octubre de 2023, s
 
 - **Cálculo en el navegador.** Cada vista descarga solo las columnas que necesita (unos cientos de KB) y agrega los microdatos con la ponderación del estudio. No hay servidor.
 - **Paneles configurables.** Ocho tipos de gráfico: evolución mensual (líneas, con media móvil de 3 barómetros opcional), un barómetro (barras apiladas al 100 % por grupo), comparación de dos barómetros (con significación), mapa de calor meses × respuestas, transferencias de voto (recuerdo → respuesta actual), dispersión de grupos (dos indicadores, cada punto un electorado o un grupo de perfil), mapa por comunidades y «cada punto, una entrevista» (nube en canvas de todas las entrevistas, sin ponderar y con la muestra igualada por barómetro, coloreada según dos problemas; lleva su propio banner de 1584 × 396). Cruce por una variable de perfil, filtro por otra, periodo, exclusión de NS/NC de la base y margen de error. Hasta 12 respuestas o grupos por panel. Tabla, CSV y PNG por panel; enlace compartible con la configuración.
-- **Reponderación por recuerdo de voto (opcional, desactivada por defecto).** `R/recuerdo.R` añade `peso_recuerdo`: raking de los pesos del CIS a cinco márgenes. Participación de todos los que podían votar, con la de los residentes en las generales de referencia (10N 2019 hasta ago-2023; 23J 2023 desde sep-2023, en 3420 con el recuerdo del módulo postelectoral); votó o no votó sale del recuerdo y, si este es NS/NC/no recuerda (≈10 % del peso), de la pregunta de participación. Reparto de los votantes que recuerdan su voto entre los partidos principales y el resto, con las cuotas sobre votantes. Sexo, grupo de edad y estudios: la distribución que da el peso del CIS. Fuera quedan quienes no tenían edad o derecho a voto y quienes no responden a ninguna de las dos preguntas (<1 % del peso). La abstención reponderada sobre el total queda en 29,6-30,1 %. Tolerancia 1e-6, máximo 200 iteraciones. Cota de seguridad del factor de ajuste (peso reponderado / peso del CIS) en [0,2, 5]: si algún peso la supera se recorta y se vuelve a rastrillar (hasta cinco pasadas); una cota más estrecha, como 0,3-3, desharía el ajuste de la participación, que exige factores de hasta 5,0 para quien declara no haber votado. Con los barómetros publicados no recorta nada. Datos en `inventario/resultados_electorales.csv`; efecto de diseño resultante, iteraciones, porcentaje de entrevistas recortadas y desvío máximo de los márgenes en `inventario/deff_recuerdo.csv` (deff de 1,4 a 3,0; recorte y desvío, 0). Hasta oct-2026 había un solo margen de recuerdo que excluía NS/NC: la abstención sobre el total quedaba en 26,7 % de media. Recalculada esa variante para los 64 barómetros (`scripts/11_sensibilidad_recuerdo.R`, `inventario/sensibilidad_recuerdo.csv`), la intención directa de cada partido difiere menos de 0,25 puntos de la del raking actual; solo «No votaría» baja hasta 1,5 puntos. No se publica un segundo peso. Es una estimación propia: no reproduce las tablas del CIS y hereda la deriva del recuerdo.
+- **Reponderación por recuerdo de voto (opcional, desactivada por defecto).** `R/recuerdo.R` añade `peso_recuerdo`: raking de los pesos del CIS a cinco márgenes. Participación de todos los que podían votar, con la de los residentes en las generales de referencia (la de cada barómetro antes de 2021, ver «Recuerdo antes de 2021»; 10N 2019 hasta ago-2023; 23J 2023 desde sep-2023, en 3420 con el recuerdo del módulo postelectoral); votó o no votó sale del recuerdo y, si este es NS/NC/no recuerda (≈10 % del peso), de la pregunta de participación. Reparto de los votantes que recuerdan su voto entre los partidos principales y el resto, con las cuotas sobre votantes. Sexo, grupo de edad y estudios: la distribución que da el peso del CIS. Fuera quedan quienes no tenían edad o derecho a voto y quienes no responden a ninguna de las dos preguntas (<1 % del peso). La abstención reponderada sobre el total queda en 29,6-30,1 %. Tolerancia 1e-6, máximo 200 iteraciones. Cota de seguridad del factor de ajuste (peso reponderado / peso del CIS) en [0,2, 5]: si algún peso la supera se recorta y se vuelve a rastrillar (hasta cinco pasadas); una cota más estrecha, como 0,3-3, desharía el ajuste de la participación, que exige factores de hasta 5,0 para quien declara no haber votado. Con los barómetros publicados no recorta nada. Datos en `inventario/resultados_electorales.csv`; efecto de diseño resultante, iteraciones, porcentaje de entrevistas recortadas y desvío máximo de los márgenes en `inventario/deff_recuerdo.csv` (deff de 1,4 a 3,0; recorte y desvío, 0). Hasta oct-2026 había un solo margen de recuerdo que excluía NS/NC: la abstención sobre el total quedaba en 26,7 % de media. Recalculada esa variante para los 64 barómetros (`scripts/11_sensibilidad_recuerdo.R`, `inventario/sensibilidad_recuerdo.csv`), la intención directa de cada partido difiere menos de 0,25 puntos de la del raking actual; solo «No votaría» baja hasta 1,5 puntos. No se publica un segundo peso. Es una estimación propia: no reproduce las tablas del CIS y hereda la deriva del recuerdo.
 - **Acumulación de barómetros.** Transferencias, dispersión y mapa suman varios barómetros consecutivos para ganar muestra, sin cruzar rupturas C; en la dispersión, los dos ejes usan los mismos barómetros. La media móvil de las líneas es la misma acumulación con tres barómetros: una estimación conjunta en la que cada estudio pesa según sus entrevistas. Un barómetro sin la pregunta, o en el que la respuesta no existía, no cuenta, y ese mes no tiene punto.
-- **Líderes y ministros.** La valoración de líderes (batería VALORALIDERES; P25 en ene-2021) y la de ministros (VALMINIS, trimestral; P20 en ene-2021 y P28 en abr-2021) se emparejan por nombre. Gabriel Rufián no figura en ninguna de las dos baterías: solo aparece en la preferencia como presidente (desde feb-2025). Irene Montero se valora como ministra entre ene-2021 y oct-2023 y aparece en la preferencia como presidente desde dic-2022.
+- **Líderes y ministros.** La valoración de líderes (batería VALORALIDERES; P25 en ene-2021) y la de ministros (VALMINIS, trimestral; P20 en ene-2021 y P28 en abr-2021) se emparejan por nombre. Gabriel Rufián no figura en ninguna de las dos baterías: solo aparece en la preferencia como presidente (desde feb-2025). Irene Montero se valora como ministra entre ene-2021 y oct-2023 y aparece en la preferencia como presidente desde dic-2022. Antes de 2021 las dos baterías no tienen nombre propio: son preguntas P{nn}{kk} con el nombre como etiqueta de la variable y «No conoce» entre las de valor. `02_crosswalk.py` las detecta (en los trimestrales, la primera es la de líderes y la segunda la de ministros; 2914, oct-2011, solo trae ministros) y las escribe en `lideres.csv` con su escala. De nov-2019 a dic-2020 se llaman {pregunta}_{k} y se fijan a mano en `BATERIAS_A_MANO`, comprobadas en cada cuestionario: en 2020 hay antes otra batería de 1 a 10 sobre lo que cada líder «está diciendo y haciendo sobre la COVID-19», que no es la valoración general. La escala: **0-10 hasta ene-2019 (3238) y 1-10 desde feb-2019 (3240)**. La media usa los códigos de esa escala. Las dos escalas no se comparan: es una ruptura de tipo C. La misma persona con otra grafía se une con `ALIAS_LIDERES`.
 - **Navegación y exportación.** La pestaña activa va en la dirección (`#que`, `#series`, `#est`, `#meth`, `#datos`; la estimación elegida, en `#est=base.votante.reparto.alfa`) y el botón atrás funciona; las pestañas se recorren con las flechas. «Restablecer paneles» pide confirmación y «Quitar» se puede deshacer. El CSV y el PNG de cada panel llevan al pie las rupturas marcadas; en el CSV, los textos que empiezan por `=`, `+`, `-` o `@` llevan un apóstrofo delante para que la hoja de cálculo no los ejecute. La web solo carga de los metadatos las notas de los estudios B; la descarga completa los incluye todos.
+- **Serie desde 2006.**
+  - Los paneles iniciales, los enlaces con nombre y los paneles nuevos arrancan en enero de 2019 (`DESDE_DEFECTO`, `comun.js`); en «Configurar» se puede volver a marzo de 2006. Un panel guardado o un enlace sin inicio, de antes de la ampliación, arranca también en 2019 (`conPeriodo()`), y el editor guarda siempre el inicio para no confundirlo con «toda la serie».
+  - El eje de cada serie empieza en el primer mes con dato: muchas preguntas no existen en toda la serie (la intención directa recodificada, desde abr-2015).
+  - La línea salta los meses sin la pregunta, pero se corta en huecos de más de 6 barómetros (`HUECO_MAX`, `grafico.js`). Con 6 no se cortan los líderes trimestrales de 2006-2018.
+  - Líderes y ministros se guardan en la web desplazados en uno (0 = sin dato, 1-11 = valores 0-10; campo `desplazamiento` de la columna), porque hasta ene-2019 el 0 es un valor.
+  - Con el peso homogéneo con estudios, los meses anteriores a 2021 quedan sin dato (no hay `peso_estudios`).
 - **Reglas fijas:** no se muestra ningún punto con menos de 50 entrevistas sin ponderar; margen de error al 95 % con el efecto de diseño de cada estudio; rupturas C marcadas en color y B en punteado; no se calcula la variación mensual a través de una ruptura C (decisión sobre R19).
 - **Veda (art. 69.7 LOREG: cinco días antes de la votación, del 24 al 28 de noviembre; la web la mantiene también el 29).** Sin retirada automática. El flujo de publicación conserva un interruptor manual (Actions > Publicar > Run workflow > «Forzar el modo veda») que publica la web sin las series electorales, sin la descarga del fichero completo y con una imagen de vista previa sin series de voto. Un cambio en `main` durante la veda vuelve a publicar en modo normal salvo que se lance a mano con la casilla. «Construye tu estimación» y la probabilidad de ir a votar se retiran también en ese modo.
 

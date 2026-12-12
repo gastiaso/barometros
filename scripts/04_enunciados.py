@@ -29,7 +29,25 @@ def norm_q(t):
     t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     t = re.sub(r"\(.*?\)", " ", t)
     t = re.sub(r"[^a-z0-9]+", " ", t).strip()
-    return re.sub(r"^(cambiando de tema|y)\s+", "", t)       # frases de transición que dependen del orden del cuestionario
+    return re.sub(r"^(cambiando de tema|para empezar|y)\s+", "", t)   # frases de transición que dependen del orden del cuestionario
+
+
+def leidas(t):
+    """Opciones que se leen en el propio enunciado («…: muy buena, buena, regular, mala o muy mala?»), o None.
+
+    Cuentan aunque el texto se parezca mucho: en persona (hasta marzo de 2020) las dos preguntas de economía leían
+    «regular» y por teléfono no, y la similitud de los dos textos supera el umbral de 0,95. Solo si la pregunta llega
+    entera hasta el «?»: un texto cortado (3517) daría una lista incompleta."""
+    t = re.split(r"_{3,}", t)[0]
+    if "?" not in t:
+        return None
+    t = t.split("?")[0]
+    return frozenset(norm_q(t.rsplit(":", 1)[1]).split()) if ":" in t else None
+
+
+def misma_version(a, b):
+    """a y b: (texto normalizado, opciones leídas)."""
+    return sim(a[0], b[0]) >= 0.95 and (a[1] is None or b[1] is None or a[1] == b[1])
 
 
 def sim(a, b):
@@ -48,11 +66,13 @@ for r in cw:
     var = VAR_PREGUNTA[cid](r, c) if cid in VAR_PREGUNTA else var_of[(base, c)]
     if c not in libros:
         libros[c] = parse(os.path.join(DOCS, c, "codigo.txt"))
-        cues[c] = open(os.path.join(DOCS, c, "cues.txt"), encoding="utf-8", errors="ignore").read().splitlines()
+        # el ZIP de 3203 (enero de 2018) no trae cuestionario: sin texto, el enunciado queda «sin_extraccion»
+        ruta_cues = os.path.join(DOCS, c, "cues.txt")
+        cues[c] = open(ruta_cues, encoding="utf-8", errors="ignore").read().splitlines() if os.path.exists(ruta_cues) else []
     e = libros[c].get(var, {})
     q = pregunta(cues[c], var, e.get("pregunta"))
     rows.append({"concepto": cid, "mes": r["mes"], "estudio": c, "variable": var, "pregunta": e.get("pregunta", ""),
-                 "metodo": q["metodo"], "enunciado": q["texto"][:700], "_n": norm_q(q["texto"]),
+                 "metodo": q["metodo"], "enunciado": q["texto"][:700], "_n": norm_q(q["texto"]), "_o": leidas(q["texto"]),
                  "opciones_cuestionario": json.dumps(q["opciones"], ensure_ascii=False)})
 
 # versiones por concepto
@@ -62,14 +82,16 @@ for x in rows:
 vers_rows = []
 for cid, xs in by.items():
     xs.sort(key=lambda x: x["mes"])
-    versions = []                         # [(texto_norm, texto_original)]
+    versions = []                         # [(texto_norm, texto_original, opciones_leidas)]
     for x in xs:
         if not x["_n"]:
             x["version"], x["calidad"] = None, "sin_extraccion"
             continue
-        vid = next((i for i, (t, _) in enumerate(versions) if sim(t, x["_n"]) >= 0.95), None)
+        # la más parecida, no la primera que pase el umbral: un texto sin «?» (3340) no trae opciones leídas
+        cand = [(sim(t, x["_n"]), -i) for i, (t, _, o) in enumerate(versions) if misma_version((t, o), (x["_n"], x["_o"]))]
+        vid = -max(cand)[1] if cand else None
         if vid is None:
-            versions.append((x["_n"], x["enunciado"]))
+            versions.append((x["_n"], x["enunciado"], x["_o"]))
             vid = len(versions) - 1
         x["version"], x["calidad"] = vid, "ok"
     # extracciones dudosas: versión que aparece una sola vez, muy distinta de la modal, con vecinos iguales entre sí
@@ -83,10 +105,13 @@ for cid, xs in by.items():
         if cnt[x["version"]] == 1 and sim(x["_n"], versions[modal][0]) < 0.8 and (prev_v == next_v or next_v is None):
             x["calidad"] = "dudosa (texto de otra pregunta o filtro)"
             x["version"] = prev_v if prev_v is not None else modal
-    for x in xs:
+    # sin texto (cuestionarios escaneados de 2006-2014, 3203 sin cuestionario): la versión del estudio anterior; al
+    # principio de la serie, la del primero con texto, no la más frecuente (que es la de 2021-2026)
+    for i, x in enumerate(xs):
         if x["version"] is None:
-            prev_v = next((y["version"] for y in reversed(xs[:xs.index(x)]) if y["version"] is not None), modal)
-            x["version"] = prev_v
+            prev_v = next((y["version"] for y in reversed(xs[:i]) if y["version"] is not None), None)
+            next_v = next((y["version"] for y in xs[i + 1:] if y["version"] is not None), None)
+            x["version"] = prev_v if prev_v is not None else (next_v if next_v is not None else modal)
     # renumerar versiones por orden de aparición entre las extracciones válidas
     order, remap = [], {}
     for x in xs:

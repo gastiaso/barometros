@@ -28,8 +28,14 @@ const avisoVoto = cfg => (esSerieVoto(cfg) ? `. ${AVISO_VOTO}` : '');
 function metaPanel(cfg, res) {
   const P = preg(cfg.preg);
   const f = res.filas;
-  const ud = res.unidad === 'media' ? 'Media de 1 a 10' : P.tipo === 'multi' ? '% de entrevistados (hasta tres menciones)' : '% de entrevistados';
-  const per = !f.length ? '' : cfg.tipo === 'barras' ? `${mesLargo(f[0].e.mes)} (estudio ${f[0].e.estudio})` : `${mesCorto(f[0].e.mes)} a ${mesCorto(f[f.length - 1].e.mes)}`;
+  // periodo: del primer al último barómetro con dato (muchas preguntas no existen en toda la serie)
+  const conDato = fl => fl.grupos.some(g => g.n > 0 || Object.keys(g.vals || {}).length);
+  const fd = f.filter(conDato).length ? f.filter(conDato) : f;
+  const per = !f.length ? '' : cfg.tipo === 'barras' ? `${mesLargo(f[0].e.mes)} (estudio ${f[0].e.estudio})` : `${mesCorto(fd[0].e.mes)} a ${mesCorto(fd[fd.length - 1].e.mes)}`;
+  // líderes y ministros: de 0 a 10 hasta ene-2019 y de 1 a 10 desde feb-2019 (R32); la ideología, siempre de 1 a 10
+  const desde0 = P.tipo === 'medias' && fd.length && fd[0].e.mes < '2019-02', hasta0 = desde0 && fd[fd.length - 1].e.mes < '2019-02';
+  const ud = res.unidad !== 'media' ? (P.tipo === 'multi' ? '% de entrevistados (hasta tres menciones)' : '% de entrevistados')
+    : hasta0 ? 'Media de 0 a 10' : desde0 ? 'Media de 0 a 10 hasta ene-2019 y de 1 a 10 después (escalas no comparables: R32)' : 'Media de 1 a 10';
   const fil = cfg.filtro ? `. Solo ${etiqueta(cfg.filtro.col, cfg.filtro.val)}` : '';
   const exn = cfg.exNR && res.unidad !== 'media' ? '. Sin NS/NC en la base' : '';
   const mov = cfg.movil && cfg.tipo !== 'barras' ? '. Media móvil centrada de 3 barómetros: cada punto resume ese barómetro, el anterior y el siguiente (el último, los dos anteriores)' : '';

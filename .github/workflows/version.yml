@@ -1,6 +1,7 @@
 # Publica una versión de los datos armonizados como «release» de GitHub, con el Parquet y los metadatos adjuntos.
 # Se lanza al crear una etiqueta vAAAA-MM (el último barómetro incorporado; por ejemplo, v2026-10):
 #   git tag v2026-10 && git push origin v2026-10
+# Una revisión con el mismo último barómetro lleva sufijo: v2026-10.1.
 # Reconstruye los datos desde los ZIP del CIS con el mismo entorno fijado que publicar.yml, así que lo adjunto
 # es reproducible a partir del commit etiquetado. La versión en Zenodo, si se quiere un DOI, se sube a mano
 # desde los adjuntos de la release.

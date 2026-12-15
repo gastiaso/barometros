@@ -74,6 +74,8 @@ import pandas as pd
 d = pd.read_parquet("barometros_armonizados.parquet")
 ```
 
+Antes de calcular nada con el fichero, conviene leer [cómo analizar los datos](docs/analizar_los_datos.md): cómo calcula la web, los errores más frecuentes, funciones en R y Python que dan sus mismas cifras y cifras de control para comprobarlo.
+
 ## Cómo funciona
 
 ```mermaid

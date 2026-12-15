@@ -162,9 +162,9 @@ ESCALA_5 = {"muy buena", "buena", "regular", "mala", "muy mala"}
 # variable y «No conoce» entre las etiquetas de valor. En los barómetros trimestrales hay dos: primero la de líderes y
 # después la de ministros. Con una sola, es de líderes, salvo en 2914 (oct-2011), que solo trae la de ministros.
 SOLO_MINISTROS = {"2914"}
-# La misma persona con otra grafía en la etiqueta («Mª», «M0», nombre truncado o sin el primer nombre).
+# La misma persona con otra grafía en la etiqueta («Mª», «M0», nombre truncado, sin el primer nombre o con los dos apellidos).
 ALIAS_LIDERES = {"xabier mikel errekondo": "mikel errekondo", "m0 teresa fernandez de la vega": "ma teresa fernandez de la vega",
-                 "migue arias canete": "miguel arias canete"}
+                 "migue arias canete": "miguel arias canete", "inigo mendez de vigo y montojo": "inigo mendez de vigo"}
 PARTICULAS = {"de", "del", "la", "las", "los", "i", "y", "e", "da", "dos"}
 # De noviembre de 2019 (tableta) a diciembre de 2020 las baterías se llaman {pregunta}_{k} y no hay regla que las separe:
 # en 2020 hay antes otra de 1 a 10 sobre lo que cada líder «está diciendo y haciendo sobre la COVID-19» (en 3292-3307

@@ -2,6 +2,11 @@
 
 Registro de los cambios que afectan a los datos publicados (Parquet, columnas de la web), al método o a lo que ve quien usa la web. Los arreglos menores quedan en el historial de git. Fechas en formato AAAA-MM-DD; el último barómetro incorporado figura entre paréntesis.
 
+## Sin publicar
+
+- **Íñigo Méndez de Vigo, en una sola columna.** En julio y octubre de 2015 la batería de ministros lo nombra con los dos apellidos, y el Parquet lo separaba en `ministro_inigo_mendez_de_vigo_y_montojo` (2015) y `ministro_inigo_mendez_de_vigo` (2017-2018). La primera columna desaparece y sus 790 valoraciones pasan a la segunda (`ALIAS_LIDERES` en `02_crosswalk.py`). Ningún otro líder ni ministro estaba partido.
+- **Corregida la entrada de la v2026-10.1**: decía que `peso_recuerdo` no tiene dato antes de 2021, y lo tiene en los 224 barómetros.
+
 ## v2026-10.1 (12 de diciembre de 2026): la serie empieza en marzo de 2006
 
 Revisión de la v2026-10 con el mismo último barómetro (octubre de 2026, estudio 3582) y 160 barómetros más, de marzo de 2006 (estudio 2636) a diciembre de 2020: 224 en total y 683.735 entrevistas (PR #21). Las cifras de 2021-2026 no cambian, salvo «Ninguno», N.S. y N.C. en las preguntas de problemas (al final de esta entrada).
@@ -10,7 +15,7 @@ Ampliación a 2006-2020 (PR #21):
 
 - **Fuentes**: los 160 ZIP del CIS van como recursos de la release `fuentes-2006-2020`, no en el repositorio; los baja `scripts/fuentes.py`, que comprueba sus huellas con `datos/fuentes_2006_2020.sha256`. Los estudios sin `.sav` se convierten desde el ASCII y su sintaxis SPSS (`scripts/lib/sintaxis_spss.py`).
 - **Crosswalk antes de 2020**: etiquetas antiguas, firma de categorías y nombre más R; las baterías de líderes y ministros de noviembre de 2019 a diciembre de 2020, fijadas a mano. Mapas de problemas, partidos y candidatos de 2006-2020: IU-ICV va con IU, y «Unidos Podemos» (2016-2019), con Unidas Podemos.
-- **Pesos**: 1 donde la ficha técnica dice «Ponderación: No procede» (153 de 160); `peso_estudios` y `peso_recuerdo`, sin dato antes de 2021.
+- **Pesos**: 1 donde la ficha técnica dice «Ponderación: No procede» (153 de 160); `peso_estudios`, sin dato antes de 2021 (sus márgenes son de 2023); `peso_recuerdo`, con la elección de referencia de cada estudio (ver «Recuerdo de voto»).
 - **Rupturas R31-R42**: referencias del recuerdo, escala de líderes (de 0 a 10 hasta enero de 2019), precódigo de problemas desde mayo de 2019, tableta (noviembre de 2019) y teléfono (abril de 2020), COVID y estudios (2013).
 - **Enunciados** (`04_enunciados.py`): en persona, hasta marzo de 2020, las dos preguntas de economía leían «regular», y por teléfono no; los cuestionarios escaneados de 2006-2014, sin texto, toman la versión del primero con texto. Diez B falsas de 2018-2019 desaparecen y la economía personal pasa a B en abril de 2020.
 - **Recuerdo de voto**: referencia por estudio, con los resultados de la JEC en el BOE y el voto CERA de Infoelectoral y la JEC.

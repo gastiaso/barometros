@@ -126,7 +126,7 @@ const PARTIDO_CANDIDATO = {
 const DEFECTO = [
   { preg: 'intencion_voto_r' },
   { preg: 'voto_simpatia' },
-  { tipo: 'barras', preg: 'intencion_voto_r', cruce: 'edad_g', ancho: true, cats: ['PSOE', 'PP', 'VOX', 'SUMAR', 'PODEMOS', 'SALF', 'NO_VOTARIA', 'NS'] },
+  { tipo: 'barras', preg: 'intencion_voto_r', cruce: 'edad_g', ancho: true, cats: ['PSOE', 'PP', 'VOX', 'SUMAR', 'FRENTE_AMPLIO', 'PODEMOS', 'SALF', 'NO_VOTARIA', 'NS'] },
   { tipo: 'transferencias', preg: 'intencion_voto_r', acum: 3, ancho: true },
   { preg: 'lideres' },
   { preg: 'pref_presidente', catsEtq: ['Pedro Sánchez', 'Alberto Núñez Feijóo', 'Santiago Abascal', 'Yolanda Díaz', 'Gabriel Rufián', 'Irene Montero'] },
@@ -142,7 +142,7 @@ const DEFECTO = [
 const DEFECTO_MOVIL = [
   { preg: 'intencion_voto_r' },
   { preg: 'voto_simpatia' },
-  { tipo: 'barras', preg: 'intencion_voto_r', cruce: 'edad_g', cats: ['PSOE', 'PP', 'VOX', 'SUMAR', 'PODEMOS', 'SALF', 'NO_VOTARIA', 'NS'] },
+  { tipo: 'barras', preg: 'intencion_voto_r', cruce: 'edad_g', cats: ['PSOE', 'PP', 'VOX', 'SUMAR', 'FRENTE_AMPLIO', 'PODEMOS', 'SALF', 'NO_VOTARIA', 'NS'] },
   { preg: 'lideres' },
   { preg: 'pref_presidente', catsEtq: ['Pedro Sánchez', 'Alberto Núñez Feijóo', 'Santiago Abascal', 'Yolanda Díaz', 'Gabriel Rufián', 'Irene Montero'] },
   { preg: 'prob_esp' },
@@ -151,7 +151,7 @@ const DEFECTO_MOVIL = [
 /* Enlaces con nombre (#vivienda, #lideres…): una selección de paneles cada uno, en la misma notación que DEFECTO */
 const PRESETS = {
   voto: [{ preg: 'intencion_voto_r' }, { preg: 'voto_simpatia' }, { tipo: 'comparar', preg: 'intencion_voto_r' }],
-  edad: [{ tipo: 'barras', preg: 'intencion_voto_r', cruce: 'edad_g', ancho: true, cats: ['PSOE', 'PP', 'VOX', 'SUMAR', 'PODEMOS', 'SALF', 'NO_VOTARIA', 'NS'] }, { preg: 'intencion_voto_r', cruce: 'edad_g', cat1: 'VOX' }, { preg: 'intencion_voto_r', cruce: 'edad_g', cat1: 'PSOE' }],
+  edad: [{ tipo: 'barras', preg: 'intencion_voto_r', cruce: 'edad_g', ancho: true, cats: ['PSOE', 'PP', 'VOX', 'SUMAR', 'FRENTE_AMPLIO', 'PODEMOS', 'SALF', 'NO_VOTARIA', 'NS'] }, { preg: 'intencion_voto_r', cruce: 'edad_g', cat1: 'VOX' }, { preg: 'intencion_voto_r', cruce: 'edad_g', cat1: 'PSOE' }],
   transferencias: [{ tipo: 'transferencias', preg: 'intencion_voto_r', acum: 3, ancho: true }],
   lideres: [{ preg: 'lideres' }, { preg: 'pref_presidente', catsEtq: ['Pedro Sánchez', 'Alberto Núñez Feijóo', 'Santiago Abascal', 'Yolanda Díaz', 'Gabriel Rufián', 'Irene Montero'] }],
   problemas: [{ preg: 'prob_esp' }, { preg: 'prob_per' }, { tipo: 'calor', preg: 'prob_esp', ancho: true }],

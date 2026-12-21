@@ -1,4 +1,4 @@
-"""Inventario de variables de los barómetros CIS (mar 2006 - oct 2026).
+"""Inventario de variables de los barómetros CIS (mar 2006 - nov 2026).
 
 Salidas (en OUT):
   estudios.csv            una fila por estudio: mes, código, n, nº variables, variable de peso, etiqueta, deff Kish

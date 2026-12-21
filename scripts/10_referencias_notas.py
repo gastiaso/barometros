@@ -2,7 +2,7 @@
 
 Cada nota de estimación (un PDF por barómetro, los mismos ficheros que lee estimacion/cotejo_estimacion_cis.py) trae
 la tabla «Voto directo en la encuesta (en % sobre censo)»: la intención directa de voto recodificada (INTENCIONGR) de
-cada candidatura, más blanco, nulo, «no votaría», «no sabe» y «no contesta». Este script la extrae de los 64 PDF y
+cada candidatura, más blanco, nulo, «no votaría», «no sabe» y «no contesta». Este script la extrae de los PDF y
 la añade a inventario/referencias_cis.csv como indicadores `pct:intencion_voto_r:<partido>`, con lo que la
 validación de R (R/validar.R) comprueba la intención directa en todos los barómetros y no solo en los que tienen
 avance de resultados transcrito a mano.
@@ -20,6 +20,10 @@ Uso (desde la raíz):  python scripts/10_referencias_notas.py <carpeta con estim
 import csv, os, re, subprocess, sys
 
 NUM = re.compile(r"(?<![\w±])(\d{1,2}(?:,\d{1,2})?)(?![\w,])")
+# cabecera de la tabla: «Voto directo» en una línea o, desde nov-2026 (3587), partida: «Voto» / «directo en» / «la encuesta»
+CABECERA = re.compile(r"Voto directo|^\s*directo en\b")
+# lo que no es ni etiqueta ni cifra de la tabla: el margen de error («±1,0») y, desde nov-2026, el intervalo («33,7 – 35,1»)
+SOBRA = re.compile(r"±\s*\d+(,\d+)?|\d+,\d+\s+[–-]\s+\d+,\d+")
 FIN = re.compile(r"^[\s\uf0b7•*\-–]*(\(N\)|Como consecuencia|Intervalo de confianza|En el caso particular|Este intervalo)")
 # filas que no son candidatura (la transcripción de estimacion_cis.csv sí incluye «En blanco», con su estimación)
 NO_CANDIDATURA = [
@@ -34,6 +38,9 @@ AGRUPADAS = [
     (re.compile(r"^m[aá]s pa[ií]s\s*/\s*comprom[ií]s", re.I), "MAS_PAIS+MES_COMPROMIS"),
     (re.compile(r"^movimiento sumar", re.I), "SUMAR+UNIDAS_PODEMOS+PODEMOS"),   # jun-jul 2023: la nota suma Sumar y Podemos
 ]
+# lo mismo, en un solo estudio: (estudio, etiqueta de la nota). En 3587 la nota cuenta en el PP la coalición con UPN en
+# Navarra (18,2 = 18,05 + 0,17), que INTENCIONGR y el avance dan aparte.
+AGRUPADAS_ESTUDIO = {("3587", "PP"): "PP+UPN_PP"}
 # el mismo partido lleva identificadores distintos según el periodo en INTENCIONGR: se suman (solo uno está presente)
 ALIAS = {"UPN": "UPN+NA_SUMA", "CC": "CC+CCA_NC", "COMPROMIS": "COMPROMIS+MES_COMPROMIS"}
 TOL_SUMA = "0.1"     # una suma de cifras redondeadas a una décima puede desviarse hasta una décima
@@ -46,14 +53,14 @@ def filas_directo(pdf):
     """[(etiqueta, voto directo)] de la tabla de la nota, en el orden del PDF."""
     t = subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, text=True, check=True).stdout
     lineas = t.splitlines()
-    ini = next(i for i, l in enumerate(lineas) if "censo)" in l and any("Voto directo" in x for x in lineas[max(0, i - 12):i]))
+    ini = next(i for i, l in enumerate(lineas) if "censo)" in l and any(CABECERA.search(x) for x in lineas[max(0, i - 12):i]))
     filas, pendiente, sueltos = [], "", []
     for l in lineas[ini + 1:]:
         if FIN.match(l) or (filas and re.match(r"^no contesta", filas[-1][0], re.I)):
             break
         if not l.strip() or re.match(r"^\s*(censo\)|\(en % sobre|voto válido\)|error\*)", l):
             continue
-        sin_margen = re.sub(r"±\s*\d+(,\d+)?", " ", l)
+        sin_margen = SOBRA.sub(" ", l.replace("Democracia 21", "Democracia XXI"))   # el 21 no es una cifra
         nums = NUM.findall(sin_margen)
         texto = re.sub(r"\*+", "", NUM.sub(" ", sin_margen)).strip()
         if nums and not texto:                     # cifras desplazadas a una línea sin etiqueta
@@ -76,6 +83,7 @@ def filas_directo(pdf):
             filas[-1] = (filas[-1][0] + " " + texto, filas[-1][1])   # resto de una etiqueta de varias líneas
         else:
             pendiente = (pendiente + " " + texto).strip()
+    filas = [(e.replace("Democracia XXI", "Democracia 21"), v) for e, v in filas]
     if len(filas) < 8:
         raise ValueError(f"solo {len(filas)} filas leídas")
     return filas
@@ -115,6 +123,8 @@ def main(carpeta):
             continue
         for etiqueta, v in leidas:
             pid = next((g for rx, g in NO_CANDIDATURA if rx.match(etiqueta)), None)
+            if pid is None:
+                pid = AGRUPADAS_ESTUDIO.get((estudio, etiqueta))
             if pid is None:
                 pid = next((g for rx, g in AGRUPADAS if rx.match(etiqueta)), None)
             if pid is None:

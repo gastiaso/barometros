@@ -46,7 +46,11 @@ construir_metadatos <- function(d, canon, insumos, lecturas) {
   correcciones <- purrr::map(lecturas, \(l) list(estudio = l$estudio, correcciones = l$correcciones)) |>
     purrr::keep(\(x) length(x$correcciones) > 0)
   et_part <- etiquetas_lista(insumos$partidos, "partido_armonizado", "etiqueta") |>
-    dplyr::mutate(etiqueta = dplyr::if_else(id == "NO_VOTA_NINGUNO", "No votaría o ninguno", etiqueta))
+    dplyr::mutate(etiqueta = dplyr::case_when(
+      id == "NO_VOTA_NINGUNO" ~ "No votaría o ninguno",
+      id == "FRENTE_AMPLIO" ~ "Frente Amplio",   # desde nov-2026, «Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña)»
+      id == "COMPROMIS_PODEMOS_EUPV" ~ "Compromís-Podemos-EUPV",   # desde nov-2026 el CIS llama a ese código «Compromís: Front Valencià»
+      TRUE ~ etiqueta))
   et_prob <- etiquetas_lista(insumos$problemas, "id_armonizado", "etiqueta_armonizada")
   et_cand <- etiquetas_lista(insumos$candidatos, "id_armonizado", "etiqueta_armonizada")
   et_nr <- tibble::tibble(id = names(NO_RESPUESTA), etiqueta = unname(NO_RESPUESTA))

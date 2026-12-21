@@ -121476,3 +121476,924 @@ partidos,recuerdo_votantes_r,2026-10,3582,RECUVOTOGR,8996,En blanco,en blanco,Fa
 partidos,recuerdo_votantes_r,2026-10,3582,RECUVOTOGR,9977,Voto nulo,voto nulo,False
 partidos,recuerdo_votantes_r,2026-10,3582,RECUVOTOGR,9998,N.R.,n r,True
 partidos,recuerdo_votantes_r,2026-10,3582,RECUVOTOGR,9999,N.C.,n c,True
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,1,El paro,el paro,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,2,Las drogas,las drogas,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,3,La inseguridad ciudadana,la inseguridad ciudadana,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,4,"El terrorismo, ETA",el terrorismo eta,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,5,Las infraestructuras,las infraestructuras,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,6,La sanidad,la sanidad,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,7,La vivienda,la vivienda,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,8,"La crisis económica, los problemas de índole económica",la crisis economica los problemas de indole economica,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,9,Los problemas relacionados con la calidad del empleo,los problemas relacionados con la calidad del empleo,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,10,"Los problemas de la agricultura, ganadería y pesca",los problemas de la agricultura ganaderia y pesca,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,11,La corrupción y el fraude,la corrupcion y el fraude,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,12,Las pensiones,las pensiones,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,13,El mal comportamiento de los/as políticos/as,el mal comportamiento de los as politicos as,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,14,Las guerras en general,las guerras en general,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,15,La Administración de Justicia,la administracion de justicia,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,16,Los problemas de índole social,los problemas de indole social,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,17,El racismo,el racismo,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,18,La inmigración,la inmigracion,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,19,La violencia de género,la violencia de genero,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,20,Los problemas relacionados con la juventud. Falta de apoyo y oportunidades para los/as jóvenes,los problemas relacionados con la juventud falta de apoyo y oportunidades para los as jovenes,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,21,La crisis de valores,la crisis de valores,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,22,La educación,la educacion,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,23,El medio ambiente,el medio ambiente,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,24,El Gobierno y partidos o políticos/as concretos/as,el gobierno y partidos o politicos as concretos as,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,25,El funcionamiento de los servicios públicos,el funcionamiento de los servicios publicos,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,26,Los nacionalismos,los nacionalismos,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,27,Los problemas relacionados con la mujer,los problemas relacionados con la mujer,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,28,El terrorismo internacional,el terrorismo internacional,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,29,Las preocupaciones y situaciones personales,las preocupaciones y situaciones personales,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,30,Los estatutos de autonomía,los estatutos de autonomia,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,31,Las negociaciones con ETA,las negociaciones con eta,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,32,La Reforma Laboral,la reforma laboral,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,33,La falta de recursos para los servicios públicos. Los recortes,la falta de recursos para los servicios publicos los recortes,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,34,Los bancos,los bancos,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,35,La subida de los impuestos,la subida de los impuestos,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,36,Los desahucios,los desahucios,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,37,El fraude fiscal,el fraude fiscal,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,38,Las hipotecas,las hipotecas,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,39,La Monarquía,la monarquia,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,40,Las excarcelaciones,las excarcelaciones,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,41,La Ley del aborto,la ley del aborto,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,42,"La subida de tarifas energéticas, crisis energética",la subida de tarifas energeticas crisis energetica,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,43,El Ébola,el ebola,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,44,Los/as refugiados/as,los as refugiados as,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,45,La independencia de Cataluña,la independencia de cataluna,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,46,"La falta de acuerdos, unidad y capacidad de colaboración. Situación e inestabilidad política",la falta de acuerdos unidad y capacidad de colaboracion situacion e inestabilidad politica,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,47,La emigración,la emigracion,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,48,Los problemas relacionados con los/as autónomos/as,los problemas relacionados con los as autonomos as,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,49,El modelo productivo español. La falta de inversión en industrias e I+D,el modelo productivo espanol la falta de inversion en industrias e i+d,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,50,Lo que hacen los partidos políticos,lo que hacen los partidos politicos,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,51,Los problemas políticos en general,los problemas politicos en general,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,52,Los extremismos,los extremismos,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,53,Los peligros para la salud: COVID-19. El coronavirus. Falta de recursos suficientes para hacer frente a la pandemia,los peligros para la salud covid 19 el coronavirus falta de recursos suficientes para hacer frente a la pandemia,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,54,"Las incertidumbres ante el futuro, la inseguridad y el miedo al futuro",las incertidumbres ante el futuro la inseguridad y el miedo al futuro,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,55,"Poca conciencia ciudadana (falta de civismo, de sentido espíritu cívico)",poca conciencia ciudadana falta de civismo de sentido espiritu civico,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,56,La falta de confianza en los/las políticos/as y las instituciones,la falta de confianza en los las politicos as y las instituciones,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,57,"La España vaciada, la despoblación",la espana vaciada la despoblacion,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,58,"Las desigualdades, incluida la de género, diferencias de clases, la pobreza",las desigualdades incluida la de genero diferencias de clases la pobreza,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,59,Tener que estar enclaustrado/a en casa,tener que estar enclaustrado a en casa,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,60,Avituallamiento de víveres en el hogar,avituallamiento de viveres en el hogar,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,61,"Limitaciones en las relaciones sociales, familiares, amigos/as",limitaciones en las relaciones sociales familiares amigos as,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,62,Consecuencias sobre el empleo derivados de la pandemia,consecuencias sobre el empleo derivados de la pandemia,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,63,"Problemas psicológicos (preocupaciones, soledad, tristeza, desamparo, etc.)",problemas psicologicos preocupaciones soledad tristeza desamparo etc,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,64,"Falta de movilidad, libertad",falta de movilidad libertad,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,65,"Aumento de la crispación social, revueltas sociales",aumento de la crispacion social revueltas sociales,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,66,"Los cambios de hábitos en mi vida cotidiana (no hacer vida normal, etc.)",los cambios de habitos en mi vida cotidiana no hacer vida normal etc,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,67,Falta claridad en las informaciones y medidas relacionadas con la COVID-19,falta claridad en las informaciones y medidas relacionadas con la covid 19,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,68,Uso de mascarillas y otras medidas de higiene,uso de mascarillas y otras medidas de higiene,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,69,"Los problemas sobre la gestión de la vacunación, lentitud, retraso",los problemas sobre la gestion de la vacunacion lentitud retraso,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,70,El funcionamiento de la democracia,el funcionamiento de la democracia,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,71,Crisis con Marruecos. Fronteras de Ceuta y Melilla,crisis con marruecos fronteras de ceuta y melilla,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,72,"Aumento de odio, violencia y agresiones homófobas",aumento de odio violencia y agresiones homofobas,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,73,Catástrofes naturales: crisis de la DANA,catastrofes naturales crisis de la dana,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,74,"Desabastecimiento, falta de materias primas y suministros",desabastecimiento falta de materias primas y suministros,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,75,Guerra de Ucrania y Rusia,guerra de ucrania y rusia,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,76,Política exterior y relaciones internacionales. Papel de España en el marco internacional,politica exterior y relaciones internacionales papel de espana en el marco internacional,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,77,"Papel de los medios de comunicación y redes: desinformación, manipulación informativa, difusión de bulos",papel de los medios de comunicacion y redes desinformacion manipulacion informativa difusion de bulos,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,78,"Preocupación sobre la salud propia, de familiares y/o allegados/as",preocupacion sobre la salud propia de familiares y o allegados as,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,79,La bajada de impuestos a los/as más ricos/as,la bajada de impuestos a los as mas ricos as,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,80,El cambio climático,el cambio climatico,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,81,La ocupación de viviendas,la ocupacion de viviendas,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,82,"Los problemas relacionados con el agua, la sequía",los problemas relacionados con el agua la sequia,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,83,"Uso, regulación y seguridad en tecnologías para los/as menores, adolescentes y jóvenes",uso regulacion y seguridad en tecnologias para los as menores adolescentes y jovenes,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,84,Los incendios,los incendios,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,90,La gestión del Gobierno autonómico,la gestion del gobierno autonomico,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,91,La relación del Gobierno central con la comunidad autónoma,la relacion del gobierno central con la comunidad autonoma,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,93,Abandono institucional de la comunidad autónoma,abandono institucional de la comunidad autonoma,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,95,Modelo de financiación de la comunidad autónoma,modelo de financiacion de la comunidad autonoma,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,301,"La ciberseguridad: uso, delitos y regulación de nuevas tecnologías",la ciberseguridad uso delitos y regulacion de nuevas tecnologias,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,451,Ley de Amnistía,ley de amnistia,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,491,Los problemas derivados del turismo. Masificación,los problemas derivados del turismo masificacion,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,996,Otras respuestas,otras respuestas,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,997,Ninguno,ninguno,False
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,998,N.S.,n s,True
+problemas,prob_esp_1,2026-11,3587,PESPANNA1,999,N.C.,n c,True
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,1,El paro,el paro,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,2,Las drogas,las drogas,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,3,La inseguridad ciudadana,la inseguridad ciudadana,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,4,"El terrorismo, ETA",el terrorismo eta,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,5,Las infraestructuras,las infraestructuras,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,6,La sanidad,la sanidad,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,7,La vivienda,la vivienda,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,8,"La crisis económica, los problemas de índole económica",la crisis economica los problemas de indole economica,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,9,Los problemas relacionados con la calidad del empleo,los problemas relacionados con la calidad del empleo,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,10,"Los problemas de la agricultura, ganadería y pesca",los problemas de la agricultura ganaderia y pesca,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,11,La corrupción y el fraude,la corrupcion y el fraude,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,12,Las pensiones,las pensiones,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,13,El mal comportamiento de los/as políticos/as,el mal comportamiento de los as politicos as,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,14,Las guerras en general,las guerras en general,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,15,La Administración de Justicia,la administracion de justicia,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,16,Los problemas de índole social,los problemas de indole social,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,17,El racismo,el racismo,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,18,La inmigración,la inmigracion,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,19,La violencia de género,la violencia de genero,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,20,Los problemas relacionados con la juventud. Falta de apoyo y oportunidades para los/as jóvenes,los problemas relacionados con la juventud falta de apoyo y oportunidades para los as jovenes,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,21,La crisis de valores,la crisis de valores,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,22,La educación,la educacion,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,23,El medio ambiente,el medio ambiente,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,24,El Gobierno y partidos o políticos/as concretos/as,el gobierno y partidos o politicos as concretos as,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,25,El funcionamiento de los servicios públicos,el funcionamiento de los servicios publicos,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,26,Los nacionalismos,los nacionalismos,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,27,Los problemas relacionados con la mujer,los problemas relacionados con la mujer,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,28,El terrorismo internacional,el terrorismo internacional,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,29,Las preocupaciones y situaciones personales,las preocupaciones y situaciones personales,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,30,Los estatutos de autonomía,los estatutos de autonomia,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,31,Las negociaciones con ETA,las negociaciones con eta,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,32,La Reforma Laboral,la reforma laboral,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,33,La falta de recursos para los servicios públicos. Los recortes,la falta de recursos para los servicios publicos los recortes,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,34,Los bancos,los bancos,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,35,La subida de los impuestos,la subida de los impuestos,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,36,Los desahucios,los desahucios,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,37,El fraude fiscal,el fraude fiscal,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,38,Las hipotecas,las hipotecas,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,39,La Monarquía,la monarquia,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,40,Las excarcelaciones,las excarcelaciones,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,41,La Ley del aborto,la ley del aborto,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,42,"La subida de tarifas energéticas, crisis energética",la subida de tarifas energeticas crisis energetica,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,43,El Ébola,el ebola,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,44,Los/as refugiados/as,los as refugiados as,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,45,La independencia de Cataluña,la independencia de cataluna,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,46,"La falta de acuerdos, unidad y capacidad de colaboración. Situación e inestabilidad política",la falta de acuerdos unidad y capacidad de colaboracion situacion e inestabilidad politica,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,47,La emigración,la emigracion,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,48,Los problemas relacionados con los/as autónomos/as,los problemas relacionados con los as autonomos as,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,49,El modelo productivo español. La falta de inversión en industrias e I+D,el modelo productivo espanol la falta de inversion en industrias e i+d,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,50,Lo que hacen los partidos políticos,lo que hacen los partidos politicos,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,51,Los problemas políticos en general,los problemas politicos en general,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,52,Los extremismos,los extremismos,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,53,Los peligros para la salud: COVID-19. El coronavirus. Falta de recursos suficientes para hacer frente a la pandemia,los peligros para la salud covid 19 el coronavirus falta de recursos suficientes para hacer frente a la pandemia,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,54,"Las incertidumbres ante el futuro, la inseguridad y el miedo al futuro",las incertidumbres ante el futuro la inseguridad y el miedo al futuro,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,55,"Poca conciencia ciudadana (falta de civismo, de sentido espíritu cívico)",poca conciencia ciudadana falta de civismo de sentido espiritu civico,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,56,La falta de confianza en los/las políticos/as y las instituciones,la falta de confianza en los las politicos as y las instituciones,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,57,"La España vaciada, la despoblación",la espana vaciada la despoblacion,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,58,"Las desigualdades, incluida la de género, diferencias de clases, la pobreza",las desigualdades incluida la de genero diferencias de clases la pobreza,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,59,Tener que estar enclaustrado/a en casa,tener que estar enclaustrado a en casa,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,60,Avituallamiento de víveres en el hogar,avituallamiento de viveres en el hogar,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,61,"Limitaciones en las relaciones sociales, familiares, amigos/as",limitaciones en las relaciones sociales familiares amigos as,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,62,Consecuencias sobre el empleo derivados de la pandemia,consecuencias sobre el empleo derivados de la pandemia,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,63,"Problemas psicológicos (preocupaciones, soledad, tristeza, desamparo, etc.)",problemas psicologicos preocupaciones soledad tristeza desamparo etc,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,64,"Falta de movilidad, libertad",falta de movilidad libertad,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,65,"Aumento de la crispación social, revueltas sociales",aumento de la crispacion social revueltas sociales,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,66,"Los cambios de hábitos en mi vida cotidiana (no hacer vida normal, etc.)",los cambios de habitos en mi vida cotidiana no hacer vida normal etc,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,67,Falta claridad en las informaciones y medidas relacionadas con la COVID-19,falta claridad en las informaciones y medidas relacionadas con la covid 19,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,68,Uso de mascarillas y otras medidas de higiene,uso de mascarillas y otras medidas de higiene,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,69,"Los problemas sobre la gestión de la vacunación, lentitud, retraso",los problemas sobre la gestion de la vacunacion lentitud retraso,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,70,El funcionamiento de la democracia,el funcionamiento de la democracia,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,71,Crisis con Marruecos. Fronteras de Ceuta y Melilla,crisis con marruecos fronteras de ceuta y melilla,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,72,"Aumento de odio, violencia y agresiones homófobas",aumento de odio violencia y agresiones homofobas,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,73,Catástrofes naturales: crisis de la DANA,catastrofes naturales crisis de la dana,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,74,"Desabastecimiento, falta de materias primas y suministros",desabastecimiento falta de materias primas y suministros,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,75,Guerra de Ucrania y Rusia,guerra de ucrania y rusia,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,76,Política exterior y relaciones internacionales. Papel de España en el marco internacional,politica exterior y relaciones internacionales papel de espana en el marco internacional,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,77,"Papel de los medios de comunicación y redes: desinformación, manipulación informativa, difusión de bulos",papel de los medios de comunicacion y redes desinformacion manipulacion informativa difusion de bulos,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,78,"Preocupación sobre la salud propia, de familiares y/o allegados/as",preocupacion sobre la salud propia de familiares y o allegados as,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,79,La bajada de impuestos a los/as más ricos/as,la bajada de impuestos a los as mas ricos as,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,80,El cambio climático,el cambio climatico,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,81,La ocupación de viviendas,la ocupacion de viviendas,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,82,"Los problemas relacionados con el agua, la sequía",los problemas relacionados con el agua la sequia,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,83,"Uso, regulación y seguridad en tecnologías para los/as menores, adolescentes y jóvenes",uso regulacion y seguridad en tecnologias para los as menores adolescentes y jovenes,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,84,Los incendios,los incendios,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,90,La gestión del Gobierno autonómico,la gestion del gobierno autonomico,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,91,La relación del Gobierno central con la comunidad autónoma,la relacion del gobierno central con la comunidad autonoma,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,93,Abandono institucional de la comunidad autónoma,abandono institucional de la comunidad autonoma,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,95,Modelo de financiación de la comunidad autónoma,modelo de financiacion de la comunidad autonoma,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,301,"La ciberseguridad: uso, delitos y regulación de nuevas tecnologías",la ciberseguridad uso delitos y regulacion de nuevas tecnologias,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,451,Ley de Amnistía,ley de amnistia,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,491,Los problemas derivados del turismo. Masificación,los problemas derivados del turismo masificacion,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,996,Otras respuestas,otras respuestas,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,997,Ninguno,ninguno,False
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,998,N.S.,n s,True
+problemas,prob_esp_2,2026-11,3587,PESPANNA2,999,N.C.,n c,True
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,1,El paro,el paro,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,2,Las drogas,las drogas,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,3,La inseguridad ciudadana,la inseguridad ciudadana,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,4,"El terrorismo, ETA",el terrorismo eta,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,5,Las infraestructuras,las infraestructuras,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,6,La sanidad,la sanidad,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,7,La vivienda,la vivienda,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,8,"La crisis económica, los problemas de índole económica",la crisis economica los problemas de indole economica,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,9,Los problemas relacionados con la calidad del empleo,los problemas relacionados con la calidad del empleo,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,10,"Los problemas de la agricultura, ganadería y pesca",los problemas de la agricultura ganaderia y pesca,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,11,La corrupción y el fraude,la corrupcion y el fraude,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,12,Las pensiones,las pensiones,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,13,El mal comportamiento de los/as políticos/as,el mal comportamiento de los as politicos as,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,14,Las guerras en general,las guerras en general,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,15,La Administración de Justicia,la administracion de justicia,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,16,Los problemas de índole social,los problemas de indole social,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,17,El racismo,el racismo,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,18,La inmigración,la inmigracion,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,19,La violencia de género,la violencia de genero,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,20,Los problemas relacionados con la juventud. Falta de apoyo y oportunidades para los/as jóvenes,los problemas relacionados con la juventud falta de apoyo y oportunidades para los as jovenes,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,21,La crisis de valores,la crisis de valores,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,22,La educación,la educacion,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,23,El medio ambiente,el medio ambiente,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,24,El Gobierno y partidos o políticos/as concretos/as,el gobierno y partidos o politicos as concretos as,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,25,El funcionamiento de los servicios públicos,el funcionamiento de los servicios publicos,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,26,Los nacionalismos,los nacionalismos,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,27,Los problemas relacionados con la mujer,los problemas relacionados con la mujer,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,28,El terrorismo internacional,el terrorismo internacional,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,29,Las preocupaciones y situaciones personales,las preocupaciones y situaciones personales,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,30,Los estatutos de autonomía,los estatutos de autonomia,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,31,Las negociaciones con ETA,las negociaciones con eta,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,32,La Reforma Laboral,la reforma laboral,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,33,La falta de recursos para los servicios públicos. Los recortes,la falta de recursos para los servicios publicos los recortes,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,34,Los bancos,los bancos,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,35,La subida de los impuestos,la subida de los impuestos,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,36,Los desahucios,los desahucios,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,37,El fraude fiscal,el fraude fiscal,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,38,Las hipotecas,las hipotecas,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,39,La Monarquía,la monarquia,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,40,Las excarcelaciones,las excarcelaciones,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,41,La Ley del aborto,la ley del aborto,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,42,"La subida de tarifas energéticas, crisis energética",la subida de tarifas energeticas crisis energetica,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,43,El Ébola,el ebola,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,44,Los/as refugiados/as,los as refugiados as,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,45,La independencia de Cataluña,la independencia de cataluna,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,46,"La falta de acuerdos, unidad y capacidad de colaboración. Situación e inestabilidad política",la falta de acuerdos unidad y capacidad de colaboracion situacion e inestabilidad politica,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,47,La emigración,la emigracion,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,48,Los problemas relacionados con los/as autónomos/as,los problemas relacionados con los as autonomos as,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,49,El modelo productivo español. La falta de inversión en industrias e I+D,el modelo productivo espanol la falta de inversion en industrias e i+d,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,50,Lo que hacen los partidos políticos,lo que hacen los partidos politicos,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,51,Los problemas políticos en general,los problemas politicos en general,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,52,Los extremismos,los extremismos,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,53,Los peligros para la salud: COVID-19. El coronavirus. Falta de recursos suficientes para hacer frente a la pandemia,los peligros para la salud covid 19 el coronavirus falta de recursos suficientes para hacer frente a la pandemia,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,54,"Las incertidumbres ante el futuro, la inseguridad y el miedo al futuro",las incertidumbres ante el futuro la inseguridad y el miedo al futuro,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,55,"Poca conciencia ciudadana (falta de civismo, de sentido espíritu cívico)",poca conciencia ciudadana falta de civismo de sentido espiritu civico,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,56,La falta de confianza en los/las políticos/as y las instituciones,la falta de confianza en los las politicos as y las instituciones,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,57,"La España vaciada, la despoblación",la espana vaciada la despoblacion,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,58,"Las desigualdades, incluida la de género, diferencias de clases, la pobreza",las desigualdades incluida la de genero diferencias de clases la pobreza,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,59,Tener que estar enclaustrado/a en casa,tener que estar enclaustrado a en casa,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,60,Avituallamiento de víveres en el hogar,avituallamiento de viveres en el hogar,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,61,"Limitaciones en las relaciones sociales, familiares, amigos/as",limitaciones en las relaciones sociales familiares amigos as,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,62,Consecuencias sobre el empleo derivados de la pandemia,consecuencias sobre el empleo derivados de la pandemia,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,63,"Problemas psicológicos (preocupaciones, soledad, tristeza, desamparo, etc.)",problemas psicologicos preocupaciones soledad tristeza desamparo etc,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,64,"Falta de movilidad, libertad",falta de movilidad libertad,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,65,"Aumento de la crispación social, revueltas sociales",aumento de la crispacion social revueltas sociales,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,66,"Los cambios de hábitos en mi vida cotidiana (no hacer vida normal, etc.)",los cambios de habitos en mi vida cotidiana no hacer vida normal etc,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,67,Falta claridad en las informaciones y medidas relacionadas con la COVID-19,falta claridad en las informaciones y medidas relacionadas con la covid 19,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,68,Uso de mascarillas y otras medidas de higiene,uso de mascarillas y otras medidas de higiene,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,69,"Los problemas sobre la gestión de la vacunación, lentitud, retraso",los problemas sobre la gestion de la vacunacion lentitud retraso,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,70,El funcionamiento de la democracia,el funcionamiento de la democracia,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,71,Crisis con Marruecos. Fronteras de Ceuta y Melilla,crisis con marruecos fronteras de ceuta y melilla,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,72,"Aumento de odio, violencia y agresiones homófobas",aumento de odio violencia y agresiones homofobas,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,73,Catástrofes naturales: crisis de la DANA,catastrofes naturales crisis de la dana,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,74,"Desabastecimiento, falta de materias primas y suministros",desabastecimiento falta de materias primas y suministros,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,75,Guerra de Ucrania y Rusia,guerra de ucrania y rusia,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,76,Política exterior y relaciones internacionales. Papel de España en el marco internacional,politica exterior y relaciones internacionales papel de espana en el marco internacional,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,77,"Papel de los medios de comunicación y redes: desinformación, manipulación informativa, difusión de bulos",papel de los medios de comunicacion y redes desinformacion manipulacion informativa difusion de bulos,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,78,"Preocupación sobre la salud propia, de familiares y/o allegados/as",preocupacion sobre la salud propia de familiares y o allegados as,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,79,La bajada de impuestos a los/as más ricos/as,la bajada de impuestos a los as mas ricos as,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,80,El cambio climático,el cambio climatico,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,81,La ocupación de viviendas,la ocupacion de viviendas,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,82,"Los problemas relacionados con el agua, la sequía",los problemas relacionados con el agua la sequia,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,83,"Uso, regulación y seguridad en tecnologías para los/as menores, adolescentes y jóvenes",uso regulacion y seguridad en tecnologias para los as menores adolescentes y jovenes,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,84,Los incendios,los incendios,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,90,La gestión del Gobierno autonómico,la gestion del gobierno autonomico,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,91,La relación del Gobierno central con la comunidad autónoma,la relacion del gobierno central con la comunidad autonoma,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,93,Abandono institucional de la comunidad autónoma,abandono institucional de la comunidad autonoma,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,95,Modelo de financiación de la comunidad autónoma,modelo de financiacion de la comunidad autonoma,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,301,"La ciberseguridad: uso, delitos y regulación de nuevas tecnologías",la ciberseguridad uso delitos y regulacion de nuevas tecnologias,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,451,Ley de Amnistía,ley de amnistia,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,491,Los problemas derivados del turismo. Masificación,los problemas derivados del turismo masificacion,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,996,Otras respuestas,otras respuestas,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,997,Ninguno,ninguno,False
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,998,N.S.,n s,True
+problemas,prob_esp_3,2026-11,3587,PESPANNA3,999,N.C.,n c,True
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,1,El paro,el paro,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,2,Las drogas,las drogas,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,3,La inseguridad ciudadana,la inseguridad ciudadana,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,4,"El terrorismo, ETA",el terrorismo eta,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,5,Las infraestructuras,las infraestructuras,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,6,La sanidad,la sanidad,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,7,La vivienda,la vivienda,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,8,"La crisis económica, los problemas de índole económica",la crisis economica los problemas de indole economica,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,9,Los problemas relacionados con la calidad del empleo,los problemas relacionados con la calidad del empleo,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,10,"Los problemas de la agricultura, ganadería y pesca",los problemas de la agricultura ganaderia y pesca,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,11,La corrupción y el fraude,la corrupcion y el fraude,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,12,Las pensiones,las pensiones,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,13,El mal comportamiento de los/as políticos/as,el mal comportamiento de los as politicos as,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,14,Las guerras en general,las guerras en general,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,15,La Administración de Justicia,la administracion de justicia,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,16,Los problemas de índole social,los problemas de indole social,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,17,El racismo,el racismo,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,18,La inmigración,la inmigracion,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,19,La violencia de género,la violencia de genero,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,20,Los problemas relacionados con la juventud. Falta de apoyo y oportunidades para los/as jóvenes,los problemas relacionados con la juventud falta de apoyo y oportunidades para los as jovenes,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,21,La crisis de valores,la crisis de valores,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,22,La educación,la educacion,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,23,El medio ambiente,el medio ambiente,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,24,El Gobierno y partidos o políticos/as concretos/as,el gobierno y partidos o politicos as concretos as,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,25,El funcionamiento de los servicios públicos,el funcionamiento de los servicios publicos,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,26,Los nacionalismos,los nacionalismos,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,27,Los problemas relacionados con la mujer,los problemas relacionados con la mujer,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,28,El terrorismo internacional,el terrorismo internacional,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,29,Las preocupaciones y situaciones personales,las preocupaciones y situaciones personales,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,30,Los estatutos de autonomía,los estatutos de autonomia,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,31,Las negociaciones con ETA,las negociaciones con eta,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,32,La Reforma Laboral,la reforma laboral,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,33,La falta de recursos para los servicios públicos. Los recortes,la falta de recursos para los servicios publicos los recortes,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,34,Los bancos,los bancos,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,35,La subida de los impuestos,la subida de los impuestos,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,36,Los desahucios,los desahucios,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,37,El fraude fiscal,el fraude fiscal,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,38,Las hipotecas,las hipotecas,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,39,La Monarquía,la monarquia,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,40,Las excarcelaciones,las excarcelaciones,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,41,La Ley del aborto,la ley del aborto,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,42,"La subida de tarifas energéticas, crisis energética",la subida de tarifas energeticas crisis energetica,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,43,El Ébola,el ebola,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,44,Los/as refugiados/as,los as refugiados as,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,45,La independencia de Cataluña,la independencia de cataluna,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,46,"La falta de acuerdos, unidad y capacidad de colaboración. Situación e inestabilidad política",la falta de acuerdos unidad y capacidad de colaboracion situacion e inestabilidad politica,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,47,La emigración,la emigracion,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,48,Los problemas relacionados con los/as autónomos/as,los problemas relacionados con los as autonomos as,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,49,El modelo productivo español. La falta de inversión en industrias e I+D,el modelo productivo espanol la falta de inversion en industrias e i+d,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,50,Lo que hacen los partidos políticos,lo que hacen los partidos politicos,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,51,Los problemas políticos en general,los problemas politicos en general,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,52,Los extremismos,los extremismos,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,53,Los peligros para la salud: COVID-19. El coronavirus. Falta de recursos suficientes para hacer frente a la pandemia,los peligros para la salud covid 19 el coronavirus falta de recursos suficientes para hacer frente a la pandemia,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,54,"Las incertidumbres ante el futuro, la inseguridad y el miedo al futuro",las incertidumbres ante el futuro la inseguridad y el miedo al futuro,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,55,"Poca conciencia ciudadana (falta de civismo, de sentido espíritu cívico)",poca conciencia ciudadana falta de civismo de sentido espiritu civico,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,56,La falta de confianza en los/las políticos/as y las instituciones,la falta de confianza en los las politicos as y las instituciones,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,57,"La España vaciada, la despoblación",la espana vaciada la despoblacion,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,58,"Las desigualdades, incluida la de género, diferencias de clases, la pobreza",las desigualdades incluida la de genero diferencias de clases la pobreza,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,59,Tener que estar enclaustrado/a en casa,tener que estar enclaustrado a en casa,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,60,Avituallamiento de víveres en el hogar,avituallamiento de viveres en el hogar,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,61,"Limitaciones en las relaciones sociales, familiares, amigos/as",limitaciones en las relaciones sociales familiares amigos as,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,62,Consecuencias sobre el empleo derivados de la pandemia,consecuencias sobre el empleo derivados de la pandemia,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,63,"Problemas psicológicos (preocupaciones, soledad, tristeza, desamparo, etc.)",problemas psicologicos preocupaciones soledad tristeza desamparo etc,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,64,"Falta de movilidad, libertad",falta de movilidad libertad,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,65,"Aumento de la crispación social, revueltas sociales",aumento de la crispacion social revueltas sociales,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,66,"Los cambios de hábitos en mi vida cotidiana (no hacer vida normal, etc.)",los cambios de habitos en mi vida cotidiana no hacer vida normal etc,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,67,Falta claridad en las informaciones y medidas relacionadas con la COVID-19,falta claridad en las informaciones y medidas relacionadas con la covid 19,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,68,Uso de mascarillas y otras medidas de higiene,uso de mascarillas y otras medidas de higiene,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,69,"Los problemas sobre la gestión de la vacunación, lentitud, retraso",los problemas sobre la gestion de la vacunacion lentitud retraso,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,70,El funcionamiento de la democracia,el funcionamiento de la democracia,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,71,Crisis con Marruecos. Fronteras de Ceuta y Melilla,crisis con marruecos fronteras de ceuta y melilla,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,72,"Aumento de odio, violencia y agresiones homófobas",aumento de odio violencia y agresiones homofobas,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,73,Catástrofes naturales: crisis de la DANA,catastrofes naturales crisis de la dana,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,74,"Desabastecimiento, falta de materias primas y suministros",desabastecimiento falta de materias primas y suministros,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,75,Guerra de Ucrania y Rusia,guerra de ucrania y rusia,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,76,Política exterior y relaciones internacionales. Papel de España en el marco internacional,politica exterior y relaciones internacionales papel de espana en el marco internacional,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,77,"Papel de los medios de comunicación y redes: desinformación, manipulación informativa, difusión de bulos",papel de los medios de comunicacion y redes desinformacion manipulacion informativa difusion de bulos,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,78,"Preocupación sobre la salud propia, de familiares y/o allegados/as",preocupacion sobre la salud propia de familiares y o allegados as,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,79,La bajada de impuestos a los/as más ricos/as,la bajada de impuestos a los as mas ricos as,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,80,El cambio climático,el cambio climatico,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,81,La ocupación de viviendas,la ocupacion de viviendas,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,82,"Los problemas relacionados con el agua, la sequía",los problemas relacionados con el agua la sequia,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,83,"Uso, regulación y seguridad en tecnologías para los/as menores, adolescentes y jóvenes",uso regulacion y seguridad en tecnologias para los as menores adolescentes y jovenes,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,84,Los incendios,los incendios,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,90,La gestión del Gobierno autonómico,la gestion del gobierno autonomico,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,91,La relación del Gobierno central con la comunidad autónoma,la relacion del gobierno central con la comunidad autonoma,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,93,Abandono institucional de la comunidad autónoma,abandono institucional de la comunidad autonoma,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,95,Modelo de financiación de la comunidad autónoma,modelo de financiacion de la comunidad autonoma,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,301,"La ciberseguridad: uso, delitos y regulación de nuevas tecnologías",la ciberseguridad uso delitos y regulacion de nuevas tecnologias,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,451,Ley de Amnistía,ley de amnistia,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,491,Los problemas derivados del turismo. Masificación,los problemas derivados del turismo masificacion,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,996,Otras respuestas,otras respuestas,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,997,Ninguno,ninguno,False
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,998,N.S.,n s,True
+problemas,prob_per_1,2026-11,3587,PPERSONAL1,999,N.C.,n c,True
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,1,El paro,el paro,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,2,Las drogas,las drogas,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,3,La inseguridad ciudadana,la inseguridad ciudadana,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,4,"El terrorismo, ETA",el terrorismo eta,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,5,Las infraestructuras,las infraestructuras,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,6,La sanidad,la sanidad,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,7,La vivienda,la vivienda,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,8,"La crisis económica, los problemas de índole económica",la crisis economica los problemas de indole economica,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,9,Los problemas relacionados con la calidad del empleo,los problemas relacionados con la calidad del empleo,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,10,"Los problemas de la agricultura, ganadería y pesca",los problemas de la agricultura ganaderia y pesca,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,11,La corrupción y el fraude,la corrupcion y el fraude,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,12,Las pensiones,las pensiones,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,13,El mal comportamiento de los/as políticos/as,el mal comportamiento de los as politicos as,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,14,Las guerras en general,las guerras en general,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,15,La Administración de Justicia,la administracion de justicia,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,16,Los problemas de índole social,los problemas de indole social,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,17,El racismo,el racismo,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,18,La inmigración,la inmigracion,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,19,La violencia de género,la violencia de genero,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,20,Los problemas relacionados con la juventud. Falta de apoyo y oportunidades para los/as jóvenes,los problemas relacionados con la juventud falta de apoyo y oportunidades para los as jovenes,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,21,La crisis de valores,la crisis de valores,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,22,La educación,la educacion,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,23,El medio ambiente,el medio ambiente,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,24,El Gobierno y partidos o políticos/as concretos/as,el gobierno y partidos o politicos as concretos as,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,25,El funcionamiento de los servicios públicos,el funcionamiento de los servicios publicos,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,26,Los nacionalismos,los nacionalismos,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,27,Los problemas relacionados con la mujer,los problemas relacionados con la mujer,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,28,El terrorismo internacional,el terrorismo internacional,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,29,Las preocupaciones y situaciones personales,las preocupaciones y situaciones personales,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,30,Los estatutos de autonomía,los estatutos de autonomia,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,31,Las negociaciones con ETA,las negociaciones con eta,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,32,La Reforma Laboral,la reforma laboral,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,33,La falta de recursos para los servicios públicos. Los recortes,la falta de recursos para los servicios publicos los recortes,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,34,Los bancos,los bancos,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,35,La subida de los impuestos,la subida de los impuestos,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,36,Los desahucios,los desahucios,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,37,El fraude fiscal,el fraude fiscal,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,38,Las hipotecas,las hipotecas,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,39,La Monarquía,la monarquia,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,40,Las excarcelaciones,las excarcelaciones,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,41,La Ley del aborto,la ley del aborto,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,42,"La subida de tarifas energéticas, crisis energética",la subida de tarifas energeticas crisis energetica,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,43,El Ébola,el ebola,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,44,Los/as refugiados/as,los as refugiados as,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,45,La independencia de Cataluña,la independencia de cataluna,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,46,"La falta de acuerdos, unidad y capacidad de colaboración. Situación e inestabilidad política",la falta de acuerdos unidad y capacidad de colaboracion situacion e inestabilidad politica,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,47,La emigración,la emigracion,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,48,Los problemas relacionados con los/as autónomos/as,los problemas relacionados con los as autonomos as,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,49,El modelo productivo español. La falta de inversión en industrias e I+D,el modelo productivo espanol la falta de inversion en industrias e i+d,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,50,Lo que hacen los partidos políticos,lo que hacen los partidos politicos,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,51,Los problemas políticos en general,los problemas politicos en general,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,52,Los extremismos,los extremismos,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,53,Los peligros para la salud: COVID-19. El coronavirus. Falta de recursos suficientes para hacer frente a la pandemia,los peligros para la salud covid 19 el coronavirus falta de recursos suficientes para hacer frente a la pandemia,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,54,"Las incertidumbres ante el futuro, la inseguridad y el miedo al futuro",las incertidumbres ante el futuro la inseguridad y el miedo al futuro,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,55,"Poca conciencia ciudadana (falta de civismo, de sentido espíritu cívico)",poca conciencia ciudadana falta de civismo de sentido espiritu civico,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,56,La falta de confianza en los/las políticos/as y las instituciones,la falta de confianza en los las politicos as y las instituciones,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,57,"La España vaciada, la despoblación",la espana vaciada la despoblacion,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,58,"Las desigualdades, incluida la de género, diferencias de clases, la pobreza",las desigualdades incluida la de genero diferencias de clases la pobreza,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,59,Tener que estar enclaustrado/a en casa,tener que estar enclaustrado a en casa,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,60,Avituallamiento de víveres en el hogar,avituallamiento de viveres en el hogar,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,61,"Limitaciones en las relaciones sociales, familiares, amigos/as",limitaciones en las relaciones sociales familiares amigos as,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,62,Consecuencias sobre el empleo derivados de la pandemia,consecuencias sobre el empleo derivados de la pandemia,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,63,"Problemas psicológicos (preocupaciones, soledad, tristeza, desamparo, etc.)",problemas psicologicos preocupaciones soledad tristeza desamparo etc,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,64,"Falta de movilidad, libertad",falta de movilidad libertad,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,65,"Aumento de la crispación social, revueltas sociales",aumento de la crispacion social revueltas sociales,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,66,"Los cambios de hábitos en mi vida cotidiana (no hacer vida normal, etc.)",los cambios de habitos en mi vida cotidiana no hacer vida normal etc,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,67,Falta claridad en las informaciones y medidas relacionadas con la COVID-19,falta claridad en las informaciones y medidas relacionadas con la covid 19,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,68,Uso de mascarillas y otras medidas de higiene,uso de mascarillas y otras medidas de higiene,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,69,"Los problemas sobre la gestión de la vacunación, lentitud, retraso",los problemas sobre la gestion de la vacunacion lentitud retraso,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,70,El funcionamiento de la democracia,el funcionamiento de la democracia,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,71,Crisis con Marruecos. Fronteras de Ceuta y Melilla,crisis con marruecos fronteras de ceuta y melilla,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,72,"Aumento de odio, violencia y agresiones homófobas",aumento de odio violencia y agresiones homofobas,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,73,Catástrofes naturales: crisis de la DANA,catastrofes naturales crisis de la dana,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,74,"Desabastecimiento, falta de materias primas y suministros",desabastecimiento falta de materias primas y suministros,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,75,Guerra de Ucrania y Rusia,guerra de ucrania y rusia,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,76,Política exterior y relaciones internacionales. Papel de España en el marco internacional,politica exterior y relaciones internacionales papel de espana en el marco internacional,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,77,"Papel de los medios de comunicación y redes: desinformación, manipulación informativa, difusión de bulos",papel de los medios de comunicacion y redes desinformacion manipulacion informativa difusion de bulos,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,78,"Preocupación sobre la salud propia, de familiares y/o allegados/as",preocupacion sobre la salud propia de familiares y o allegados as,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,79,La bajada de impuestos a los/as más ricos/as,la bajada de impuestos a los as mas ricos as,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,80,El cambio climático,el cambio climatico,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,81,La ocupación de viviendas,la ocupacion de viviendas,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,82,"Los problemas relacionados con el agua, la sequía",los problemas relacionados con el agua la sequia,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,83,"Uso, regulación y seguridad en tecnologías para los/as menores, adolescentes y jóvenes",uso regulacion y seguridad en tecnologias para los as menores adolescentes y jovenes,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,84,Los incendios,los incendios,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,90,La gestión del Gobierno autonómico,la gestion del gobierno autonomico,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,91,La relación del Gobierno central con la comunidad autónoma,la relacion del gobierno central con la comunidad autonoma,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,93,Abandono institucional de la comunidad autónoma,abandono institucional de la comunidad autonoma,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,95,Modelo de financiación de la comunidad autónoma,modelo de financiacion de la comunidad autonoma,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,301,"La ciberseguridad: uso, delitos y regulación de nuevas tecnologías",la ciberseguridad uso delitos y regulacion de nuevas tecnologias,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,451,Ley de Amnistía,ley de amnistia,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,491,Los problemas derivados del turismo. Masificación,los problemas derivados del turismo masificacion,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,996,Otras respuestas,otras respuestas,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,997,Ninguno,ninguno,False
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,998,N.S.,n s,True
+problemas,prob_per_2,2026-11,3587,PPERSONAL2,999,N.C.,n c,True
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,1,El paro,el paro,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,2,Las drogas,las drogas,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,3,La inseguridad ciudadana,la inseguridad ciudadana,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,4,"El terrorismo, ETA",el terrorismo eta,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,5,Las infraestructuras,las infraestructuras,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,6,La sanidad,la sanidad,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,7,La vivienda,la vivienda,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,8,"La crisis económica, los problemas de índole económica",la crisis economica los problemas de indole economica,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,9,Los problemas relacionados con la calidad del empleo,los problemas relacionados con la calidad del empleo,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,10,"Los problemas de la agricultura, ganadería y pesca",los problemas de la agricultura ganaderia y pesca,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,11,La corrupción y el fraude,la corrupcion y el fraude,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,12,Las pensiones,las pensiones,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,13,El mal comportamiento de los/as políticos/as,el mal comportamiento de los as politicos as,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,14,Las guerras en general,las guerras en general,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,15,La Administración de Justicia,la administracion de justicia,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,16,Los problemas de índole social,los problemas de indole social,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,17,El racismo,el racismo,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,18,La inmigración,la inmigracion,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,19,La violencia de género,la violencia de genero,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,20,Los problemas relacionados con la juventud. Falta de apoyo y oportunidades para los/as jóvenes,los problemas relacionados con la juventud falta de apoyo y oportunidades para los as jovenes,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,21,La crisis de valores,la crisis de valores,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,22,La educación,la educacion,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,23,El medio ambiente,el medio ambiente,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,24,El Gobierno y partidos o políticos/as concretos/as,el gobierno y partidos o politicos as concretos as,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,25,El funcionamiento de los servicios públicos,el funcionamiento de los servicios publicos,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,26,Los nacionalismos,los nacionalismos,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,27,Los problemas relacionados con la mujer,los problemas relacionados con la mujer,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,28,El terrorismo internacional,el terrorismo internacional,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,29,Las preocupaciones y situaciones personales,las preocupaciones y situaciones personales,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,30,Los estatutos de autonomía,los estatutos de autonomia,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,31,Las negociaciones con ETA,las negociaciones con eta,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,32,La Reforma Laboral,la reforma laboral,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,33,La falta de recursos para los servicios públicos. Los recortes,la falta de recursos para los servicios publicos los recortes,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,34,Los bancos,los bancos,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,35,La subida de los impuestos,la subida de los impuestos,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,36,Los desahucios,los desahucios,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,37,El fraude fiscal,el fraude fiscal,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,38,Las hipotecas,las hipotecas,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,39,La Monarquía,la monarquia,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,40,Las excarcelaciones,las excarcelaciones,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,41,La Ley del aborto,la ley del aborto,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,42,"La subida de tarifas energéticas, crisis energética",la subida de tarifas energeticas crisis energetica,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,43,El Ébola,el ebola,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,44,Los/as refugiados/as,los as refugiados as,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,45,La independencia de Cataluña,la independencia de cataluna,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,46,"La falta de acuerdos, unidad y capacidad de colaboración. Situación e inestabilidad política",la falta de acuerdos unidad y capacidad de colaboracion situacion e inestabilidad politica,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,47,La emigración,la emigracion,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,48,Los problemas relacionados con los/as autónomos/as,los problemas relacionados con los as autonomos as,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,49,El modelo productivo español. La falta de inversión en industrias e I+D,el modelo productivo espanol la falta de inversion en industrias e i+d,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,50,Lo que hacen los partidos políticos,lo que hacen los partidos politicos,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,51,Los problemas políticos en general,los problemas politicos en general,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,52,Los extremismos,los extremismos,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,53,Los peligros para la salud: COVID-19. El coronavirus. Falta de recursos suficientes para hacer frente a la pandemia,los peligros para la salud covid 19 el coronavirus falta de recursos suficientes para hacer frente a la pandemia,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,54,"Las incertidumbres ante el futuro, la inseguridad y el miedo al futuro",las incertidumbres ante el futuro la inseguridad y el miedo al futuro,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,55,"Poca conciencia ciudadana (falta de civismo, de sentido espíritu cívico)",poca conciencia ciudadana falta de civismo de sentido espiritu civico,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,56,La falta de confianza en los/las políticos/as y las instituciones,la falta de confianza en los las politicos as y las instituciones,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,57,"La España vaciada, la despoblación",la espana vaciada la despoblacion,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,58,"Las desigualdades, incluida la de género, diferencias de clases, la pobreza",las desigualdades incluida la de genero diferencias de clases la pobreza,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,59,Tener que estar enclaustrado/a en casa,tener que estar enclaustrado a en casa,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,60,Avituallamiento de víveres en el hogar,avituallamiento de viveres en el hogar,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,61,"Limitaciones en las relaciones sociales, familiares, amigos/as",limitaciones en las relaciones sociales familiares amigos as,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,62,Consecuencias sobre el empleo derivados de la pandemia,consecuencias sobre el empleo derivados de la pandemia,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,63,"Problemas psicológicos (preocupaciones, soledad, tristeza, desamparo, etc.)",problemas psicologicos preocupaciones soledad tristeza desamparo etc,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,64,"Falta de movilidad, libertad",falta de movilidad libertad,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,65,"Aumento de la crispación social, revueltas sociales",aumento de la crispacion social revueltas sociales,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,66,"Los cambios de hábitos en mi vida cotidiana (no hacer vida normal, etc.)",los cambios de habitos en mi vida cotidiana no hacer vida normal etc,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,67,Falta claridad en las informaciones y medidas relacionadas con la COVID-19,falta claridad en las informaciones y medidas relacionadas con la covid 19,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,68,Uso de mascarillas y otras medidas de higiene,uso de mascarillas y otras medidas de higiene,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,69,"Los problemas sobre la gestión de la vacunación, lentitud, retraso",los problemas sobre la gestion de la vacunacion lentitud retraso,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,70,El funcionamiento de la democracia,el funcionamiento de la democracia,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,71,Crisis con Marruecos. Fronteras de Ceuta y Melilla,crisis con marruecos fronteras de ceuta y melilla,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,72,"Aumento de odio, violencia y agresiones homófobas",aumento de odio violencia y agresiones homofobas,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,73,Catástrofes naturales: crisis de la DANA,catastrofes naturales crisis de la dana,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,74,"Desabastecimiento, falta de materias primas y suministros",desabastecimiento falta de materias primas y suministros,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,75,Guerra de Ucrania y Rusia,guerra de ucrania y rusia,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,76,Política exterior y relaciones internacionales. Papel de España en el marco internacional,politica exterior y relaciones internacionales papel de espana en el marco internacional,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,77,"Papel de los medios de comunicación y redes: desinformación, manipulación informativa, difusión de bulos",papel de los medios de comunicacion y redes desinformacion manipulacion informativa difusion de bulos,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,78,"Preocupación sobre la salud propia, de familiares y/o allegados/as",preocupacion sobre la salud propia de familiares y o allegados as,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,79,La bajada de impuestos a los/as más ricos/as,la bajada de impuestos a los as mas ricos as,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,80,El cambio climático,el cambio climatico,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,81,La ocupación de viviendas,la ocupacion de viviendas,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,82,"Los problemas relacionados con el agua, la sequía",los problemas relacionados con el agua la sequia,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,83,"Uso, regulación y seguridad en tecnologías para los/as menores, adolescentes y jóvenes",uso regulacion y seguridad en tecnologias para los as menores adolescentes y jovenes,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,84,Los incendios,los incendios,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,90,La gestión del Gobierno autonómico,la gestion del gobierno autonomico,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,91,La relación del Gobierno central con la comunidad autónoma,la relacion del gobierno central con la comunidad autonoma,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,93,Abandono institucional de la comunidad autónoma,abandono institucional de la comunidad autonoma,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,95,Modelo de financiación de la comunidad autónoma,modelo de financiacion de la comunidad autonoma,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,301,"La ciberseguridad: uso, delitos y regulación de nuevas tecnologías",la ciberseguridad uso delitos y regulacion de nuevas tecnologias,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,451,Ley de Amnistía,ley de amnistia,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,491,Los problemas derivados del turismo. Masificación,los problemas derivados del turismo masificacion,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,996,Otras respuestas,otras respuestas,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,997,Ninguno,ninguno,False
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,998,N.S.,n s,True
+problemas,prob_per_3,2026-11,3587,PPERSONAL3,999,N.C.,n c,True
+partidos,intencion_voto,2026-11,3587,INTENCIONG,1,PSOE,psoe,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,2,PP,pp,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,3,VOX,vox,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,4,Unidas Podemos,unidas podemos,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,6,PACMA,pacma,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,8,Podemos,podemos,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,9,IU,iu,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,12,Falange Española de las JONS,falange espanola de las jons,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,13,Escaños en Blanco,escanos en blanco,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,15,Partido Libertario,partido libertario,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,21,Sumar,sumar,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,25,Por un Mundo más Justo (M+J),por un mundo mas justo m+j,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,27,Frente Obrero,frente obrero,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,28,Se Acabó la Fiesta,se acabo la fiesta,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,29,Coalición de izquierdas,coalicion de izquierdas,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),frente amplio cha fa en aragon y comuns fa en cataluna,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,31,Democracia 21,democracia 21,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,32,Iustitia Europa,iustitia europa,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,33,PCTE,pcte,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,101,Adelante Andalucía,adelante andalucia,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,202,Teruel Existe,teruel existe,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,203,CHA,cha,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,401,MÉS (PSM-Entesa),mes psm entesa,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,404,Aramés-Front Ampli,arames front ampli,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,502,Nueva Canarias,nueva canarias,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,503,CCa,cca,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,506,Drago Canarias Verdes,drago canarias verdes,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,507,Coalición Canaria-Municipalistas Primero Canarias,coalicion canaria municipalistas primero canarias,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,508,"UPC (NC-BC-Podemos, IU, Sumar)",upc nc bc podemos iu sumar,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,809,PREPAL,prepal,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,812,Partido Castellano-Tierra Comunera-Recortes Cero,partido castellano tierra comunera recortes cero,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,901,ERC,erc,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,902,Junts,junts,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,915,Aliança Catalana,alianca catalana,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,916,Alhora,alhora,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,1004,Compromís: Front Valencià,compromis front valencia,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,1201,BNG,bng,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,1501,UPN-PP,upn pp,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,1502,Geroa Bai,geroa bai,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,1601,EAJ-PNV,eaj pnv,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,1602,EH Bildu,eh bildu,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,8993,Algún partido/opción de izquierdas. La izquierda,algun partido opcion de izquierdas la izquierda,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,8994,Algún partido/opción de derechas. La derecha,algun partido opcion de derechas la derecha,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,8995,Otro partido,otro partido,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,8996,En blanco,en blanco,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,9977,Voto nulo,voto nulo,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,9997,No votaría,no votaria,False
+partidos,intencion_voto,2026-11,3587,INTENCIONG,9998,No sabe todavía,no sabe todavia,True
+partidos,intencion_voto,2026-11,3587,INTENCIONG,9999,N.C.,n c,True
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,1,PSOE,psoe,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,2,PP,pp,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,3,VOX,vox,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,6,PACMA,pacma,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,8,Podemos,podemos,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,12,Falange Española de las JONS,falange espanola de las jons,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,15,Partido Libertario,partido libertario,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,25,Por un Mundo más Justo (M+J),por un mundo mas justo m+j,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,27,Frente Obrero,frente obrero,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,28,Se Acabó la Fiesta,se acabo la fiesta,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),frente amplio cha fa en aragon y comuns fa en cataluna,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,31,Democracia 21,democracia 21,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,32,Iustitia Europa,iustitia europa,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,33,PCTE,pcte,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,101,Adelante Andalucía,adelante andalucia,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,202,Teruel Existe,teruel existe,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,404,Aramés-Front Ampli,arames front ampli,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,506,Drago Canarias Verdes,drago canarias verdes,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,507,Coalición Canaria-Municipalistas Primero Canarias,coalicion canaria municipalistas primero canarias,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,508,"UPC (NC-BC-Podemos, IU, Sumar)",upc nc bc podemos iu sumar,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,809,PREPAL,prepal,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,901,ERC,erc,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,902,Junts,junts,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,916,Alhora,alhora,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,1004,Compromís-Podemos-EUPV,compromis podemos eupv,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,1201,BNG,bng,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,1501,UPN,upn,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,1502,Geroa Bai,geroa bai,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,1601,EAJ-PNV,eaj pnv,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,1602,EH Bildu,eh bildu,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,8995,Otro partido,otro partido,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,8996,En blanco,en blanco,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,9977,Voto nulo,voto nulo,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,9997,No votaría,no votaria,False
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,9998,No sabe todavía,no sabe todavia,True
+partidos,intencion_voto_r,2026-11,3587,INTENCIONGR,9999,N.C.,n c,True
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,0,N.P.,n p,True
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1,PSOE,psoe,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,2,PP,pp,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,3,VOX,vox,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,4,Unidas Podemos,unidas podemos,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,5,Ciudadanos,ciudadanos,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,6,PACMA,pacma,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,7,Más País,mas pais,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,8,Podemos,podemos,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,9,IU,iu,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,10,Los Verdes,los verdes,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,11,EQUO,equo,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,12,Falange Española de las JONS,falange espanola de las jons,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,13,Escaños en Blanco,escanos en blanco,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,15,Partido Libertario,partido libertario,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,18,UPyD,upyd,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,19,PCPE,pcpe,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,21,Sumar,sumar,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,23,Democracia Nacional,democracia nacional,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,27,Frente Obrero,frente obrero,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,28,Se Acabó la Fiesta,se acabo la fiesta,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),frente amplio cha fa en aragon y comuns fa en cataluna,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,31,Democracia 21,democracia 21,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,32,Iustitia Europa,iustitia europa,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,33,PCTE,pcte,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,101,Adelante Andalucía,adelante andalucia,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,103,Por Andalucía,por andalucia,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,202,Teruel Existe,teruel existe,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,203,CHA,cha,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,401,MÉS (PSM-Entesa),mes psm entesa,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,404,Aramés-Front Ampli,arames front ampli,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,502,Nueva Canarias,nueva canarias,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,503,CCa,cca,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,506,Drago Canarias Verdes,drago canarias verdes,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,507,Coalición Canaria-Municipalistas Primero Canarias,coalicion canaria municipalistas primero canarias,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,508,"UPC (NC-BC-Podemos, IU, Sumar)",upc nc bc podemos iu sumar,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,601,PRC,prc,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,801,UPL,upl,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,901,ERC,erc,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,902,Junts,junts,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,903,En Comú Podem,en comu podem,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,904,CUP,cup,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,912,Comuns Sumar,comuns sumar,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,913,Cat-Junts+,cat junts+,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,915,Aliança Catalana,alianca catalana,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,916,Alhora,alhora,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1001,Compromís,compromis,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1004,Compromís: Front Valencià,compromis front valencia,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1201,BNG,bng,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1301,Más Madrid,mas madrid,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1501,UPN-PP,upn pp,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1502,Geroa Bai,geroa bai,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1601,EAJ-PNV,eaj pnv,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1602,EH Bildu,eh bildu,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,1701,Partido Riojano,partido riojano,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,8993,Algún partido/opción de izquierdas. La izquierda,algun partido opcion de izquierdas la izquierda,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,8994,Algún partido/opción de derechas. La derecha,algun partido opcion de derechas la derecha,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,8995,Otro partido,otro partido,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,8996,En blanco,en blanco,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,9977,Voto nulo,voto nulo,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,9993,(NO LEER) No votaría a ningún otro partido (cita el mismo partido),no votaria a ningun otro partido cita el mismo partido,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,9997,No votaría,no votaria,False
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,9998,N.S.,n s,True
+partidos,intencion_alternativa,2026-11,3587,INTENCIONGALTER,9999,N.C.,n c,True
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,1,PSOE,psoe,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,2,PP,pp,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,3,VOX,vox,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,6,PACMA,pacma,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,8,Podemos,podemos,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,12,Falange Española de las JONS,falange espanola de las jons,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,13,Escaños en Blanco,escanos en blanco,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,15,Partido Libertario,partido libertario,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,21,Sumar,sumar,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,25,Por un Mundo más Justo (M+J),por un mundo mas justo m+j,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,27,Frente Obrero,frente obrero,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,28,Se Acabó la Fiesta,se acabo la fiesta,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),frente amplio cha fa en aragon y comuns fa en cataluna,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,31,Democracia 21,democracia 21,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,32,Iustitia Europa,iustitia europa,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,33,PCTE,pcte,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,101,Adelante Andalucía,adelante andalucia,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,202,Teruel Existe,teruel existe,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,404,Ara Més-Front Ampli,ara mes front ampli,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,503,CCa,cca,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,506,Drago Canarias Verdes,drago canarias verdes,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,507,Coalición Canaria-Municipalistas Primero Canarias,coalicion canaria municipalistas primero canarias,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,508,UPC (Unidad del Pueblo Canario),upc unidad del pueblo canario,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,802,Soria Ya,soria ya,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,809,PREPAL,prepal,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,901,ERC,erc,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,902,Junts,junts,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,915,Aliança Catalana,alianca catalana,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,916,Alhora,alhora,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,1004,Compromís: Front Valencià,compromis front valencia,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,1201,BNG,bng,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,1501,UPN-PP,upn pp,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,1502,Geroa Bai,geroa bai,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,1601,EAJ-PNV,eaj pnv,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,1602,EH Bildu,eh bildu,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,8995,Otro partido,otro partido,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,8996,En blanco,en blanco,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,9977,Voto nulo,voto nulo,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,9997,Ninguno,ninguno,False
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,9998,N.S.,n s,True
+partidos,voto_simpatia,2026-11,3587,VOTOSIMG,9999,N.C.,n c,True
+partidos,simpatia,2026-11,3587,SIMPATIA,0,N.P.,n p,True
+partidos,simpatia,2026-11,3587,SIMPATIA,1,PSOE,psoe,False
+partidos,simpatia,2026-11,3587,SIMPATIA,2,PP,pp,False
+partidos,simpatia,2026-11,3587,SIMPATIA,3,VOX,vox,False
+partidos,simpatia,2026-11,3587,SIMPATIA,5,Ciudadanos,ciudadanos,False
+partidos,simpatia,2026-11,3587,SIMPATIA,6,PACMA,pacma,False
+partidos,simpatia,2026-11,3587,SIMPATIA,8,Podemos,podemos,False
+partidos,simpatia,2026-11,3587,SIMPATIA,9,IU,iu,False
+partidos,simpatia,2026-11,3587,SIMPATIA,10,Los Verdes,los verdes,False
+partidos,simpatia,2026-11,3587,SIMPATIA,12,Falange Española de las JONS,falange espanola de las jons,False
+partidos,simpatia,2026-11,3587,SIMPATIA,13,Escaños en Blanco,escanos en blanco,False
+partidos,simpatia,2026-11,3587,SIMPATIA,21,Sumar,sumar,False
+partidos,simpatia,2026-11,3587,SIMPATIA,27,Frente Obrero,frente obrero,False
+partidos,simpatia,2026-11,3587,SIMPATIA,28,Se Acabó la Fiesta,se acabo la fiesta,False
+partidos,simpatia,2026-11,3587,SIMPATIA,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),frente amplio cha fa en aragon y comuns fa en cataluna,False
+partidos,simpatia,2026-11,3587,SIMPATIA,31,Democracia 21,democracia 21,False
+partidos,simpatia,2026-11,3587,SIMPATIA,32,Iustitia Europa,iustitia europa,False
+partidos,simpatia,2026-11,3587,SIMPATIA,101,Adelante Andalucía,adelante andalucia,False
+partidos,simpatia,2026-11,3587,SIMPATIA,202,Teruel Existe,teruel existe,False
+partidos,simpatia,2026-11,3587,SIMPATIA,404,Aramés-Front Ampli,arames front ampli,False
+partidos,simpatia,2026-11,3587,SIMPATIA,502,Nueva Canarias,nueva canarias,False
+partidos,simpatia,2026-11,3587,SIMPATIA,503,CCa,cca,False
+partidos,simpatia,2026-11,3587,SIMPATIA,506,Drago Canarias Verdes,drago canarias verdes,False
+partidos,simpatia,2026-11,3587,SIMPATIA,507,Coalición Canaria-Municipalistas Primero Canarias,coalicion canaria municipalistas primero canarias,False
+partidos,simpatia,2026-11,3587,SIMPATIA,508,"UPC (NC-BC-Podemos, IU, Sumar)",upc nc bc podemos iu sumar,False
+partidos,simpatia,2026-11,3587,SIMPATIA,808,España Vaciada,espana vaciada,False
+partidos,simpatia,2026-11,3587,SIMPATIA,901,ERC,erc,False
+partidos,simpatia,2026-11,3587,SIMPATIA,902,Junts,junts,False
+partidos,simpatia,2026-11,3587,SIMPATIA,904,CUP,cup,False
+partidos,simpatia,2026-11,3587,SIMPATIA,912,Comuns Sumar,comuns sumar,False
+partidos,simpatia,2026-11,3587,SIMPATIA,915,Aliança Catalana,alianca catalana,False
+partidos,simpatia,2026-11,3587,SIMPATIA,1001,Compromís,compromis,False
+partidos,simpatia,2026-11,3587,SIMPATIA,1004,Compromís: Front Valencià,compromis front valencia,False
+partidos,simpatia,2026-11,3587,SIMPATIA,1201,BNG,bng,False
+partidos,simpatia,2026-11,3587,SIMPATIA,1301,Más Madrid,mas madrid,False
+partidos,simpatia,2026-11,3587,SIMPATIA,1601,EAJ-PNV,eaj pnv,False
+partidos,simpatia,2026-11,3587,SIMPATIA,1602,EH Bildu,eh bildu,False
+partidos,simpatia,2026-11,3587,SIMPATIA,8993,Algún partido/opción de izquierdas. La izquierda,algun partido opcion de izquierdas la izquierda,False
+partidos,simpatia,2026-11,3587,SIMPATIA,8994,Algún partido/opción de derechas. La derecha,algun partido opcion de derechas la derecha,False
+partidos,simpatia,2026-11,3587,SIMPATIA,8995,Otro partido,otro partido,False
+partidos,simpatia,2026-11,3587,SIMPATIA,9997,Ninguno,ninguno,False
+partidos,simpatia,2026-11,3587,SIMPATIA,9998,N.S.,n s,True
+partidos,simpatia,2026-11,3587,SIMPATIA,9999,N.C.,n c,True
+partidos,cercania,2026-11,3587,CERCANIA,1,PSOE,psoe,False
+partidos,cercania,2026-11,3587,CERCANIA,2,PP,pp,False
+partidos,cercania,2026-11,3587,CERCANIA,3,VOX,vox,False
+partidos,cercania,2026-11,3587,CERCANIA,4,Unidas Podemos,unidas podemos,False
+partidos,cercania,2026-11,3587,CERCANIA,5,Ciudadanos,ciudadanos,False
+partidos,cercania,2026-11,3587,CERCANIA,6,PACMA,pacma,False
+partidos,cercania,2026-11,3587,CERCANIA,7,Más País,mas pais,False
+partidos,cercania,2026-11,3587,CERCANIA,8,Podemos,podemos,False
+partidos,cercania,2026-11,3587,CERCANIA,9,IU,iu,False
+partidos,cercania,2026-11,3587,CERCANIA,10,Los Verdes,los verdes,False
+partidos,cercania,2026-11,3587,CERCANIA,11,EQUO,equo,False
+partidos,cercania,2026-11,3587,CERCANIA,12,Falange Española de las JONS,falange espanola de las jons,False
+partidos,cercania,2026-11,3587,CERCANIA,13,Escaños en Blanco,escanos en blanco,False
+partidos,cercania,2026-11,3587,CERCANIA,15,Partido Libertario,partido libertario,False
+partidos,cercania,2026-11,3587,CERCANIA,16,Recortes Cero,recortes cero,False
+partidos,cercania,2026-11,3587,CERCANIA,17,Partido Feminista de España,partido feminista de espana,False
+partidos,cercania,2026-11,3587,CERCANIA,19,PCPE,pcpe,False
+partidos,cercania,2026-11,3587,CERCANIA,21,Sumar,sumar,False
+partidos,cercania,2026-11,3587,CERCANIA,24,Partido Humanista,partido humanista,False
+partidos,cercania,2026-11,3587,CERCANIA,27,Frente Obrero,frente obrero,False
+partidos,cercania,2026-11,3587,CERCANIA,28,Se Acabó la Fiesta,se acabo la fiesta,False
+partidos,cercania,2026-11,3587,CERCANIA,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),frente amplio cha fa en aragon y comuns fa en cataluna,False
+partidos,cercania,2026-11,3587,CERCANIA,31,Democracia 21,democracia 21,False
+partidos,cercania,2026-11,3587,CERCANIA,32,Iustitia Europa,iustitia europa,False
+partidos,cercania,2026-11,3587,CERCANIA,33,PCTE,pcte,False
+partidos,cercania,2026-11,3587,CERCANIA,82,Coalición PSOE-izquierdas,coalicion psoe izquierdas,False
+partidos,cercania,2026-11,3587,CERCANIA,101,Adelante Andalucía,adelante andalucia,False
+partidos,cercania,2026-11,3587,CERCANIA,103,Por Andalucía,por andalucia,False
+partidos,cercania,2026-11,3587,CERCANIA,202,Teruel Existe,teruel existe,False
+partidos,cercania,2026-11,3587,CERCANIA,203,CHA,cha,False
+partidos,cercania,2026-11,3587,CERCANIA,301,FAC,fac,False
+partidos,cercania,2026-11,3587,CERCANIA,401,MÉS (PSM-Entesa),mes psm entesa,False
+partidos,cercania,2026-11,3587,CERCANIA,403,MXME (Més per Menorca),mxme mes per menorca,False
+partidos,cercania,2026-11,3587,CERCANIA,404,Aramés-Front Ampli,arames front ampli,False
+partidos,cercania,2026-11,3587,CERCANIA,503,CCa,cca,False
+partidos,cercania,2026-11,3587,CERCANIA,506,Drago Canarias Verdes,drago canarias verdes,False
+partidos,cercania,2026-11,3587,CERCANIA,507,Coalición Canaria-Municipalistas Primero Canarias,coalicion canaria municipalistas primero canarias,False
+partidos,cercania,2026-11,3587,CERCANIA,508,"UPC (NC-BC-Podemos, IU, Sumar)",upc nc bc podemos iu sumar,False
+partidos,cercania,2026-11,3587,CERCANIA,808,España Vaciada,espana vaciada,False
+partidos,cercania,2026-11,3587,CERCANIA,901,ERC,erc,False
+partidos,cercania,2026-11,3587,CERCANIA,902,Junts,junts,False
+partidos,cercania,2026-11,3587,CERCANIA,904,CUP,cup,False
+partidos,cercania,2026-11,3587,CERCANIA,912,Comuns Sumar,comuns sumar,False
+partidos,cercania,2026-11,3587,CERCANIA,915,Aliança Catalana,alianca catalana,False
+partidos,cercania,2026-11,3587,CERCANIA,916,Alhora,alhora,False
+partidos,cercania,2026-11,3587,CERCANIA,1001,Compromís,compromis,False
+partidos,cercania,2026-11,3587,CERCANIA,1004,Compromís: Front Valencià,compromis front valencia,False
+partidos,cercania,2026-11,3587,CERCANIA,1201,BNG,bng,False
+partidos,cercania,2026-11,3587,CERCANIA,1301,Más Madrid,mas madrid,False
+partidos,cercania,2026-11,3587,CERCANIA,1501,UPN,upn,False
+partidos,cercania,2026-11,3587,CERCANIA,1502,Geroa Bai,geroa bai,False
+partidos,cercania,2026-11,3587,CERCANIA,1601,EAJ-PNV,eaj pnv,False
+partidos,cercania,2026-11,3587,CERCANIA,1602,EH Bildu,eh bildu,False
+partidos,cercania,2026-11,3587,CERCANIA,8993,Algún partido/opción de izquierdas. La izquierda,algun partido opcion de izquierdas la izquierda,False
+partidos,cercania,2026-11,3587,CERCANIA,8994,Algún partido/opción de derechas. La derecha,algun partido opcion de derechas la derecha,False
+partidos,cercania,2026-11,3587,CERCANIA,8995,Otro partido,otro partido,False
+partidos,cercania,2026-11,3587,CERCANIA,9997,Ninguno,ninguno,False
+partidos,cercania,2026-11,3587,CERCANIA,9998,N.S.,n s,True
+partidos,cercania,2026-11,3587,CERCANIA,9999,N.C.,n c,True
+candidatos,pref_presidente,2026-11,3587,PREFPTE,1,Pedro Sánchez,pedro sanchez,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,2,Alberto Núñez Feijóo,alberto nunez feijoo,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,3,Santiago Abascal,santiago abascal,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,4,Yolanda Díaz,yolanda diaz,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,5,Alberto Garzón,alberto garzon,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,6,Inés Arrimadas,ines arrimadas,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,7,Íñigo Errejón,inigo errejon,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,8,Isabel Díaz Ayuso,isabel diaz ayuso,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,9,Irene Montero,irene montero,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,10,Ione Belarra,ione belarra,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,11,Pablo Iglesias,pablo iglesias,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,12,Alvise Pérez,alvise perez,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,13,Gabriel Rufián,gabriel rufian,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,14,Juan Manuel Moreno Bonilla,juan manuel moreno bonilla,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,15,Emiliano García-Page,emiliano garcia page,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,16,Ada Colau,ada colau,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,17,Emilio Delgado,emilio delgado,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,96,Otro/a,otro a,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,97,Ninguno/a de ellos/as,ninguno a de ellos as,False
+candidatos,pref_presidente,2026-11,3587,PREFPTE,98,N.S.,n s,True
+candidatos,pref_presidente,2026-11,3587,PREFPTE,99,N.C.,n c,True
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,1,PSOE,psoe,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,2,PP,pp,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,3,VOX,vox,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,6,PACMA,pacma,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,21,Sumar,sumar,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,503,CCa,cca,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,901,ERC,erc,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,902,Junts,junts,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,1201,BNG,bng,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,1501,UPN,upn,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,1601,EAJ-PNV,eaj pnv,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,1602,EH Bildu,eh bildu,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,8995,Otro partido,otro partido,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,8996,En blanco,en blanco,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,9977,Nulo,nulo,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,9995,No tenía edad,no tenia edad,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,9996,No tenía derecho a voto,no tenia derecho a voto,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,9997,No votó,no voto,False
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,9998,N.R.,n r,True
+partidos,recuerdo_voto,2026-11,3587,RECUERDO,9999,N.C.,n c,True
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,0,N.P.,n p,True
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,1,PSOE,psoe,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,2,PP,pp,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,3,VOX,vox,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,6,PACMA,pacma,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,21,Sumar,sumar,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,503,CCa,cca,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,901,ERC,erc,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,902,Junts,junts,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,1201,BNG,bng,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,1501,UPN,upn,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,1601,EAJ-PNV,eaj pnv,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,1602,EH Bildu,eh bildu,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,8995,Otro partido,otro partido,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,8996,En blanco,en blanco,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,9977,Voto nulo,voto nulo,False
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,9998,N.R.,n r,True
+partidos,recuerdo_votantes_r,2026-11,3587,RECUVOTOGR,9999,N.C.,n c,True

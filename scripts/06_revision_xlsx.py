@@ -23,7 +23,7 @@ leyenda = pd.DataFrame({"Campo": [
     "El concepto no está en el estudio (ver nota: confirmado o derivable).",
     "manual = decisión razonada en decisiones_manuales.csv; auto = regla aplicada con cuestionario y .sav o solo con .sav.",
     "Columna «comentario» (amarillo) de la hoja Crosswalk, para anotaciones propias.",
-    "Fuente de los datos: Centro de Investigaciones Sociológicas (microdatos y documentación de los barómetros, ene-2021 a oct-2026).",
+    "Fuente de los datos: Centro de Investigaciones Sociológicas (microdatos y documentación de los barómetros, mar-2006 a nov-2026).",
 ]})
 
 def csv_(n):

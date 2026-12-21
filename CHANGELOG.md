@@ -2,7 +2,35 @@
 
 Registro de los cambios que afectan a los datos publicados (Parquet, columnas de la web), al método o a lo que ve quien usa la web. Los arreglos menores quedan en el historial de git. Fechas en formato AAAA-MM-DD; el último barómetro incorporado figura entre paréntesis.
 
-## Sin publicar
+## v2026-11 (21 de diciembre de 2026): barómetro de noviembre de 2026, estudio 3587
+
+Un barómetro más: 225 en total y 691.769 entrevistas. Los 224 anteriores no cambian, salvo la columna de Íñigo Méndez de Vigo (abajo).
+
+El barómetro de noviembre:
+
+- **Muestra** de 8.034 entrevistas (lo habitual son 4.000-5.000), con un mínimo de 200 por comunidad. Campo del 10 al 17 de noviembre, antes de las generales del día 29.
+- **Sin valoración de líderes ni de ministros**: el cuestionario solo pregunta por la confianza en Pedro Sánchez y en Alberto Núñez Feijóo, que no se incorpora. Las series de líderes tienen un hueco ese mes.
+- **Ruptura R43 (B)**: la intención de voto lleva enunciado preelectoral («Y en las próximas elecciones generales al Parlamento español, ¿a qué partido votará Ud.?»). La heredan la intención recodificada y voto + simpatía, como en junio y julio de 2023 (R07).
+- **Ruptura R44 (B), de Sumar a Frente Amplio**, en las seis preguntas de partido. Sumar deja de figurar en la lista del CIS y pasa a ser «Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña)». La recodificación separa además Compromís: Front Valencià, Ara Més-Front Ampli y UPC, que recogen respuestas de Frente Amplio y de Podemos. En la intención recodificada, Sumar pasa del 4,5 % al 0 %, Frente Amplio del 0 % al 4,1 % y Podemos del 2,2 % al 0,5 %. Sumar y Frente Amplio siguen siendo series distintas.
+- **Recuerdo de voto**: sigue siendo el de las generales de julio de 2023; la referencia de `peso_recuerdo` no cambia.
+- **Paneles por defecto**: el de intención de voto por edad incluye a Frente Amplio junto a Sumar; sin eso, en noviembre quedaba dentro de «Resto de respuestas».
+
+Partidos y candidatos:
+
+- «Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña)» va con `FRENTE_AMPLIO`; «Coalición Canaria-Municipalistas Primero Canarias», con `CC`; «Compromís: Front Valencià», con `COMPROMIS_PODEMOS_EUPV` (mismo código, 1004), que en la web sigue llamándose «Compromís-Podemos-EUPV».
+- Identificadores nuevos: `UPN_PP`, `UPC`, `ARA_MES_FRONT_AMPLI`, `DEMOCRACIA_21`, `IUSTITIA_EUROPA`, `PCTE` y `COALICION_PSOE_IZQUIERDAS`.
+- `UPN_PP` recoge también el código 1501 de la intención recodificada, que el fichero etiqueta «UPN»: son 33 entrevistas de Navarra, 26 que dijeron «PP» y 7 que dijeron «UPN-PP». `UPN` se mantiene en cercanía y en el recuerdo de 2023.
+- Las respuestas sin partido concreto («la izquierda», «la derecha») van a `OTROS_PARTIDOS_DE_IZQUIERDA` y `OTROS_PARTIDOS_DE_DERECHA`, que ya existían en 2023.
+- **Los identificadores de candidatos quedan fijos** (`ULTIMO_ESTUDIO_NUMERADO`, `05_revision.py`): los nuevos toman los números siguientes en vez de renumerar a los demás. Emilio Delgado es `CAND_056`; Ada Colau sigue siendo `CAND_049`, el que tenía desde diciembre de 2018. Lo mismo vale para los problemas.
+- **Las etiquetas de las variables cerradas también quedan fijas** (`REFERENCIA_HASTA`, `R/armonizar.R`): la referencia es el último barómetro de cada tramo hasta octubre de 2026, no el último publicado. El .sav de 3587 escribe de otra forma Ceuta, Melilla y Baleares y corta a 120 caracteres seis niveles de estudios; sin esto habrían cambiado en toda la serie, y el mapa por comunidades habría perdido Ceuta y Melilla.
+
+Estimación y validación:
+
+- **«Construye tu estimación»**: rejilla de noviembre añadida; la de los demás barómetros no cambia. Desde noviembre de 2026, Compromís: Front Valencià, UPC y Ara Més-Front Ampli se suman en Sumar, con Frente Amplio, como en la intención directa: 93 de las entrevistas que el CIS recodifica en esas tres filas dijeron «Frente Amplio». El CIS las publica aparte (Frente Amplio, 5,7 %; Compromís: Front Valencià, 1,8 %; UPC, 0,4 %; Ara Més-Front Ampli, 0,3 %), y la web las suma también en su estimación (8,2 %) para comparar lo mismo. UPN-PP se suma en el PP, como hace el CIS en su nota.
+- **102 cifras de referencia nuevas** (99 del avance de resultados y 3 de la nota de estimación), 1.364 en total. Por primera vez hay de problemas, preferencia como presidente, cercanía y recuerdo.
+- `10_referencias_notas.py` y `cotejo_estimacion_cis.py` leen el formato nuevo de la nota, que añade el intervalo de cada partido.
+
+Correcciones:
 
 - **Íñigo Méndez de Vigo, en una sola columna.** En julio y octubre de 2015 la batería de ministros lo nombra con los dos apellidos, y el Parquet lo separaba en `ministro_inigo_mendez_de_vigo_y_montojo` (2015) y `ministro_inigo_mendez_de_vigo` (2017-2018). La primera columna desaparece y sus 790 valoraciones pasan a la segunda (`ALIAS_LIDERES` en `02_crosswalk.py`). Ningún otro líder ni ministro estaba partido.
 - **Corregida la entrada de la v2026-10.1**: decía que `peso_recuerdo` no tiene dato antes de 2021, y lo tiene en los 224 barómetros.

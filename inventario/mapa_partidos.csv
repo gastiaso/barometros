@@ -44670,3 +44670,333 @@ estudio,mes,concepto,variable,codigo,etiqueta,partido_armonizado,es_no_respuesta
 3582,2026-10,recuerdo_votantes_r,RECUVOTOGR,9977,Voto nulo,NULO,False
 3582,2026-10,recuerdo_votantes_r,RECUVOTOGR,9998,N.R.,NR,True
 3582,2026-10,recuerdo_votantes_r,RECUVOTOGR,9999,N.C.,NC,True
+3587,2026-11,intencion_voto,INTENCIONG,1,PSOE,PSOE,False
+3587,2026-11,intencion_voto,INTENCIONG,2,PP,PP,False
+3587,2026-11,intencion_voto,INTENCIONG,3,VOX,VOX,False
+3587,2026-11,intencion_voto,INTENCIONG,4,Unidas Podemos,UNIDAS_PODEMOS,False
+3587,2026-11,intencion_voto,INTENCIONG,6,PACMA,PACMA,False
+3587,2026-11,intencion_voto,INTENCIONG,8,Podemos,PODEMOS,False
+3587,2026-11,intencion_voto,INTENCIONG,9,IU,IU,False
+3587,2026-11,intencion_voto,INTENCIONG,12,Falange Española de las JONS,FALANGE_ESPANOLA_DE_LAS_JONS,False
+3587,2026-11,intencion_voto,INTENCIONG,13,Escaños en Blanco,ESCANOS_EN_BLANCO,False
+3587,2026-11,intencion_voto,INTENCIONG,15,Partido Libertario,PARTIDO_LIBERTARIO,False
+3587,2026-11,intencion_voto,INTENCIONG,21,Sumar,SUMAR,False
+3587,2026-11,intencion_voto,INTENCIONG,25,Por un Mundo más Justo (M+J),POR_UN_MUNDO_MAS_JUSTO_M_J,False
+3587,2026-11,intencion_voto,INTENCIONG,27,Frente Obrero,FRENTE_OBRERO,False
+3587,2026-11,intencion_voto,INTENCIONG,28,Se Acabó la Fiesta,SALF,False
+3587,2026-11,intencion_voto,INTENCIONG,29,Coalición de izquierdas,COALICION_DE_IZQUIERDAS,False
+3587,2026-11,intencion_voto,INTENCIONG,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),FRENTE_AMPLIO,False
+3587,2026-11,intencion_voto,INTENCIONG,31,Democracia 21,DEMOCRACIA_21,False
+3587,2026-11,intencion_voto,INTENCIONG,32,Iustitia Europa,IUSTITIA_EUROPA,False
+3587,2026-11,intencion_voto,INTENCIONG,33,PCTE,PCTE,False
+3587,2026-11,intencion_voto,INTENCIONG,101,Adelante Andalucía,ADELANTE_ANDALUCIA,False
+3587,2026-11,intencion_voto,INTENCIONG,202,Teruel Existe,TERUEL_EXISTE,False
+3587,2026-11,intencion_voto,INTENCIONG,203,CHA,CHA,False
+3587,2026-11,intencion_voto,INTENCIONG,401,MÉS (PSM-Entesa),MES_PSM_ENTESA,False
+3587,2026-11,intencion_voto,INTENCIONG,404,Aramés-Front Ampli,ARA_MES_FRONT_AMPLI,False
+3587,2026-11,intencion_voto,INTENCIONG,502,Nueva Canarias,NUEVA_CANARIAS,False
+3587,2026-11,intencion_voto,INTENCIONG,503,CCa,CC,False
+3587,2026-11,intencion_voto,INTENCIONG,506,Drago Canarias Verdes,DRAGO_CANARIAS_VERDES,False
+3587,2026-11,intencion_voto,INTENCIONG,507,Coalición Canaria-Municipalistas Primero Canarias,CC,False
+3587,2026-11,intencion_voto,INTENCIONG,508,"UPC (NC-BC-Podemos, IU, Sumar)",UPC,False
+3587,2026-11,intencion_voto,INTENCIONG,809,PREPAL,PREPAL,False
+3587,2026-11,intencion_voto,INTENCIONG,812,Partido Castellano-Tierra Comunera-Recortes Cero,PCAS_TC,False
+3587,2026-11,intencion_voto,INTENCIONG,901,ERC,ERC,False
+3587,2026-11,intencion_voto,INTENCIONG,902,Junts,JUNTS,False
+3587,2026-11,intencion_voto,INTENCIONG,915,Aliança Catalana,ALIANCA_CATALANA,False
+3587,2026-11,intencion_voto,INTENCIONG,916,Alhora,ALHORA,False
+3587,2026-11,intencion_voto,INTENCIONG,1004,Compromís: Front Valencià,COMPROMIS_PODEMOS_EUPV,False
+3587,2026-11,intencion_voto,INTENCIONG,1201,BNG,BNG,False
+3587,2026-11,intencion_voto,INTENCIONG,1501,UPN-PP,UPN_PP,False
+3587,2026-11,intencion_voto,INTENCIONG,1502,Geroa Bai,GEROA_BAI,False
+3587,2026-11,intencion_voto,INTENCIONG,1601,EAJ-PNV,PNV,False
+3587,2026-11,intencion_voto,INTENCIONG,1602,EH Bildu,EH_BILDU,False
+3587,2026-11,intencion_voto,INTENCIONG,8993,Algún partido/opción de izquierdas. La izquierda,OTROS_PARTIDOS_DE_IZQUIERDA,False
+3587,2026-11,intencion_voto,INTENCIONG,8994,Algún partido/opción de derechas. La derecha,OTROS_PARTIDOS_DE_DERECHA,False
+3587,2026-11,intencion_voto,INTENCIONG,8995,Otro partido,OTRO,False
+3587,2026-11,intencion_voto,INTENCIONG,8996,En blanco,BLANCO,False
+3587,2026-11,intencion_voto,INTENCIONG,9977,Voto nulo,NULO,False
+3587,2026-11,intencion_voto,INTENCIONG,9997,No votaría,NO_VOTARIA,False
+3587,2026-11,intencion_voto,INTENCIONG,9998,No sabe todavía,NS,True
+3587,2026-11,intencion_voto,INTENCIONG,9999,N.C.,NC,True
+3587,2026-11,intencion_voto_r,INTENCIONGR,1,PSOE,PSOE,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,2,PP,PP,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,3,VOX,VOX,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,6,PACMA,PACMA,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,8,Podemos,PODEMOS,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,12,Falange Española de las JONS,FALANGE_ESPANOLA_DE_LAS_JONS,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,15,Partido Libertario,PARTIDO_LIBERTARIO,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,25,Por un Mundo más Justo (M+J),POR_UN_MUNDO_MAS_JUSTO_M_J,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,27,Frente Obrero,FRENTE_OBRERO,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,28,Se Acabó la Fiesta,SALF,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),FRENTE_AMPLIO,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,31,Democracia 21,DEMOCRACIA_21,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,32,Iustitia Europa,IUSTITIA_EUROPA,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,33,PCTE,PCTE,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,101,Adelante Andalucía,ADELANTE_ANDALUCIA,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,202,Teruel Existe,TERUEL_EXISTE,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,404,Aramés-Front Ampli,ARA_MES_FRONT_AMPLI,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,506,Drago Canarias Verdes,DRAGO_CANARIAS_VERDES,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,507,Coalición Canaria-Municipalistas Primero Canarias,CC,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,508,"UPC (NC-BC-Podemos, IU, Sumar)",UPC,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,809,PREPAL,PREPAL,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,901,ERC,ERC,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,902,Junts,JUNTS,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,916,Alhora,ALHORA,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,1004,Compromís-Podemos-EUPV,COMPROMIS_PODEMOS_EUPV,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,1201,BNG,BNG,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,1501,UPN,UPN_PP,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,1502,Geroa Bai,GEROA_BAI,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,1601,EAJ-PNV,PNV,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,1602,EH Bildu,EH_BILDU,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,8995,Otro partido,OTRO,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,8996,En blanco,BLANCO,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,9977,Voto nulo,NULO,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,9997,No votaría,NO_VOTARIA,False
+3587,2026-11,intencion_voto_r,INTENCIONGR,9998,No sabe todavía,NS,True
+3587,2026-11,intencion_voto_r,INTENCIONGR,9999,N.C.,NC,True
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,0,N.P.,NP,True
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1,PSOE,PSOE,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,2,PP,PP,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,3,VOX,VOX,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,4,Unidas Podemos,UNIDAS_PODEMOS,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,5,Ciudadanos,CS,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,6,PACMA,PACMA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,7,Más País,MAS_PAIS,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,8,Podemos,PODEMOS,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,9,IU,IU,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,10,Los Verdes,LOS_VERDES,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,11,EQUO,VERDES_EQUO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,12,Falange Española de las JONS,FALANGE_ESPANOLA_DE_LAS_JONS,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,13,Escaños en Blanco,ESCANOS_EN_BLANCO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,15,Partido Libertario,PARTIDO_LIBERTARIO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,18,UPyD,UPYD,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,19,PCPE,PCPE,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,21,Sumar,SUMAR,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,23,Democracia Nacional,DEMOCRACIA_NACIONAL,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,27,Frente Obrero,FRENTE_OBRERO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,28,Se Acabó la Fiesta,SALF,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),FRENTE_AMPLIO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,31,Democracia 21,DEMOCRACIA_21,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,32,Iustitia Europa,IUSTITIA_EUROPA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,33,PCTE,PCTE,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,101,Adelante Andalucía,ADELANTE_ANDALUCIA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,103,Por Andalucía,POR_ANDALUCIA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,202,Teruel Existe,TERUEL_EXISTE,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,203,CHA,CHA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,401,MÉS (PSM-Entesa),MES_PSM_ENTESA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,404,Aramés-Front Ampli,ARA_MES_FRONT_AMPLI,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,502,Nueva Canarias,NUEVA_CANARIAS,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,503,CCa,CC,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,506,Drago Canarias Verdes,DRAGO_CANARIAS_VERDES,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,507,Coalición Canaria-Municipalistas Primero Canarias,CC,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,508,"UPC (NC-BC-Podemos, IU, Sumar)",UPC,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,601,PRC,PRC,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,801,UPL,UPL,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,901,ERC,ERC,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,902,Junts,JUNTS,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,903,En Comú Podem,EN_COMU_PODEM,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,904,CUP,CUP,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,912,Comuns Sumar,COMUNS_SUMAR,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,913,Cat-Junts+,CAT_JUNTS,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,915,Aliança Catalana,ALIANCA_CATALANA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,916,Alhora,ALHORA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1001,Compromís,COMPROMIS,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1004,Compromís: Front Valencià,COMPROMIS_PODEMOS_EUPV,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1201,BNG,BNG,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1301,Más Madrid,MAS_MADRID,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1501,UPN-PP,UPN_PP,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1502,Geroa Bai,GEROA_BAI,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1601,EAJ-PNV,PNV,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1602,EH Bildu,EH_BILDU,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,1701,Partido Riojano,PARTIDO_RIOJANO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,8993,Algún partido/opción de izquierdas. La izquierda,OTROS_PARTIDOS_DE_IZQUIERDA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,8994,Algún partido/opción de derechas. La derecha,OTROS_PARTIDOS_DE_DERECHA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,8995,Otro partido,OTRO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,8996,En blanco,BLANCO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,9977,Voto nulo,NULO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,9993,(NO LEER) No votaría a ningún otro partido (cita el mismo partido),NINGUN_OTRO,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,9997,No votaría,NO_VOTARIA,False
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,9998,N.S.,NS,True
+3587,2026-11,intencion_alternativa,INTENCIONGALTER,9999,N.C.,NC,True
+3587,2026-11,voto_simpatia,VOTOSIMG,1,PSOE,PSOE,False
+3587,2026-11,voto_simpatia,VOTOSIMG,2,PP,PP,False
+3587,2026-11,voto_simpatia,VOTOSIMG,3,VOX,VOX,False
+3587,2026-11,voto_simpatia,VOTOSIMG,6,PACMA,PACMA,False
+3587,2026-11,voto_simpatia,VOTOSIMG,8,Podemos,PODEMOS,False
+3587,2026-11,voto_simpatia,VOTOSIMG,12,Falange Española de las JONS,FALANGE_ESPANOLA_DE_LAS_JONS,False
+3587,2026-11,voto_simpatia,VOTOSIMG,13,Escaños en Blanco,ESCANOS_EN_BLANCO,False
+3587,2026-11,voto_simpatia,VOTOSIMG,15,Partido Libertario,PARTIDO_LIBERTARIO,False
+3587,2026-11,voto_simpatia,VOTOSIMG,21,Sumar,SUMAR,False
+3587,2026-11,voto_simpatia,VOTOSIMG,25,Por un Mundo más Justo (M+J),POR_UN_MUNDO_MAS_JUSTO_M_J,False
+3587,2026-11,voto_simpatia,VOTOSIMG,27,Frente Obrero,FRENTE_OBRERO,False
+3587,2026-11,voto_simpatia,VOTOSIMG,28,Se Acabó la Fiesta,SALF,False
+3587,2026-11,voto_simpatia,VOTOSIMG,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),FRENTE_AMPLIO,False
+3587,2026-11,voto_simpatia,VOTOSIMG,31,Democracia 21,DEMOCRACIA_21,False
+3587,2026-11,voto_simpatia,VOTOSIMG,32,Iustitia Europa,IUSTITIA_EUROPA,False
+3587,2026-11,voto_simpatia,VOTOSIMG,33,PCTE,PCTE,False
+3587,2026-11,voto_simpatia,VOTOSIMG,101,Adelante Andalucía,ADELANTE_ANDALUCIA,False
+3587,2026-11,voto_simpatia,VOTOSIMG,202,Teruel Existe,TERUEL_EXISTE,False
+3587,2026-11,voto_simpatia,VOTOSIMG,404,Ara Més-Front Ampli,ARA_MES_FRONT_AMPLI,False
+3587,2026-11,voto_simpatia,VOTOSIMG,503,CCa,CC,False
+3587,2026-11,voto_simpatia,VOTOSIMG,506,Drago Canarias Verdes,DRAGO_CANARIAS_VERDES,False
+3587,2026-11,voto_simpatia,VOTOSIMG,507,Coalición Canaria-Municipalistas Primero Canarias,CC,False
+3587,2026-11,voto_simpatia,VOTOSIMG,508,UPC (Unidad del Pueblo Canario),UPC,False
+3587,2026-11,voto_simpatia,VOTOSIMG,802,Soria Ya,SORIA_YA,False
+3587,2026-11,voto_simpatia,VOTOSIMG,809,PREPAL,PREPAL,False
+3587,2026-11,voto_simpatia,VOTOSIMG,901,ERC,ERC,False
+3587,2026-11,voto_simpatia,VOTOSIMG,902,Junts,JUNTS,False
+3587,2026-11,voto_simpatia,VOTOSIMG,915,Aliança Catalana,ALIANCA_CATALANA,False
+3587,2026-11,voto_simpatia,VOTOSIMG,916,Alhora,ALHORA,False
+3587,2026-11,voto_simpatia,VOTOSIMG,1004,Compromís: Front Valencià,COMPROMIS_PODEMOS_EUPV,False
+3587,2026-11,voto_simpatia,VOTOSIMG,1201,BNG,BNG,False
+3587,2026-11,voto_simpatia,VOTOSIMG,1501,UPN-PP,UPN_PP,False
+3587,2026-11,voto_simpatia,VOTOSIMG,1502,Geroa Bai,GEROA_BAI,False
+3587,2026-11,voto_simpatia,VOTOSIMG,1601,EAJ-PNV,PNV,False
+3587,2026-11,voto_simpatia,VOTOSIMG,1602,EH Bildu,EH_BILDU,False
+3587,2026-11,voto_simpatia,VOTOSIMG,8995,Otro partido,OTRO,False
+3587,2026-11,voto_simpatia,VOTOSIMG,8996,En blanco,BLANCO,False
+3587,2026-11,voto_simpatia,VOTOSIMG,9977,Voto nulo,NULO,False
+3587,2026-11,voto_simpatia,VOTOSIMG,9997,Ninguno,NO_VOTA_NINGUNO,False
+3587,2026-11,voto_simpatia,VOTOSIMG,9998,N.S.,NS,True
+3587,2026-11,voto_simpatia,VOTOSIMG,9999,N.C.,NC,True
+3587,2026-11,simpatia,SIMPATIA,0,N.P.,NP,True
+3587,2026-11,simpatia,SIMPATIA,1,PSOE,PSOE,False
+3587,2026-11,simpatia,SIMPATIA,2,PP,PP,False
+3587,2026-11,simpatia,SIMPATIA,3,VOX,VOX,False
+3587,2026-11,simpatia,SIMPATIA,5,Ciudadanos,CS,False
+3587,2026-11,simpatia,SIMPATIA,6,PACMA,PACMA,False
+3587,2026-11,simpatia,SIMPATIA,8,Podemos,PODEMOS,False
+3587,2026-11,simpatia,SIMPATIA,9,IU,IU,False
+3587,2026-11,simpatia,SIMPATIA,10,Los Verdes,LOS_VERDES,False
+3587,2026-11,simpatia,SIMPATIA,12,Falange Española de las JONS,FALANGE_ESPANOLA_DE_LAS_JONS,False
+3587,2026-11,simpatia,SIMPATIA,13,Escaños en Blanco,ESCANOS_EN_BLANCO,False
+3587,2026-11,simpatia,SIMPATIA,21,Sumar,SUMAR,False
+3587,2026-11,simpatia,SIMPATIA,27,Frente Obrero,FRENTE_OBRERO,False
+3587,2026-11,simpatia,SIMPATIA,28,Se Acabó la Fiesta,SALF,False
+3587,2026-11,simpatia,SIMPATIA,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),FRENTE_AMPLIO,False
+3587,2026-11,simpatia,SIMPATIA,31,Democracia 21,DEMOCRACIA_21,False
+3587,2026-11,simpatia,SIMPATIA,32,Iustitia Europa,IUSTITIA_EUROPA,False
+3587,2026-11,simpatia,SIMPATIA,101,Adelante Andalucía,ADELANTE_ANDALUCIA,False
+3587,2026-11,simpatia,SIMPATIA,202,Teruel Existe,TERUEL_EXISTE,False
+3587,2026-11,simpatia,SIMPATIA,404,Aramés-Front Ampli,ARA_MES_FRONT_AMPLI,False
+3587,2026-11,simpatia,SIMPATIA,502,Nueva Canarias,NUEVA_CANARIAS,False
+3587,2026-11,simpatia,SIMPATIA,503,CCa,CC,False
+3587,2026-11,simpatia,SIMPATIA,506,Drago Canarias Verdes,DRAGO_CANARIAS_VERDES,False
+3587,2026-11,simpatia,SIMPATIA,507,Coalición Canaria-Municipalistas Primero Canarias,CC,False
+3587,2026-11,simpatia,SIMPATIA,508,"UPC (NC-BC-Podemos, IU, Sumar)",UPC,False
+3587,2026-11,simpatia,SIMPATIA,808,España Vaciada,ESPANA_VACIADA,False
+3587,2026-11,simpatia,SIMPATIA,901,ERC,ERC,False
+3587,2026-11,simpatia,SIMPATIA,902,Junts,JUNTS,False
+3587,2026-11,simpatia,SIMPATIA,904,CUP,CUP,False
+3587,2026-11,simpatia,SIMPATIA,912,Comuns Sumar,COMUNS_SUMAR,False
+3587,2026-11,simpatia,SIMPATIA,915,Aliança Catalana,ALIANCA_CATALANA,False
+3587,2026-11,simpatia,SIMPATIA,1001,Compromís,COMPROMIS,False
+3587,2026-11,simpatia,SIMPATIA,1004,Compromís: Front Valencià,COMPROMIS_PODEMOS_EUPV,False
+3587,2026-11,simpatia,SIMPATIA,1201,BNG,BNG,False
+3587,2026-11,simpatia,SIMPATIA,1301,Más Madrid,MAS_MADRID,False
+3587,2026-11,simpatia,SIMPATIA,1601,EAJ-PNV,PNV,False
+3587,2026-11,simpatia,SIMPATIA,1602,EH Bildu,EH_BILDU,False
+3587,2026-11,simpatia,SIMPATIA,8993,Algún partido/opción de izquierdas. La izquierda,OTROS_PARTIDOS_DE_IZQUIERDA,False
+3587,2026-11,simpatia,SIMPATIA,8994,Algún partido/opción de derechas. La derecha,OTROS_PARTIDOS_DE_DERECHA,False
+3587,2026-11,simpatia,SIMPATIA,8995,Otro partido,OTRO,False
+3587,2026-11,simpatia,SIMPATIA,9997,Ninguno,NINGUNO,False
+3587,2026-11,simpatia,SIMPATIA,9998,N.S.,NS,True
+3587,2026-11,simpatia,SIMPATIA,9999,N.C.,NC,True
+3587,2026-11,cercania,CERCANIA,1,PSOE,PSOE,False
+3587,2026-11,cercania,CERCANIA,2,PP,PP,False
+3587,2026-11,cercania,CERCANIA,3,VOX,VOX,False
+3587,2026-11,cercania,CERCANIA,4,Unidas Podemos,UNIDAS_PODEMOS,False
+3587,2026-11,cercania,CERCANIA,5,Ciudadanos,CS,False
+3587,2026-11,cercania,CERCANIA,6,PACMA,PACMA,False
+3587,2026-11,cercania,CERCANIA,7,Más País,MAS_PAIS,False
+3587,2026-11,cercania,CERCANIA,8,Podemos,PODEMOS,False
+3587,2026-11,cercania,CERCANIA,9,IU,IU,False
+3587,2026-11,cercania,CERCANIA,10,Los Verdes,LOS_VERDES,False
+3587,2026-11,cercania,CERCANIA,11,EQUO,VERDES_EQUO,False
+3587,2026-11,cercania,CERCANIA,12,Falange Española de las JONS,FALANGE_ESPANOLA_DE_LAS_JONS,False
+3587,2026-11,cercania,CERCANIA,13,Escaños en Blanco,ESCANOS_EN_BLANCO,False
+3587,2026-11,cercania,CERCANIA,15,Partido Libertario,PARTIDO_LIBERTARIO,False
+3587,2026-11,cercania,CERCANIA,16,Recortes Cero,RECORTES_CERO,False
+3587,2026-11,cercania,CERCANIA,17,Partido Feminista de España,PARTIDO_FEMINISTA_DE_ESPANA,False
+3587,2026-11,cercania,CERCANIA,19,PCPE,PCPE,False
+3587,2026-11,cercania,CERCANIA,21,Sumar,SUMAR,False
+3587,2026-11,cercania,CERCANIA,24,Partido Humanista,PARTIDO_HUMANISTA,False
+3587,2026-11,cercania,CERCANIA,27,Frente Obrero,FRENTE_OBRERO,False
+3587,2026-11,cercania,CERCANIA,28,Se Acabó la Fiesta,SALF,False
+3587,2026-11,cercania,CERCANIA,30,Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña),FRENTE_AMPLIO,False
+3587,2026-11,cercania,CERCANIA,31,Democracia 21,DEMOCRACIA_21,False
+3587,2026-11,cercania,CERCANIA,32,Iustitia Europa,IUSTITIA_EUROPA,False
+3587,2026-11,cercania,CERCANIA,33,PCTE,PCTE,False
+3587,2026-11,cercania,CERCANIA,82,Coalición PSOE-izquierdas,COALICION_PSOE_IZQUIERDAS,False
+3587,2026-11,cercania,CERCANIA,101,Adelante Andalucía,ADELANTE_ANDALUCIA,False
+3587,2026-11,cercania,CERCANIA,103,Por Andalucía,POR_ANDALUCIA,False
+3587,2026-11,cercania,CERCANIA,202,Teruel Existe,TERUEL_EXISTE,False
+3587,2026-11,cercania,CERCANIA,203,CHA,CHA,False
+3587,2026-11,cercania,CERCANIA,301,FAC,FAC,False
+3587,2026-11,cercania,CERCANIA,401,MÉS (PSM-Entesa),MES_PSM_ENTESA,False
+3587,2026-11,cercania,CERCANIA,403,MXME (Més per Menorca),MXME_MES_PER_MENORCA,False
+3587,2026-11,cercania,CERCANIA,404,Aramés-Front Ampli,ARA_MES_FRONT_AMPLI,False
+3587,2026-11,cercania,CERCANIA,503,CCa,CC,False
+3587,2026-11,cercania,CERCANIA,506,Drago Canarias Verdes,DRAGO_CANARIAS_VERDES,False
+3587,2026-11,cercania,CERCANIA,507,Coalición Canaria-Municipalistas Primero Canarias,CC,False
+3587,2026-11,cercania,CERCANIA,508,"UPC (NC-BC-Podemos, IU, Sumar)",UPC,False
+3587,2026-11,cercania,CERCANIA,808,España Vaciada,ESPANA_VACIADA,False
+3587,2026-11,cercania,CERCANIA,901,ERC,ERC,False
+3587,2026-11,cercania,CERCANIA,902,Junts,JUNTS,False
+3587,2026-11,cercania,CERCANIA,904,CUP,CUP,False
+3587,2026-11,cercania,CERCANIA,912,Comuns Sumar,COMUNS_SUMAR,False
+3587,2026-11,cercania,CERCANIA,915,Aliança Catalana,ALIANCA_CATALANA,False
+3587,2026-11,cercania,CERCANIA,916,Alhora,ALHORA,False
+3587,2026-11,cercania,CERCANIA,1001,Compromís,COMPROMIS,False
+3587,2026-11,cercania,CERCANIA,1004,Compromís: Front Valencià,COMPROMIS_PODEMOS_EUPV,False
+3587,2026-11,cercania,CERCANIA,1201,BNG,BNG,False
+3587,2026-11,cercania,CERCANIA,1301,Más Madrid,MAS_MADRID,False
+3587,2026-11,cercania,CERCANIA,1501,UPN,UPN,False
+3587,2026-11,cercania,CERCANIA,1502,Geroa Bai,GEROA_BAI,False
+3587,2026-11,cercania,CERCANIA,1601,EAJ-PNV,PNV,False
+3587,2026-11,cercania,CERCANIA,1602,EH Bildu,EH_BILDU,False
+3587,2026-11,cercania,CERCANIA,8993,Algún partido/opción de izquierdas. La izquierda,OTROS_PARTIDOS_DE_IZQUIERDA,False
+3587,2026-11,cercania,CERCANIA,8994,Algún partido/opción de derechas. La derecha,OTROS_PARTIDOS_DE_DERECHA,False
+3587,2026-11,cercania,CERCANIA,8995,Otro partido,OTRO,False
+3587,2026-11,cercania,CERCANIA,9997,Ninguno,NINGUNO,False
+3587,2026-11,cercania,CERCANIA,9998,N.S.,NS,True
+3587,2026-11,cercania,CERCANIA,9999,N.C.,NC,True
+3587,2026-11,recuerdo_voto,RECUERDO,1,PSOE,PSOE,False
+3587,2026-11,recuerdo_voto,RECUERDO,2,PP,PP,False
+3587,2026-11,recuerdo_voto,RECUERDO,3,VOX,VOX,False
+3587,2026-11,recuerdo_voto,RECUERDO,6,PACMA,PACMA,False
+3587,2026-11,recuerdo_voto,RECUERDO,21,Sumar,SUMAR,False
+3587,2026-11,recuerdo_voto,RECUERDO,503,CCa,CC,False
+3587,2026-11,recuerdo_voto,RECUERDO,901,ERC,ERC,False
+3587,2026-11,recuerdo_voto,RECUERDO,902,Junts,JUNTS,False
+3587,2026-11,recuerdo_voto,RECUERDO,1201,BNG,BNG,False
+3587,2026-11,recuerdo_voto,RECUERDO,1501,UPN,UPN,False
+3587,2026-11,recuerdo_voto,RECUERDO,1601,EAJ-PNV,PNV,False
+3587,2026-11,recuerdo_voto,RECUERDO,1602,EH Bildu,EH_BILDU,False
+3587,2026-11,recuerdo_voto,RECUERDO,8995,Otro partido,OTRO,False
+3587,2026-11,recuerdo_voto,RECUERDO,8996,En blanco,BLANCO,False
+3587,2026-11,recuerdo_voto,RECUERDO,9977,Nulo,NULO,False
+3587,2026-11,recuerdo_voto,RECUERDO,9995,No tenía edad,NO_TENIA_EDAD,False
+3587,2026-11,recuerdo_voto,RECUERDO,9996,No tenía derecho a voto,SIN_DERECHO_VOTO,False
+3587,2026-11,recuerdo_voto,RECUERDO,9997,No votó,NO_VOTO,False
+3587,2026-11,recuerdo_voto,RECUERDO,9998,N.R.,NR,True
+3587,2026-11,recuerdo_voto,RECUERDO,9999,N.C.,NC,True
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,0,N.P.,NP,True
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,1,PSOE,PSOE,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,2,PP,PP,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,3,VOX,VOX,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,6,PACMA,PACMA,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,21,Sumar,SUMAR,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,503,CCa,CC,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,901,ERC,ERC,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,902,Junts,JUNTS,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,1201,BNG,BNG,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,1501,UPN,UPN,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,1601,EAJ-PNV,PNV,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,1602,EH Bildu,EH_BILDU,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,8995,Otro partido,OTRO,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,8996,En blanco,BLANCO,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,9977,Voto nulo,NULO,False
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,9998,N.R.,NR,True
+3587,2026-11,recuerdo_votantes_r,RECUVOTOGR,9999,N.C.,NC,True

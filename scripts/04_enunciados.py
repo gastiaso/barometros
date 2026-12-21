@@ -21,6 +21,10 @@ SIN_PREGUNTA = {"ccaa", "provincia", "tamuni", "tipo_telefono", "peso", "peso_cc
 VAR_PREGUNTA = {"recuerdo_voto": lambda r, s: "RECUVOTOG"}
 MISMA_PREGUNTA = {"prob_esp_2": "prob_esp_1", "prob_esp_3": "prob_esp_1",
                   "prob_per_2": "prob_per_1", "prob_per_3": "prob_per_1"}
+# Enunciados de un solo estudio, distintos de los demás y comprobados en el cuestionario: no son una extracción dudosa.
+# 3587 (nov-2026): enunciado preelectoral de las generales del 29 de noviembre (R43). En 3410 y 3413 no hizo falta
+# anotarlo porque los estudios de antes y de después tienen enunciados distintos entre sí.
+ENUNCIADOS_COMPROBADOS = {("intencion_voto", "3587")}
 
 
 def norm_q(t):
@@ -102,6 +106,8 @@ for cid, xs in by.items():
             continue
         prev_v = next((y["version"] for y in reversed(xs[:i]) if y["version"] is not None and y["calidad"] == "ok"), None)
         next_v = next((y["version"] for y in xs[i + 1:] if y["version"] is not None), None)
+        if (cid, x["estudio"]) in ENUNCIADOS_COMPROBADOS:
+            continue
         if cnt[x["version"]] == 1 and sim(x["_n"], versions[modal][0]) < 0.8 and (prev_v == next_v or next_v is None):
             x["calidad"] = "dudosa (texto de otra pregunta o filtro)"
             x["version"] = prev_v if prev_v is not None else modal

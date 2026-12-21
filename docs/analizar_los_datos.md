@@ -272,7 +272,7 @@ Con `peso`, sobre el total. La columna «Debe dar» es lo que dan las funciones 
 | Zapatero, media (0-10) | oct-2007 (2735) | `media(d, "lider_jose_luis_rodriguez_zapatero")` | 4,92 | 4,92 |
 | Sánchez, media (1-10) | abr-2020 (3279) | `media(d, "lider_pedro_sanchez")` | 4,96 | 5,0 |
 
-Si una no cuadra a la centésima, algo está mal en el cálculo: la base, el peso o las menciones. Además, cada publicación compara 1.262 cifras de 2021-2026 con las del CIS ([`inventario/referencias_cis.csv`](../inventario/referencias_cis.csv); no incluye problemas). Las de 2006-2020 se cotejaron una vez con las marginales del CIS, como explica la documentación técnica.
+Si una no cuadra a la centésima, algo está mal en el cálculo: la base, el peso o las menciones. Además, cada publicación compara 1.364 cifras de 2021-2026 con las del CIS ([`inventario/referencias_cis.csv`](../inventario/referencias_cis.csv); de problemas, solo la primera mención de la vivienda en noviembre de 2026). Las de 2006-2020 se cotejaron una vez con las marginales del CIS, como explica la documentación técnica.
 
 ## Cómo citarlo
 

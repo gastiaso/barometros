@@ -8,6 +8,10 @@ Escribe estimacion/cotejo_estimacion_cis.csv (una fila por candidatura) e imprim
 import csv, os, re, subprocess, sys
 
 NUM = re.compile(r"(?<![\w±])(\d{1,2}(?:,\d{1,2})?)(?![\w,])")
+# cabecera de la tabla: «Voto directo» en una línea o, desde nov-2026 (3587), partida: «Voto» / «directo en» / «la encuesta»
+CABECERA = re.compile(r"Voto directo|^\s*directo en\b")
+# lo que no es ni etiqueta ni cifra de la tabla: el margen de error («±1,0») y, desde nov-2026, el intervalo («33,7 – 35,1»)
+SOBRA = re.compile(r"±\s*\d+(,\d+)?|\d+,\d+\s+[–-]\s+\d+,\d+")
 FIN = re.compile(r"^\s*(Voto nulo|Abstención|No sabe|No contesta|\(N\))")
 
 
@@ -15,14 +19,14 @@ def tabla(pdf):
     t = subprocess.run(["pdftotext", "-layout", pdf, "-"], capture_output=True, text=True, check=True).stdout
     lineas = t.splitlines()
     # cabecera de la tabla: la línea que acaba en «válido)», justo después de «Voto directo»
-    ini = next(i for i, l in enumerate(lineas) if "válido)" in l and any("Voto directo" in x for x in lineas[max(0, i - 10):i]))
+    ini = next(i for i, l in enumerate(lineas) if "válido)" in l and any(CABECERA.search(x) for x in lineas[max(0, i - 10):i]))
     filas, pendiente, suelto = [], "", None
     for l in lineas[ini + 1:]:
         if FIN.match(l):
             break
         if not l.strip() or re.match(r"^\s*(censo\)|\(en % sobre)", l):
             continue
-        sin_margen = re.sub(r"±\s*\d+(,\d+)?", " ", l)
+        sin_margen = SOBRA.sub(" ", l.replace("Democracia 21", "Democracia XXI"))   # el 21 no es una cifra
         nums = NUM.findall(sin_margen)
         texto = NUM.sub(" ", sin_margen).strip()
         if len(nums) == 1 and not texto:           # cifra suelta (el voto directo, desplazado a la línea anterior)
@@ -30,7 +34,7 @@ def tabla(pdf):
             continue
         if len(nums) >= 2 or (len(nums) == 1 and suelto is not None):
             etiqueta = re.sub(r"\s+", " ", (pendiente + " " + texto).strip())
-            filas.append([etiqueta, float(nums[-1].replace(",", "."))])
+            filas.append([etiqueta.replace("Democracia XXI", "Democracia 21"), float(nums[-1].replace(",", "."))])
             pendiente, suelto = "", None
         elif filas and texto.startswith("(") and not nums and pendiente == "":
             filas[-1][0] += " " + texto          # resto de una etiqueta de varias líneas

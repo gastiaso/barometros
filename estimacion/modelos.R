@@ -33,6 +33,11 @@ d <- read_parquet("datos/publicacion/microdatos.parquet") |>
 # - Jun a dic-2023 (23J y hasta la salida de Podemos del grupo): Podemos, Unidas Podemos, IU, Más País y Compromís dentro de Sumar.
 # - Desde ene-2024: IU, Más País y Compromís dentro de Sumar; Podemos por separado.
 # - Comuns Sumar y, desde oct-2026, Frente Amplio, dentro de Sumar (el CIS publica «SUMAR / Frente Amplio»).
+# - Desde nov-2026, también dentro de Sumar las candidaturas territoriales en las que está ese espacio: Ara Més-Front
+#   Ampli, Unidad del Pueblo Canario y Compromís: Front Valencià. El CIS las publica en filas aparte de Frente Amplio;
+#   scripts/07_estimacion.R suma esas filas para comparar.
+# - UPN-PP (Navarra, desde nov-2026), dentro del PP, como en la nota del CIS (18,2 % = 18,05 del PP + 0,17 de UPN-PP).
+#   Navarra Suma (2019) sigue con UPN.
 agrupar <- function(x, mes) {
   x <- dplyr::recode(x, EN_COMU_PODEM = "UNIDAS_PODEMOS", EN_COMUN_UP = "UNIDAS_PODEMOS", MES_COMPROMIS = "COMPROMIS",
                      NA_SUMA = "UPN", CCA_NC = "CC")
@@ -45,6 +50,8 @@ agrupar <- function(x, mes) {
   x[despues & x %in% c("IU", "MAS_PAIS", "COMPROMIS")] <- "SUMAR"
   x[despues & x %in% "UNIDAS_PODEMOS"] <- "PODEMOS"
   x[x %in% c("COMUNS_SUMAR", "FRENTE_AMPLIO")] <- "SUMAR"
+  x[mes >= "2026-11" & x %in% c("ARA_MES_FRONT_AMPLI", "UPC", "COMPROMIS_PODEMOS_EUPV")] <- "SUMAR"
+  x[mes >= "2026-11" & x %in% "UPN_PP"] <- "PP"
   x
 }
 d <- d |> mutate(across(c(intencion_voto, voto_simpatia, cercania, recuerdo_voto), \(x) agrupar(x, mes)))

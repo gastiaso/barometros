@@ -216,6 +216,30 @@ NOTAS_PARTIDOS.update({
     "PA": "Partido Andalucista: «PA», «PA (Partido Andalucista)» y «Partido Andalucista».",
 })
 NOTAS_PARTIDOS["NA_SUMA"] += " Incluye «UPN (NA+)», «NA+ (UPN)» y «UPN (Navarra Suma)» (2019-2020)."
+# Candidaturas de las generales de noviembre de 2026 (desde 3587) con otro rótulo o con dos grafías.
+MANUAL_PARTIDOS.update({
+    "frente amplio cha fa en aragon y comuns fa en cataluna": "FRENTE_AMPLIO",
+    "coalicion canaria municipalistas primero canarias": "CC",
+    "compromis front valencia": "COMPROMIS_PODEMOS_EUPV", "upn pp": "UPN_PP",
+    "arames front ampli": "ARA_MES_FRONT_AMPLI", "ara mes front ampli": "ARA_MES_FRONT_AMPLI",
+    "upc nc bc podemos iu sumar": "UPC", "upc unidad del pueblo canario": "UPC",
+    # respuestas sin partido concreto (códigos 8993 y 8994, ya en las listas de jul- a dic-2023); la segunda redacción
+    # es la de CERCANIAR
+    "algun partido opcion de izquierdas la izquierda": "OTROS_PARTIDOS_DE_IZQUIERDA",
+    "otros partidos de izquierda la izquierda": "OTROS_PARTIDOS_DE_IZQUIERDA",
+    "algun partido opcion de derechas la derecha": "OTROS_PARTIDOS_DE_DERECHA",
+    "otros partidos de derecha la derecha": "OTROS_PARTIDOS_DE_DERECHA",
+})
+NOTAS_PARTIDOS.update({
+    "FRENTE_AMPLIO": "Código 30: «Frente Amplio» en oct-2026 y «Frente Amplio (CHA-FA en Aragón y Comuns-FA en Cataluña)» desde nov-2026.",
+    "ARA_MES_FRONT_AMPLI": "Código 404: «Aramés-Front Ampli» y, en VOTOSIMG, «Ara Més-Front Ampli». El cuestionario de 3587 lo describe como «Ara Més + Mov. Sumar».",
+    "COMPROMIS_PODEMOS_EUPV": "Código 1004: «Compromís-Podemos-EUPV» y, desde nov-2026, también «Compromís: Front Valencià», que el cuestionario de 3587 define como «Més Compromís, Podemos». En 3587, INTENCIONGR y VOTOSIMG suman ahí, en la Comunitat Valenciana, las menciones a Frente Amplio y a Podemos.",
+    "UPN_PP": "Coalición de UPN y PP en Navarra en las generales de noviembre de 2026 (código 1501). En 3587, INTENCIONGR la etiqueta «UPN» y suma a quien dice «PP» en Navarra: 33 entrevistas, 26 con «PP» y 7 con «UPN-PP». En cercanía y en el recuerdo de 2023, «UPN» sigue siendo UPN.",
+    "UPC": "Unidad del Pueblo Canario, código 508: «UPC (NC-BC-Podemos, IU, Sumar)» y, en VOTOSIMG, «UPC (Unidad del Pueblo Canario)». El cuestionario de 3587 lo describe como «Nueva Canarias-Bloque Canarista + Podemos + IU + Sumar».",
+    "OTROS_PARTIDOS_DE_IZQUIERDA": "Respuesta sin partido concreto, código 8993: «Otros partidos de izquierda» de jul- a dic-2023 y «Algún partido/opción de izquierdas. La izquierda» en nov-2026.",
+    "OTROS_PARTIDOS_DE_DERECHA": "Respuesta sin partido concreto, código 8994: «Otros partidos de derecha» de jul- a dic-2023 y «Algún partido/opción de derechas. La derecha» en nov-2026.",
+})
+NOTAS_PARTIDOS["CC"] += " Desde nov-2026 incluye «Coalición Canaria-Municipalistas Primero Canarias» (código 507)."
 
 
 def no_respuesta(etiqueta, codigo):
@@ -235,6 +259,8 @@ def no_respuesta(etiqueta, codigo):
     return "NC"
 
 
+# Etiqueta que en un estudio y una pregunta designa otra candidatura: (estudio, concepto, etiqueta) -> partido.
+EXCEPCIONES_PARTIDO = {("3587", "intencion_voto_r", "upn"): "UPN_PP"}   # ver NOTAS_PARTIDOS["UPN_PP"]
 REGIONALES_PSOE = r"^(psc|pspv|psdeg|psib|psn)"
 mpart = {}
 pe = rd("partidos_etiquetas.csv")
@@ -260,6 +286,7 @@ for r in listas:
         continue
     nr = r["es_no_respuesta"] == "True"
     pid = mpart.get(r["etiqueta_norm"]) if not nr else no_respuesta(r["etiqueta"], r["codigo"])
+    pid = EXCEPCIONES_PARTIDO.get((r["estudio"], r["concepto"], r["etiqueta_norm"]), pid)
     if r["concepto"] == "voto_simpatia" and pid in ("NO_VOTARIA", "NINGUNO"):
         pid = "NO_VOTA_NINGUNO"      # VOTOSIMG: el código x997 pasa de «No votaría» a «Ninguno» en may-2024 (misma categoría)
     mp.append({"estudio": r["estudio"], "mes": r["mes"], "concepto": r["concepto"], "variable": r["variable"],
@@ -333,6 +360,10 @@ NOTAS_ETIQUETAS = {
 # Los identificadores (PROB_001…) se ordenan por el código que usaban en 2021-2026 (desde 3307), para que no cambien
 # al ampliar la serie hacia atrás; las categorías que solo existen antes van detrás.
 PRIMER_ESTUDIO_SERIE_2021 = 3307
+# Por lo mismo, lo que aparece por primera vez después de este estudio (el último de la v2026-10) toma los números
+# siguientes, por orden de aparición: en 3587 el CIS da los códigos 16 y 17 a dos candidatos y, sin esto, todos los
+# identificadores desde CAND_017 cambiarían de persona.
+ULTIMO_ESTUDIO_NUMERADO = 3582
 NOTAS_PROBLEMAS = {
     "33": "El código 33 amplía su alcance en mar-2022: de «Los recortes» a «La falta de servicios públicos. Los recortes» (dic-2025: «La falta de recursos para los servicios públicos…»).",
     "73": "Categoría «Catástrofes naturales»: el ejemplo cambia de «el volcán de La Palma» a «crisis de la DANA» en nov-2024.",
@@ -342,17 +373,22 @@ NOTAS_PROBLEMAS = {
 def agrupa(lista, conceptos):
     """Une etiquetas en categorías armonizadas: por similitud de etiqueta y, en problemas, por código estable
     (salvo los códigos de SPLIT_CODIGOS). Unión-búsqueda sobre etiquetas normalizadas."""
+    num = lambda c: int(c) if c.lstrip("-").isdigit() else 9999
     labs, last = collections.OrderedDict(), {}
     by_code = collections.defaultdict(set)          # código -> etiquetas que se unen por código
     codes_of = collections.defaultdict(set)         # etiqueta -> códigos (para ordenar), en 2021-2026 o en todo
     codes_old = collections.defaultdict(set)
+    codes_new = collections.defaultdict(set)        # (estudio, código) posteriores a ULTIMO_ESTUDIO_NUMERADO
     for r in listas:
         if r["lista"] == lista and r["concepto"] in conceptos and r["es_no_respuesta"] != "True":
             labs.setdefault(r["etiqueta_norm"], r["etiqueta"])
             if r["mes"] >= last.get(r["etiqueta_norm"], ("", ""))[0]:
                 last[r["etiqueta_norm"]] = (r["mes"], r["etiqueta"])
             e, c = int(r["estudio"]), r["codigo"]
-            (codes_of if e >= PRIMER_ESTUDIO_SERIE_2021 else codes_old)[r["etiqueta_norm"]].add(c)
+            if e > ULTIMO_ESTUDIO_NUMERADO:
+                codes_new[r["etiqueta_norm"]].add((e, num(c)))
+            else:
+                (codes_of if e >= PRIMER_ESTUDIO_SERIE_2021 else codes_old)[r["etiqueta_norm"]].add(c)
             by_code[clave_codigo(r["estudio"], c, r["concepto"][:8]) if lista == "problemas" else c].add(r["etiqueta_norm"])
     parent = {k: k for k in labs}
     def find(x):
@@ -380,10 +416,12 @@ def agrupa(lista, conceptos):
     for k in keys:
         groups[find(k)].append(k)
     ids = {}
-    num = lambda c: int(c) if c.lstrip("-").isdigit() else 9999
     def orden(g):
         actuales = [num(c) for m in g[1] for c in codes_of[m]]
-        return (0, min(actuales)) if actuales else (1, min(num(c) for m in g[1] for c in codes_old[m]), g[0])
+        if actuales:
+            return (0, min(actuales))
+        antiguos = [num(c) for m in g[1] for c in codes_old[m]]
+        return (1, min(antiguos), g[0]) if antiguos else (2, *min(x for m in g[1] for x in codes_new[m]), g[0])
     for i, (root, members) in enumerate(sorted(groups.items(), key=orden)):
         base = max((last[m] for m in members))[1]          # etiqueta más reciente
         nota = " ".join(sorted(({NOTAS_PROBLEMAS.get(c, "") for m in members for c in codes_of[m]}

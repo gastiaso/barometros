@@ -295,6 +295,8 @@ ccaa,1,3292,2020-09,18,Ceuta (Ciudad autónoma de),Ceuta (Ciudad Autónoma de),1
 ccaa,1,3292,2020-09,19,Melilla (Ciudad autónoma de),Melilla (Ciudad Autónoma de),19,1,variante de etiqueta
 ccaa,1,3567,2026-06,18,Ceuta (Ciudad autónoma de),Ceuta (Ciudad Autónoma de),18,1,variante de etiqueta
 ccaa,1,3567,2026-06,19,Melilla (Ciudad autónoma de),Melilla (Ciudad Autónoma de),19,1,variante de etiqueta
+ccaa,1,3587,2026-11,18,Ceuta (Ciudad autónoma de),Ceuta (Ciudad Autónoma de),18,1,variante de etiqueta
+ccaa,1,3587,2026-11,19,Melilla (Ciudad autónoma de),Melilla (Ciudad Autónoma de),19,1,variante de etiqueta
 clase_social,1,3271,2020-01,7,Infraclase,Infraclase,10007,1,categoría ausente en el estudio de referencia
 clase_social,1,3277,2020-03,7,Infraclase,Infraclase,10007,1,categoría ausente en el estudio de referencia
 clase_social,1,3281,2020-05,7,Infraclase,Infraclase,10007,1,categoría ausente en el estudio de referencia
@@ -2577,6 +2579,12 @@ nivel_estudios,3,3571,2026-07,6,"Bachillerato (Bachillerato LOGSE, BUP, Bachille
 nivel_estudios,3,3571,2026-07,7,"FP de Grado Superior (ciclo/módulo FP Gr. sup. Artes. FP II, Bach. Lab. Sup., Maestría ind., Gr. Med. conservatorio)","FP de Grado Superior (ciclo/módulo formativo de FP (grado superior) de Artes Plásticas, Diseño, Música y Danza, Deporte, FP II, Bachillerato Laboral Superior, Maestría industrial, perito/a mercantil; Secretariado de 2º grado; Grado Medio conservator",7,0.41,variante de etiqueta
 nivel_estudios,3,3571,2026-07,9,"Diplomatura (diplomaturas oficiales, no los tres primeros años de una licenciatura o grado)","Diplomatura (ATENCIÓN: sólo diplomaturas oficiales, no codificar aquí los tres primeros años de una licenciatura o grado con mayor duración)",9,0.65,variante de etiqueta
 nivel_estudios,3,3571,2026-07,11,Licenciatura (titulaciones con equivalencia oficial: 2º ciclo INEF; Danza y Arte Dramático; Grado Sup. de Música),Licenciatura (titulaciones con equivalencia oficial: 2º ciclo INEF; Danza y Arte Dramático (desde 1992); Grado Superior de Música),11,0.87,variante de etiqueta
+nivel_estudios,3,3587,2026-11,3,FP Básica (FPB). Cualificación profesional grado inicial (FP grado inicial). PCPI (Programas de Cualificación Profesiona,"FP Básica (FPB). Cualificación profesional grado inicial (FP grado inicial). PCPI (Programas de Cualificación Profesional Inicial, que no precisan de titulación académica de la primera etapa de secundaria para su realización). Programas de Garantía",3,0.47,variante de etiqueta
+nivel_estudios,3,3587,2026-11,5,"FP de Grado Medio (ciclo/módulo formativo de FP (grado medio), de Artes Plásticas y Diseño, Música y Danza, enseñanzas d","FP de Grado Medio (ciclo/módulo formativo de FP (grado medio), de Artes Plásticas y Diseño, Música y Danza, enseñanzas deportivas, FP I, Bachiller Laboral Elemental. Oficialía Industrial; Bachillerato Comercial)",5,0.57,variante de etiqueta
+nivel_estudios,3,3587,2026-11,6,"Bachillerato (Bachillerato LOGSE, BUP, Bachillerato Superior (6º), Bachillerato Universitario (7º), incluidos COU y PREU","Bachillerato (Bachillerato LOGSE, BUP, Bachillerato Superior (6º), Bachillerato Universitario (7º), incluidos COU y PREU)",6,1,variante de etiqueta
+nivel_estudios,3,3587,2026-11,7,"FP de Grado Superior (ciclo/módulo formativo de FP (grado superior) de Artes Plásticas, Diseño, Música y Danza, Deporte,","FP de Grado Superior (ciclo/módulo formativo de FP (grado superior) de Artes Plásticas, Diseño, Música y Danza, Deporte, FP II, Bachillerato Laboral Superior, Maestría industrial, perito/a mercantil; Secretariado de 2º grado; Grado Medio conservator",7,0.48,variante de etiqueta
+nivel_estudios,3,3587,2026-11,9,"Diplomatura (ATENCIÓN: sólo diplomaturas oficiales, no codificar aquí los tres primeros años de una licenciatura o grado","Diplomatura (ATENCIÓN: sólo diplomaturas oficiales, no codificar aquí los tres primeros años de una licenciatura o grado con mayor duración)",9,0.86,variante de etiqueta
+nivel_estudios,3,3587,2026-11,11,Licenciatura (titulaciones con equivalencia oficial: 2º ciclo INEF; Danza y Arte Dramático (desde 1992); Grado Superior,Licenciatura (titulaciones con equivalencia oficial: 2º ciclo INEF; Danza y Arte Dramático (desde 1992); Grado Superior de Música),11,0.92,variante de etiqueta
 ocupacion_r,1,3318,2021-04,5,Trabajadores/as de los servicios y vendedores/as de comercio,Trabajadores/as de los servicios y vendedores/as de comercios y mercados,5,0.83,variante de etiqueta
 ocupacion_r,1,3318,2021-04,6,"Agricultores/as y trabajadores/as agropecuarios/as, forestal","Agricultores/as y trabajadores/as agropecuarios/as, forestales y pesqueros/as",6,0.78,variante de etiqueta
 ocupacion_r,1,3322,2021-05,5,Trabajadores/as de los servicios y vendedores/as de comercio,Trabajadores/as de los servicios y vendedores/as de comercios y mercados,5,0.83,variante de etiqueta
@@ -3532,6 +3540,7 @@ provincia,1,3219,2018-07,7,Illes Balears,Balears (Illes),7,0.38,variante de etiq
 provincia,1,3252,2019-06,7,Illes Balears,Balears (Illes),7,0.38,variante de etiqueta
 provincia,1,3292,2020-09,7,Illes Balears,Balears (Illes),7,0.38,variante de etiqueta
 provincia,1,3567,2026-06,7,Illes Balears,Balears (Illes),7,0.38,variante de etiqueta
+provincia,1,3587,2026-11,7,Illes Balears,Balears (Illes),7,0.38,variante de etiqueta
 religiosidad,1,2636,2006-03,1,Católico,Católico/a,1,0.8,variante de etiqueta
 religiosidad,1,2636,2006-03,2,Creyente otra religión,Creyente de otra religión,2,0.88,variante de etiqueta
 religiosidad,1,2636,2006-03,4,Ateo,Ateo/a,4,0.67,variante de etiqueta

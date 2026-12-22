@@ -59,9 +59,12 @@ vector_de <- function(df, col, escala = 10) {
 }
 est <- lapply(setNames(orden_p$partido, orden_p$partido), \(p) vector_de(filter(rej, partido == p), "est"))
 me <- lapply(setNames(orden_p$partido, orden_p$partido), \(p) vector_de(filter(rej, partido == p), "me"))
-# CIS: misma agrupación de candidaturas que los modelos
+# CIS: misma agrupación de candidaturas que los modelos (agrupar() en estimacion/modelos.R). Desde nov-2026 el CIS da en
+# filas aparte Frente Amplio, Compromís: Front Valencià, UPC y Ara Més-Front Ampli, que los modelos suman en Sumar.
 agr <- c(EN_COMU_PODEM = "UNIDAS_PODEMOS", EN_COMUN_UP = "UNIDAS_PODEMOS", MES_COMPROMIS = "COMPROMIS", NA_SUMA = "UPN", CCA_NC = "CC")
-cis_p <- cis |> mutate(partido = coalesce(unname(agr[partido]), partido)) |> group_by(estudio, mes, partido) |>
+ESPACIO_SUMAR_NOV26 <- c("FRENTE_AMPLIO", "ARA_MES_FRONT_AMPLI", "UPC", "COMPROMIS_PODEMOS_EUPV")
+cis_p <- cis |> mutate(partido = coalesce(unname(agr[partido]), partido),
+                       partido = if_else(mes >= "2026-11" & partido %in% ESPACIO_SUMAR_NOV26, "SUMAR", partido)) |> group_by(estudio, mes, partido) |>
   summarise(est = sum(estimacion), .groups = "drop") |> filter(mes %in% meses)
 cis_v <- lapply(setNames(unique(cis_p$partido), unique(cis_p$partido)), \(p) {
   x <- filter(cis_p, partido == p); v <- rep(NA_integer_, length(meses)); v[match(x$mes, meses)] <- as.integer(round(x$est * 10)); v

@@ -1,4 +1,4 @@
-"""Borrador de crosswalk concepto x estudio para los barómetros CIS (mar 2006 - oct 2026).
+"""Borrador de crosswalk concepto x estudio para los barómetros CIS (mar 2006 - nov 2026).
 
 Lee los .sav extraídos y genera, en OUT:
   conceptos.csv                 especificación de conceptos y reglas de emparejamiento

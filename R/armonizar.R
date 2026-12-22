@@ -75,6 +75,11 @@ leer_estudio <- function(estudio, ruta, insumos) {
 # Etiqueta canónica de las variables cerradas. Dentro de cada tramo se toma como referencia el último estudio:
 # una etiqueta se lleva a la de referencia si coincide normalizada o si, con el mismo código, es una variante
 # cosmética. Si no, se conserva la propia y queda en el registro para revisión.
+# Las etiquetas ya publicadas no cambian con cada barómetro: la referencia es el último estudio de cada tramo hasta
+# REFERENCIA_HASTA (el último de la v2026-10), no uno posterior. En 3587 el .sav corta a 120 caracteres las del nivel de
+# estudios y escribe de otra forma Ceuta, Melilla y Baleares, que son claves del mapa y de los paneles guardados. Un
+# tramo que empiece después toma su último estudio, y una categoría que aparezca después conserva su etiqueta.
+REFERENCIA_HASTA <- "2026-10"
 canon_cerradas <- function(lecturas, insumos) {
   dic <- purrr::map(lecturas, "dic") |> purrr::list_rbind() |>
     dplyr::filter(concepto %in% CONCEPTOS_CERRADOS, !is.na(codigo))
@@ -83,7 +88,7 @@ canon_cerradas <- function(lecturas, insumos) {
   sust <- dplyr::filter(dic, !nr)
   ref <- sust |>
     dplyr::group_by(concepto, tramo) |>
-    dplyr::filter(mes == max(mes)) |>
+    dplyr::filter(mes == if (any(mes <= REFERENCIA_HASTA)) max(mes[mes <= REFERENCIA_HASTA]) else max(mes)) |>
     dplyr::distinct(concepto, tramo, codigo, etiqueta_ref = etiqueta) |>
     dplyr::ungroup()
   sust <- sust |>

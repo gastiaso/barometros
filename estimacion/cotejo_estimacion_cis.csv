@@ -1068,3 +1068,22 @@ estudio,mes,partido,etiqueta_cis,estimacion,etiqueta_pdf,estimacion_pdf,coincide
 3582,2026-10,UPN,UPN,0.1,UPN***,0.1,True
 3582,2026-10,OTRO,Otros partidos,7.9,Otros partidos,7.9,True
 3582,2026-10,BLANCO,En blanco,0.3,En blanco,0.3,True
+3587,2026-11,PSOE,PSOE,34.4,PSOE,34.4,True
+3587,2026-11,PP,PP,24.7,PP,24.7,True
+3587,2026-11,VOX,VOX,15.6,VOX,15.6,True
+3587,2026-11,FRENTE_AMPLIO,Frente Amplio,5.7,Frente Amplio,5.7,True
+3587,2026-11,ERC,ERC-Podemos,2.7,ERC-Podemos **,2.7,True
+3587,2026-11,EH_BILDU,EH-Bildu,1.8,EH-Bildu,1.8,True
+3587,2026-11,COMPROMIS_PODEMOS_EUPV,Compromís: Front Valencià,1.8,Compromís: Front Valencià,1.8,True
+3587,2026-11,SALF,Se Acabó la Fiesta,1.8,Se Acabó la Fiesta,1.8,True
+3587,2026-11,ADELANTE_ANDALUCIA,Adelante Andalucía,1.7,Adelante Andalucía,1.7,True
+3587,2026-11,BNG,BNG,1.1,BNG,1.1,True
+3587,2026-11,JUNTS,Junts,1.0,Junts,1.0,True
+3587,2026-11,PODEMOS,Podemos,0.8,Podemos,0.8,True
+3587,2026-11,PNV,EAJ-PNV,0.7,EAJ-PNV,0.7,True
+3587,2026-11,UPC,UPC (Unidad del Pueblo Canario),0.4,UPC (Unidad del Pueblo Canario),0.4,True
+3587,2026-11,ARA_MES_FRONT_AMPLI,Aramés-Front Ampli,0.3,Aramés-Front Ampli,0.3,True
+3587,2026-11,CC,CC-Municipalistas Primero Canarias,0.3,CC-Municipalistas Primero Canarias,0.3,True
+3587,2026-11,DEMOCRACIA_21,Democracia 21,0.1,Democracia 21,0.1,True
+3587,2026-11,OTRO,Otros partidos,4.4,Otros partidos,4.4,True
+3587,2026-11,BLANCO,En blanco,0.7,En blanco -,0.7,True

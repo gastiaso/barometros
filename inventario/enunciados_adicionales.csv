@@ -1,6 +1,6 @@
 concepto,version,desde,hasta,n_estudios,enunciado
-intencion_voto_r,1,2021-01,2026-10,,"Misma pregunta que la intención directa de voto, con la agrupación de partidos que publica el CIS (variable INTENCIONGR)."
-voto_simpatia,1,2021-01,2026-10,,"Recodificación del CIS (VOTOSIMG): la intención directa de voto y, para quien no declara intención, el partido por el que siente más simpatía."
+intencion_voto_r,1,2021-01,2026-11,,"Misma pregunta que la intención directa de voto, con la agrupación de partidos que publica el CIS (variable INTENCIONGR)."
+voto_simpatia,1,2021-01,2026-11,,"Recodificación del CIS (VOTOSIMG): la intención directa de voto y, para quien no declara intención, el partido por el que siente más simpatía."
 lideres,1,2021-01,2021-03,,"«¿Y qué valoración le merece cada uno/a de los/as siguientes políticos/as? Puntúelos/as de 1 a 10, sabiendo que el 1 significa que lo/a valora “muy mal” y el 10 que lo/a valora “muy bien”». Sin pregunta previa de conocimiento: «No conoce» es una respuesta más."
 lideres,2,2021-04,2022-08,,"Pregunta previa: «A continuación, voy a mencionarle los nombres de algunos/as líderes políticos/as y nos gustaría que nos dijera si los conoce». A quien conoce a cada líder: «¿Y qué valoración le merece cada uno/a de ellos/as? Puntúelos/as de 1 a 10, sabiendo que el 1 significa que lo/a valora “muy mal” y el 10 que lo/a valora “muy bien”»."
 lideres,1,2022-09,2022-10,,"Como en la versión 1: sin pregunta previa de conocimiento."

@@ -184,6 +184,105 @@ estudio,indicador,valor,tolerancia,fuente,calculado,ok
 3582,pct:ingresos_hogar:NC,2,0.051,Avance de resultados 3582 (oct-2026) (P.35),2.0267020261249957,TRUE
 3307,media:lider_pedro_sanchez,4.3,0.051,Marginales 3307 (P.25; un decimal),4.331250359965634,TRUE
 3307,media:ministro_margarita_robles,5.1,0.051,Marginales 3307 (P.20; un decimal),5.055794914890389,TRUE
+3587,pct:prob_esp_1:PROB_007,33.3,0.051,"Avance de resultados 3587 (nov-2026) (P.6R, primer problema)",33.295339926749435,TRUE
+3587,pct:prob_per_1:PROB_007,15.1,0.051,"Avance de resultados 3587 (nov-2026) (P.7R, primer problema)",15.149359890716942,TRUE
+3587,pct:eco_esp:Muy buena,2.6,0.051,Avance de resultados 3587 (nov-2026) (P.5),2.625531860735486,TRUE
+3587,pct:eco_esp:Buena,30.8,0.051,Avance de resultados 3587 (nov-2026) (P.5),30.758177379715335,TRUE
+3587,pct:eco_esp:Regular,5.4,0.051,Avance de resultados 3587 (nov-2026) (P.5),5.37705626497289,TRUE
+3587,pct:eco_esp:Mala,39.2,0.051,Avance de resultados 3587 (nov-2026) (P.5),39.16139847785025,TRUE
+3587,pct:eco_esp:Muy mala,20.6,0.051,Avance de resultados 3587 (nov-2026) (P.5),20.58149992981391,TRUE
+3587,pct:eco_per:Muy buena,3.2,0.051,Avance de resultados 3587 (nov-2026) (P.4),3.200475653517145,TRUE
+3587,pct:eco_per:Buena,62.8,0.051,Avance de resultados 3587 (nov-2026) (P.4),62.78413568435421,TRUE
+3587,pct:eco_per:Regular,9.4,0.051,Avance de resultados 3587 (nov-2026) (P.4),9.365698036379579,TRUE
+3587,pct:eco_per:Mala,18.9,0.051,Avance de resultados 3587 (nov-2026) (P.4),18.912240500893745,TRUE
+3587,pct:eco_per:Muy mala,5.2,0.051,Avance de resultados 3587 (nov-2026) (P.4),5.2410751718703485,TRUE
+3587,pct:pref_presidente:CAND_001,31.6,0.051,Avance de resultados 3587 (nov-2026) (P.8R),31.602358190411827,TRUE
+3587,pct:pref_presidente:CAND_003,17.4,0.051,Avance de resultados 3587 (nov-2026) (P.8R),17.389790147167368,TRUE
+3587,pct:pref_presidente:CAND_004,9.9,0.051,Avance de resultados 3587 (nov-2026) (P.8R),9.870676674509275,TRUE
+3587,pct:pref_presidente:CAND_049,3.7,0.051,Avance de resultados 3587 (nov-2026) (P.8R),3.736173487942509,TRUE
+3587,pct:pref_presidente:CAND_014,3.6,0.051,Avance de resultados 3587 (nov-2026) (P.8R),3.578190276779028,TRUE
+3587,pct:pref_presidente:CAND_018,16.3,0.051,Avance de resultados 3587 (nov-2026) (P.8R),16.269673662217482,TRUE
+3587,pct:pref_presidente:NS,6.7,0.051,Avance de resultados 3587 (nov-2026) (P.8R),6.657200770836518,TRUE
+3587,pct:pref_presidente:NC,2.5,0.051,Avance de resultados 3587 (nov-2026) (P.8R),2.4867862665035725,TRUE
+3587,pct:intencion_voto_r:PSOE,28.4,0.051,Avance de resultados 3587 (nov-2026) (P.10R),28.425121398909763,TRUE
+3587,pct:intencion_voto_r:PP,18,0.051,Avance de resultados 3587 (nov-2026) (P.10R),18.046566285153688,TRUE
+3587,pct:intencion_voto_r:VOX,11.6,0.051,Avance de resultados 3587 (nov-2026) (P.10R),11.636777411947106,TRUE
+3587,pct:intencion_voto_r:FRENTE_AMPLIO,4.1,0.051,Avance de resultados 3587 (nov-2026) (P.10R),4.122744970383212,TRUE
+3587,pct:intencion_voto_r:ERC,2.1,0.051,Avance de resultados 3587 (nov-2026) (P.10R),2.0761653668314692,TRUE
+3587,pct:intencion_voto_r:COMPROMIS_PODEMOS_EUPV,1.5,0.051,Avance de resultados 3587 (nov-2026) (P.10R),1.4999235903588117,TRUE
+3587,pct:intencion_voto_r:EH_BILDU,1.5,0.051,Avance de resultados 3587 (nov-2026) (P.10R),1.4982595374277636,TRUE
+3587,pct:intencion_voto_r:ADELANTE_ANDALUCIA,1.4,0.051,Avance de resultados 3587 (nov-2026) (P.10R),1.4425366046679677,TRUE
+3587,pct:intencion_voto_r:SALF,1.3,0.051,Avance de resultados 3587 (nov-2026) (P.10R),1.3354683845657567,TRUE
+3587,pct:intencion_voto_r:BNG,1,0.051,Avance de resultados 3587 (nov-2026) (P.10R),0.9634839087145795,TRUE
+3587,pct:intencion_voto_r:JUNTS,0.8,0.051,Avance de resultados 3587 (nov-2026) (P.10R),0.8098286790355376,TRUE
+3587,pct:intencion_voto_r:PODEMOS,0.5,0.051,Avance de resultados 3587 (nov-2026) (P.10R),0.5297094096691631,TRUE
+3587,pct:intencion_voto_r:PNV,0.5,0.051,Avance de resultados 3587 (nov-2026) (P.10R),0.5112564579838615,TRUE
+3587,pct:intencion_voto_r:PACMA,0.3,0.051,Avance de resultados 3587 (nov-2026) (P.10R),0.27223079464439837,TRUE
+3587,pct:intencion_voto_r:ARA_MES_FRONT_AMPLI,0.3,0.051,Avance de resultados 3587 (nov-2026) (P.10R),0.26253599662708454,TRUE
+3587,pct:intencion_voto_r:OTRO,1.7,0.051,Avance de resultados 3587 (nov-2026) (P.10R),1.6886345863176426,TRUE
+3587,pct:intencion_voto_r:BLANCO,2.2,0.051,Avance de resultados 3587 (nov-2026) (P.10R),2.235472202713985,TRUE
+3587,pct:intencion_voto_r:NULO,0.9,0.051,Avance de resultados 3587 (nov-2026) (P.10R),0.9111487034306108,TRUE
+3587,pct:intencion_voto_r:NO_VOTARIA,3.8,0.051,Avance de resultados 3587 (nov-2026) (P.10R),3.8243584600782725,TRUE
+3587,pct:intencion_voto_r:NS,13.8,0.051,Avance de resultados 3587 (nov-2026) (P.10R),13.792546719493409,TRUE
+3587,pct:intencion_voto_r:NC,3,0.051,Avance de resultados 3587 (nov-2026) (P.10R),2.992668813106997,TRUE
+3587,pct:voto_simpatia:PSOE,31.2,0.051,Avance de resultados 3587 (nov-2026) (P.12a),31.187055189232186,TRUE
+3587,pct:voto_simpatia:PP,19.7,0.051,Avance de resultados 3587 (nov-2026) (P.12a),19.740474459217804,TRUE
+3587,pct:voto_simpatia:VOX,12.4,0.051,Avance de resultados 3587 (nov-2026) (P.12a),12.446931084789433,TRUE
+3587,pct:voto_simpatia:FRENTE_AMPLIO,5.1,0.051,Avance de resultados 3587 (nov-2026) (P.12a),5.10004453883911,TRUE
+3587,pct:voto_simpatia:ERC,2.5,0.051,Avance de resultados 3587 (nov-2026) (P.12a),2.512665407580166,TRUE
+3587,pct:voto_simpatia:COMPROMIS_PODEMOS_EUPV,1.8,0.051,Avance de resultados 3587 (nov-2026) (P.12a),1.7529467655850228,TRUE
+3587,pct:voto_simpatia:ADELANTE_ANDALUCIA,1.6,0.051,Avance de resultados 3587 (nov-2026) (P.12a),1.6063301225725157,TRUE
+3587,pct:voto_simpatia:EH_BILDU,1.6,0.051,Avance de resultados 3587 (nov-2026) (P.12a),1.5812714943930322,TRUE
+3587,pct:voto_simpatia:SALF,1.6,0.051,Avance de resultados 3587 (nov-2026) (P.12a),1.5645145846883168,TRUE
+3587,pct:voto_simpatia:BNG,1,0.051,Avance de resultados 3587 (nov-2026) (P.12a),1.0338613113512554,TRUE
+3587,pct:voto_simpatia:JUNTS,1,0.051,Avance de resultados 3587 (nov-2026) (P.12a),1.0138768683604247,TRUE
+3587,pct:voto_simpatia:PODEMOS,0.7,0.051,Avance de resultados 3587 (nov-2026) (P.12a),0.7149367110035515,TRUE
+3587,pct:voto_simpatia:PNV,0.6,0.051,Avance de resultados 3587 (nov-2026) (P.12a),0.5680024179738379,TRUE
+3587,pct:voto_simpatia:UPC,0.3,0.051,Avance de resultados 3587 (nov-2026) (P.12a),0.3181181526747093,TRUE
+3587,pct:voto_simpatia:ARA_MES_FRONT_AMPLI,0.3,0.051,Avance de resultados 3587 (nov-2026) (P.12a),0.30249741434815297,TRUE
+3587,pct:voto_simpatia:CC,0.3,0.051,Avance de resultados 3587 (nov-2026) (P.12a),0.2575372408704171,TRUE
+3587,pct:voto_simpatia:UPN_PP,0.2,0.051,Avance de resultados 3587 (nov-2026) (P.12a),0.18593193172130307,TRUE
+3587,pct:voto_simpatia:OTRO,3.4,0.051,Avance de resultados 3587 (nov-2026) (P.12a),3.363073378429803,TRUE
+3587,pct:voto_simpatia:NO_VOTA_NINGUNO,6.9,0.051,Avance de resultados 3587 (nov-2026) (P.12a),6.944516456109951,TRUE
+3587,pct:voto_simpatia:NS,1.8,0.051,Avance de resultados 3587 (nov-2026) (P.12a),1.7549292153593365,TRUE
+3587,pct:voto_simpatia:NC,1.9,0.051,Avance de resultados 3587 (nov-2026) (P.12a),1.8723430923895092,TRUE
+3587,pct:recuerdo_voto:PSOE,33.4,0.051,Avance de resultados 3587 (nov-2026) (P.18aa),33.44849440955574,TRUE
+3587,pct:recuerdo_voto:PP,17.1,0.051,Avance de resultados 3587 (nov-2026) (P.18aa),17.136938866405792,TRUE
+3587,pct:recuerdo_voto:VOX,7.1,0.051,Avance de resultados 3587 (nov-2026) (P.18aa),7.0771489056337655,TRUE
+3587,pct:recuerdo_voto:SUMAR,9.7,0.051,Avance de resultados 3587 (nov-2026) (P.18aa),9.743350299665513,TRUE
+3587,pct:recuerdo_voto:NO_VOTO,10.6,0.051,Avance de resultados 3587 (nov-2026) (P.18aa),10.61150273321223,TRUE
+3587,pct:recuerdo_voto:NR,3.2,0.051,Avance de resultados 3587 (nov-2026) (P.18aa),3.2181822770272226,TRUE
+3587,pct:recuerdo_voto:NC,2.4,0.051,Avance de resultados 3587 (nov-2026) (P.18aa),2.4488889515392973,TRUE
+3587,pct:cercania:PSOE,29,0.051,Avance de resultados 3587 (nov-2026) (P.20R),28.950868273979488,TRUE
+3587,pct:cercania:PP,18.6,0.051,Avance de resultados 3587 (nov-2026) (P.20R),18.570787519055344,TRUE
+3587,pct:cercania:VOX,11.2,0.051,Avance de resultados 3587 (nov-2026) (P.20R),11.210105602138311,TRUE
+3587,pct:cercania:FRENTE_AMPLIO,7.4,0.051,Avance de resultados 3587 (nov-2026) (P.20R),7.36453553938283,TRUE
+3587,pct:cercania:OTROS_PARTIDOS_DE_IZQUIERDA,0.8,0.051,Avance de resultados 3587 (nov-2026) (P.20R),0.8040535975902662,TRUE
+3587,pct:cercania:NINGUNO,7.6,0.051,Avance de resultados 3587 (nov-2026) (P.20R),7.609520376791172,TRUE
+3587,media:ideologia,4.57,0.006,Avance de resultados 3587 (nov-2026) (P.24),4.572242121908631,TRUE
+3587,pct:ideologia_cat:1,19.5,0.051,Avance de resultados 3587 (nov-2026) (P.24),19.477008166262898,TRUE
+3587,pct:estudios:Superiores,27.4,0.051,Avance de resultados 3587 (nov-2026) (P.25aa),27.370737307449957,TRUE
+3587,pct:estudios:F.P.,16.3,0.051,Avance de resultados 3587 (nov-2026) (P.25aa),16.255172042740732,TRUE
+3587,pct:situacion_profesional:Asalariado/a por cuenta ajena,82,0.051,Avance de resultados 3587 (nov-2026) (P.28a),81.97553194799809,TRUE
+3587,pct:situacion_profesional:Empresario/a o profesional con asalariados/as,6,0.051,Avance de resultados 3587 (nov-2026) (P.28a),5.994031780326602,TRUE
+3587,pct:situacion_profesional:Profesional o trabajador/a autónomo/a (sin asalariados/as),10.8,0.051,Avance de resultados 3587 (nov-2026) (P.28a),10.769930517024973,TRUE
+3587,pct:ocupacion_r:Directores/as y gerentes,4,0.051,Avance de resultados 3587 (nov-2026) (P.28ba),4.02145394773344,TRUE
+3587,"pct:ocupacion_r:Profesionales, científicos/as e intelectuales",13.4,0.051,Avance de resultados 3587 (nov-2026) (P.28ba),13.364220565492337,TRUE
+3587,pct:ocupacion_r:Técnicos/as y profesionales de nivel medio,7.8,0.051,Avance de resultados 3587 (nov-2026) (P.28ba),7.825504340195202,TRUE
+3587,pct:ocupacion_r:Personal de apoyo administrativo,4.4,0.051,Avance de resultados 3587 (nov-2026) (P.28ba),4.429830884039478,TRUE
+3587,pct:ocupacion_r:Trabajadores/as de los servicios y vendedores/as de comercios y mercados,8.9,0.051,Avance de resultados 3587 (nov-2026) (P.28ba),8.912543774509313,TRUE
+3587,pct:ocupacion_r:Ocupaciones elementales,3.8,0.051,Avance de resultados 3587 (nov-2026) (P.28ba),3.7851581825826033,TRUE
+3587,pct:ocupacion_r:Jubilado o pensionista (anteriormente ha trabajado),23.2,0.051,Avance de resultados 3587 (nov-2026) (P.28ba),23.185770150526213,TRUE
+3587,pct:ocupacion_r:Estudiante,4.5,0.051,Avance de resultados 3587 (nov-2026) (P.28ba),4.466322921302239,TRUE
+3587,pct:ocupacion_r:Parados/as,8.7,0.051,Avance de resultados 3587 (nov-2026) (P.28ba),8.730133998954505,TRUE
+3587,pct:ingresos_hogar:Más de 5.000 €,8.1,0.051,Avance de resultados 3587 (nov-2026) (P.29),8.09247523890421,TRUE
+3587,pct:ingresos_hogar:De 3.901 a 5.000 €,13.6,0.051,Avance de resultados 3587 (nov-2026) (P.29),13.569178140015387,TRUE
+3587,pct:ingresos_hogar:De 2.701 a 3.900 €,20.6,0.051,Avance de resultados 3587 (nov-2026) (P.29),20.646780866951165,TRUE
+3587,pct:ingresos_hogar:De 1.801 a 2.700 €,23.3,0.051,Avance de resultados 3587 (nov-2026) (P.29),23.317524208133328,TRUE
+3587,pct:ingresos_hogar:De 1.100 a 1.800 €,22.1,0.051,Avance de resultados 3587 (nov-2026) (P.29),22.125963479521115,TRUE
+3587,pct:ingresos_hogar:Menos de 1.100 €,8.9,0.051,Avance de resultados 3587 (nov-2026) (P.29),8.900788607865504,TRUE
+3587,pct:ingresos_hogar:NS,1.4,0.051,Avance de resultados 3587 (nov-2026) (P.29),1.4147261714021198,TRUE
+3587,pct:ingresos_hogar:NC,1.9,0.051,Avance de resultados 3587 (nov-2026) (P.29),1.9325632872071778,TRUE
 3307,pct:intencion_voto_r:PSOE,21,0.051,"Nota de estimación 3307 (voto directo, % sobre censo)",20.991239405276236,TRUE
 3307,pct:intencion_voto_r:PP,12.7,0.051,"Nota de estimación 3307 (voto directo, % sobre censo)",12.689598387917604,TRUE
 3307,pct:intencion_voto_r:VOX,6.5,0.051,"Nota de estimación 3307 (voto directo, % sobre censo)",6.549299131474435,TRUE
@@ -1261,3 +1360,6 @@ estudio,indicador,valor,tolerancia,fuente,calculado,ok
 3582,pct:intencion_voto_r:JUNTS,0.8,0.051,"Nota de estimación 3582 (voto directo, % sobre censo)",0.751257385419657,TRUE
 3582,pct:intencion_voto_r:BNG,0.7,0.051,"Nota de estimación 3582 (voto directo, % sobre censo)",0.6600421915330458,TRUE
 3582,pct:intencion_voto_r:PNV,0.4,0.051,"Nota de estimación 3582 (voto directo, % sobre censo)",0.3855482815995171,TRUE
+3587,pct:intencion_voto_r:PP+UPN_PP,18.2,0.1,"Nota de estimación 3587 (voto directo, % sobre censo)",18.212428137829363,TRUE
+3587,pct:intencion_voto_r:UPC,0.2,0.051,"Nota de estimación 3587 (voto directo, % sobre censo)",0.24574211903243584,TRUE
+3587,pct:intencion_voto_r:CC,0.2,0.051,"Nota de estimación 3587 (voto directo, % sobre censo)",0.23055242381308413,TRUE
